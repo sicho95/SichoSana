@@ -625,3 +625,7 @@ html,body,button,a,input,select,textarea{touch-action:pan-x pan-y}
 
 /* Astro : texte courant, même échelle que les autres pages, sans troncature. */
 .astrology-card{min-height:0;overflow:visible}.astrology-card .astro-quote{font:inherit;font-size:1rem;line-height:1.65;max-width:100%;overflow-wrap:break-word}.astrology-card .astro-quote p{margin:0 0 .8em}.astrology-card h2{margin-top:14px}.astro-public{max-width:860px;margin:auto;padding:24px 16px 48px}.astro-public .astrology-card{margin-top:16px}
+
+/* SichoSana 2.3.2 : couvertures explicites, sans symbole superposé ni image de fond générique. */
+.routine-card .routine-visual.session-cover,.salutation-card .routine-visual.session-cover,.routine-card .routine-visual.kids-cover{background:none;overflow:hidden;position:relative;min-height:0;height:auto;aspect-ratio:2.35/1;border-radius:12px;display:block}
+.routine-visual.session-cover:before,.routine-visual.kids-cover:before{display:none!important}.routine-visual.session-cover img,.routine-visual.kids-cover img{display:block;width:100%;height:100%;object-fit:cover}.kids-card .kids-cover{aspect-ratio:2/1}.kids-cover img{object-position:center 42%}.kids-section{margin:24px 0}.salutation-card .session-cover{width:100%}.kids-card .routine-body{flex:1}.kids-card .primary{align-self:start}

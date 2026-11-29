@@ -320,8 +320,8 @@ test('v231: version interface et serveur visibles dans profil, zoom accidentel b
  await page.setViewportSize({width:390,height:664});
  await signIn(page);
  await page.locator('#bottomnav [data-value="profile"]').click();
- await expect(page.locator('#ui-version')).toContainText('2.3.1');
- await expect(page.locator('#server-version')).toContainText('2.3.1');
+ await expect(page.locator('#ui-version')).toContainText('2.3.2');
+ await expect(page.locator('#server-version')).toContainText('2.3.2');
  await expect(page.locator('meta[name="viewport"]')).toHaveAttribute('content',/user-scalable=no/);
  expect(await page.locator('body').evaluate(n=>getComputedStyle(n).touchAction)).toMatch(/pan-x.*pan-y|pan-y.*pan-x/);
 });

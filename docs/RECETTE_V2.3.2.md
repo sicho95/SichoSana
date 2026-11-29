@@ -1,0 +1,2 @@
+# v2.3.2 — expérience
+Base r9 validée. Douze méditations, cadences maximales de 50/30/20 secondes, même identité et débit Vivienne que yoga, neuf jeux illustrés et deux séances enfants de 3 min. Couvertures spécifiques, sans diamant. Les nouvelles images doivent être transférées et contrôlées avant recette. Notifications Web Push distinctes, non réalisées dans ce lot. Tests sur appareils réels et écoute manuelle requis.

@@ -1,0 +1,125 @@
+name: SichoSana v2.3.2 — génération et recette isolée
+on:
+  push:
+    branches: [fix/v2.3.2-recette]
+    paths-ignore: ['static/voice/vivienne-fr-v7/**', 'static/media/experience/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify variant art before audio generation
+        run: python scripts/verify-variant-art.py --extract
+      - name: Verify new experience images
+        run: python scripts/verify-experience-art.py --extract
+      - name: Reuse validated yoga audio
+        run: |
+          mkdir -p static/voice/vivienne-fr-v7
+          cp static/voice/vivienne-fr-v6/*.mp3 static/voice/vivienne-fr-v7/
+          python - <<'PY'
+          import json,pathlib
+          p=pathlib.Path('static/voice/vivienne-fr-v7/manifest.json')
+          m=json.loads(pathlib.Path('static/voice/vivienne-fr-v6/manifest.json').read_text())
+          for item in m['files'].values():item['rate']=m['rateYoga'] if item['kind']=='yoga' else m['rateMeditation']
+          p.write_text(json.dumps(m))
+          PY
+      - name: Generate and verify Vivienne v7
+        run: |
+          python -m pip install "edge-tts>=7,<9"
+          command -v ffprobe || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          python scripts/generate-voice-pack.py --jobs 3
+          python scripts/verify-v232-voice.py
+      - name: Diagnostic live horoscope (no secrets)
+        continue-on-error: true
+        run: |
+          SICHOSANA_ASTRO_ENABLED=1 python - <<'PY'
+          from server import astrology
+          failed=False
+          for period in ('daily','weekly','monthly'):
+              result=astrology.daily('Verseau',period)
+              print(period, 'OK' if result['available'] else result.get('reason','unavailable'))
+              failed = failed or not result['available']
+          if failed: raise SystemExit(1)
+          PY
+      - name: Non-regression API, SQLite, catalog and deployment
+        run: |
+          python -m compileall -q server scripts
+          python -m unittest discover -s tests -v
+          python scripts/verify-v23-art-and-salutations.py --root .
+          node --check static/app.js
+          node --check static/auth.js
+          node --check static/sw.js
+          node --check tests/ui.spec.cjs
+          sh -n scripts/upgrade-v2.3.2-no-git-qnap.sh
+          docker compose config -q
+      - run: npm install --no-save --no-package-lock @playwright/test@1.64.1
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Browser tests isolated per engine
+        run: |
+          set -eu
+          mkdir -p screenshots
+          for engine in chromium webkit; do
+          for suite in legacy candidate; do
+            export SICHOSANA_TEST_MODE=1 SICHOSANA_HOST=127.0.0.1
+            export SICHOSANA_PUBLIC_URL=http://127.0.0.1:8080
+            export SICHOSANA_DATA_DIR="${RUNNER_TEMP}/sichosana-${engine}-${suite}"
+            mkdir -p "$SICHOSANA_DATA_DIR"
+            python - <<'PY'
+          from server import app,accounts
+          app.initialize()
+          with app.connection() as c:
+              aid=accounts.create_admin(c,'Sicho','admin@example.test','TestAdminPassword2026!')
+              c.execute("UPDATE accounts SET must_change=0 WHERE id=?",(aid,))
+          PY
+            python -m server.app >"/tmp/sichosana-${engine}.log" 2>&1 &
+            pid=$!
+            trap 'kill "$pid" 2>/dev/null || true' EXIT
+            for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8080/api/health && break; sleep 1; done
+            curl -fsS http://127.0.0.1:8080/api/health
+            if [ "$suite" = legacy ]; then
+              npx playwright test tests/ui.spec.cjs --browser="$engine" --grep-invert "v231:" --reporter=line --workers=1
+            else
+              npx playwright test tests/ui.spec.cjs --browser="$engine" --grep "v231:" --reporter=line --workers=1
+            fi
+            mkdir -p "recette-${engine}-${suite}"
+            cp -r screenshots "recette-${engine}-${suite}/"
+            kill "$pid"
+            wait "$pid" || true
+            trap - EXIT
+          done
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v231-visual-recette
+          path: |
+            recette-*/
+            screenshots/
+            test-results/
+          retention-days: 15
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vivienne-fr-v7-candidate
+          path: static/voice/vivienne-fr-v7/
+          retention-days: 15
+      - name: Publish candidate assets only if tests passed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add static/voice/vivienne-fr-v7/ static/media/experience/
+          if ! git diff --cached --quiet; then
+            git commit -m "assets: Vivienne v7 — recette automatisée passée"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi

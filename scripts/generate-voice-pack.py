@@ -10,7 +10,7 @@ import subprocess
 from pathlib import Path
 
 VOICE = "fr-FR-VivienneMultilingualNeural"
-RATE_YOGA, RATE_MEDITATION, PITCH, VOLUME = "-22%", "-32%", "-1Hz", "+0%"
+RATE_YOGA, RATE_MEDITATION, PITCH, VOLUME = "-22%", "-22%", "-1Hz", "+0%"
 
 def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
@@ -27,15 +27,20 @@ def spoken_title(pose, variant=None):
 
 def clips(catalog, yoga, guidance, salutations, transitions):
     found = []
+    seen = {}
     for session in catalog["sessions"]:
         for level in ("discrete", "equilibree", "enveloppante"):
-            for index, item in enumerate(session["scripts"][level]):
-                text = item.get("text", "").strip()
-                if text:
-                    key = session["id"] + "_" + level + "_" + str(index).zfill(2)
-                    if len(text) > 1200 or not all(x.isalnum() or x in "_-" for x in key):
-                        raise ValueError("Segment audio invalide : " + key)
-                    found.append((key, re.sub(r"(?<=[.!?])\s+", " ... ", text), "meditation"))
+            for item in session["scripts"][level]:
+                key, text = item["clip"], item["text"].strip()
+                if not text or len(text)>1200 or not re.fullmatch(r"[a-z0-9_-]+",key):
+                    raise ValueError("Segment audio invalide : "+key)
+                if key in seen:
+                    if seen[key]!=text: raise ValueError("Collision audio : "+key)
+                    continue
+                seen[key]=text
+                found.append((key,text,"meditation"))
+    for pose in catalog.get("kids",{}).get("poses",[]):
+        found.append(("kid_"+pose["id"],pose["name"]+". "+pose["text"],"yoga"))
     # Même identité Vivienne pour les consignes de yoga et les méditations.
     for pose in yoga.get("poses", []):
         text = (spoken_title(pose) + pose.get("instructions", "") + " " + pose.get("prudence", "")).strip()
@@ -73,7 +78,7 @@ def clips(catalog, yoga, guidance, salutations, transitions):
 async def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--catalog", type=Path, default=Path("static/data/meditations.json"))
-    parser.add_argument("--out", type=Path, default=Path("static/voice/vivienne-fr-v6"))
+    parser.add_argument("--out", type=Path, default=Path("static/voice/vivienne-fr-v7"))
     parser.add_argument("--yoga", type=Path, default=Path("static/data/yoga.json"))
     parser.add_argument("--guidance", type=Path, default=Path("static/data/pose-guidance.json"))
     parser.add_argument("--salutations", type=Path, default=Path("static/data/salutations.json"))
@@ -102,7 +107,8 @@ async def main():
                 try:
                     if (not target.exists() or target.stat().st_size < 2000 or
                         previous.get(key, {}).get("textSha256") != hashlib.sha256(text.encode("utf-8")).hexdigest() or
-                        previous.get(key, {}).get("sha256") != sha(target)):
+                        previous.get(key, {}).get("sha256") != sha(target) or
+                        previous.get(key, {}).get("rate") != (RATE_MEDITATION if kind == "meditation" else RATE_YOGA)):
                         tmp = target.with_suffix(".tmp.mp3")
                         await Communicate(text=text, voice=VOICE, rate=RATE_MEDITATION if kind == 'meditation' else RATE_YOGA, pitch=PITCH, volume=VOLUME).save(str(tmp))
                         tmp.replace(target)
@@ -118,7 +124,7 @@ async def main():
             "bytes": target.stat().st_size, 
             "textSha256": hashlib.sha256(text.encode("utf-8")).hexdigest(),
             "durationSeconds": float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","default=noprint_wrappers=1:nokey=1",str(target)],text=True).strip()),
-            "kind": kind
+            "kind": kind, "rate": RATE_MEDITATION if kind == "meditation" else RATE_YOGA
         }
 
     await asyncio.gather(*(render(k, t, kind) for k, t, kind in clips(source, yoga, guidance, salutations, transitions)))
