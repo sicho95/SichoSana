@@ -532,3 +532,14 @@ test('v231: originaux prioritaires et JPEG seulement en secours',async({page})=>
  await expect(pic).toHaveAttribute('src','/media/compat/experience/kid-montagne.jpg');
  await expect.poll(()=>pic.evaluate(n=>n.complete&&n.naturalWidth>0)).toBe(true);
 });
+
+test('v231: notifications indisponibles expliquées sans autorisation automatique',async({page})=>{
+ await page.setViewportSize({width:390,height:844});
+ await page.addInitScript(()=>{Object.defineProperty(window,'isSecureContext',{configurable:true,value:false});});
+ await signIn(page);
+ await page.getByRole('button',{name:'Notifications',exact:true}).click();
+ await expect(page.getByRole('dialog',{name:'Notifications'})).toBeVisible();
+ await expect(page.getByRole('dialog',{name:'Notifications'})).toContainText(/Web Push|écran d’accueil/);
+ await page.getByRole('button',{name:'Compris'}).click();
+ await expect(page.getByRole('dialog',{name:'Notifications'})).toHaveCount(0);
+});

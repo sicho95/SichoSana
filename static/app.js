@@ -601,12 +601,12 @@ function stepBoundary(s,idx){
 async function finishSession(automatic=false){
  if(!session)return;
  const s=session;session=null;clearInterval(timer);timer=null;stopAudio();releaseAwake();
- if(s.type==='learning'){render();poseModal(s.id);notice('Apprentissage terminé. Déclare ta maîtrise uniquement si tu te sens prêt.');return;}
+ if(s.type==='learning'){profile().learningPoseStatus||={};profile().learningPoseStatus[s.id]={at:Date.now()};touch();render();poseModal(s.id);notice('Apprentissage terminé. Déclare ta maîtrise uniquement si tu te sens prêt.');return;}
  const p=profile(),elapsed=s.type==='kids'?s.elapsed:automatic?s.duration:s.elapsed;
  p.history.push({id:uid(),type:s.type,ref:s.id,name:s.name,date:todayKey(),duration:Math.max(1,Math.round(elapsed/60)),completed:s.type==='kids'?automatic:automatic||elapsed>=s.duration*.85,...(s.type==='yoga'?{poseVariants:s.steps.filter((step,i)=>i<=stepIndex(s)).map(step=>({poseId:step.poseId,variant:step.variant}))}:{}),at:Date.now()});
- touch();render();notice('Séance enregistrée. Merci pour ce moment.');
+ touch();render();notice('Séance enregistrée. Merci pour ce moment.');openPushRoute();
 }
-function abortSession(){session=null;clearInterval(timer);timer=null;stopAudio();releaseAwake();render();}
+function abortSession(){session=null;clearInterval(timer);timer=null;stopAudio();releaseAwake();render();openPushRoute();}
 function mergedProfiles(local,remote){
  const map=new Map();
  for(const p of [...remote,...local]){
@@ -768,6 +768,12 @@ function openPushRoute(){
  else if(typeof target.route==='string'&&target.route.startsWith('sequence:')){page='yoga';yogaTab='seances';routineFilter='Tous';render();$('.salutations-section')?.scrollIntoView({block:'start'});}
 }
 window.addEventListener('hashchange',openPushRoute);
+if('serviceWorker' in navigator)navigator.serviceWorker.addEventListener('message',e=>{
+ if(e.data?.type!=='sichosana-push-route')return;
+ history.replaceState(null,'',location.pathname+location.search+'#push='+encodeURIComponent(JSON.stringify(e.data.target||{route:'home'})));
+ if(session){notice('Un rappel est disponible après ta séance.');return;}
+ openPushRoute();
+});
 async function handle(action,value){
  if(action==='check-version')return checkVersion();
  if(action==='page'){if(session)abortSession();page=value;render();if(page==='profile'||page==='admin')checkVersion();if(page==='admin')await Accounts.refreshAdmin();if(page==='astro'||page==='home'){astroPeriod=page==='home'?'daily':astroPeriod;refreshAstrology();}window.scrollTo(0,0);return;}

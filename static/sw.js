@@ -126,7 +126,7 @@ self.addEventListener('notificationclick',event=>{
  const target=new URL('/#push='+encodeURIComponent(JSON.stringify(event.notification.data||{route:'home'})),self.location.origin).href;
  event.waitUntil((async()=>{
   for(const client of await self.clients.matchAll({type:'window',includeUncontrolled:true})){
-   if(new URL(client.url).origin===self.location.origin){try{await client.navigate(target);return await client.focus();}catch(_){}}
+   if(new URL(client.url).origin===self.location.origin){try{client.postMessage({type:'sichosana-push-route',target:event.notification.data||{route:'home'}});return await client.focus();}catch(_){}}
   }
   return self.clients.openWindow(target);
  })());

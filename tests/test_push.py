@@ -56,3 +56,36 @@ class PushTests(unittest.TestCase):
         a=push.keys(c);b=push.keys(c)
         self.assertEqual(a,b);self.assertEqual(len(push.decode(a[1],65)),65)
         self.assertNotEqual(a[0],a[1])
+
+    def test_delivery_deduplication_and_expiry(self):
+        import contextlib
+        c=sqlite3.connect(":memory:")
+        c.row_factory=sqlite3.Row
+        c.execute("PRAGMA foreign_keys=ON")
+        accounts.init_schema(c);push.init_schema(c)
+        uid=accounts.create_admin(c,"Test","test@example.org","SomeTestPassword!")
+        c.execute("UPDATE accounts SET must_change=0 WHERE id=?",(uid,))
+        c.execute("INSERT INTO account_snapshots VALUES(?,?,?,?)",(uid,1,json.dumps({"profiles":[self.p]}),self.stamp))
+        prefs={k:{**v,"enabled":k=="reflection"} for k,v in push.DEFAULTS.items()}
+        sub={"endpoint":"https://fcm.googleapis.com/fcm/send/test-only","keys":{"p256dh":push.encode(b"\x04"+b"x"*64),"auth":push.encode(b"a"*16)}}
+        d="test-device-123456789"
+        push.register(c,uid,"token",{"deviceId":d,"profileId":"p","subscription":sub,"preferences":prefs,"timezone":"Europe/Paris"})
+        c.execute("INSERT INTO push_vapid VALUES(1,'fake-private','fake-public')")
+        c.commit()
+        @contextlib.contextmanager
+        def factory():
+            with c:yield c
+        calls=[]
+        def sender(private,subscription,payload):
+            calls.append(payload)
+            return "sent"
+        stamp=int(self.local.replace(hour=8,minute=30).timestamp())
+        push.deliver(factory,ROOT,stamp,sender)
+        push.deliver(factory,ROOT,stamp+60,sender)
+        self.assertEqual(len(calls),1)
+        self.assertEqual(calls[0]["body"],push.reflection("p",uid,self.local.date(),self.catalog["phrases"]))
+        push.deliver(factory,ROOT,stamp+86400,sender)
+        self.assertEqual(len(calls),2)
+        push.deliver(factory,ROOT,stamp+172800,lambda *_:"expired")
+        self.assertEqual(c.execute("SELECT COUNT(*) FROM push_devices").fetchone()[0],0)
+        self.assertEqual(c.execute("SELECT COUNT(*) FROM push_deliveries").fetchone()[0],0)
