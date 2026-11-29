@@ -110,6 +110,7 @@ docker run --rm --network none -v "$STAGE/src:/src:ro" -w /src python:3.12-slim 
 docker run --rm --network none -v "$STAGE/src:/src:ro" -w /src python:3.12-slim python scripts/prepare-compatible-art.py || error 'JPEG compatibles incomplets.'
 docker build -t "$CANDIDATE" "$STAGE/src" || error 'Construction en échec. Application inchangée.'
 BUILT=1
+docker run --rm --network none "$CANDIDATE" python -c 'import pywebpush; from server import push; from zoneinfo import ZoneInfo; ZoneInfo("Europe/Paris")' || error 'Dépendances Web Push manquantes.'
 verify_container(){
     docker exec -i "$1" python - <<'PY'
 import hashlib,json,pathlib,urllib.request
@@ -117,7 +118,7 @@ base='http://127.0.0.1:8080'; root=pathlib.Path('/app/static')
 def read(path):
     with urllib.request.urlopen(base+path,timeout=6) as r:return r.read()
 health=json.loads(read('/api/health'))
-assert health.get('version')=='2.3.2' and health.get('build')=='20261129-r3',health
+assert health.get('version')=='2.3.2' and health.get('build')=='20261129-r4',health
 art=json.loads(read('/api/v1/media/original-status'))
 assert art.get('ready') and art.get('installed')==58 and art.get('expected')==58 and art.get('references')==73 and art.get('shared')==15,art
 variants=json.loads(read('/data/variant-art.json'))['files']

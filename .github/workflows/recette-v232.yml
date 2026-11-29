@@ -23,7 +23,7 @@ jobs:
         run: python scripts/verify-variant-art.py --extract
       - name: Verify new experience images
         run: |
-          python -m pip install 'Pillow>=11,<13'
+          python -m pip install 'Pillow>=11,<13' 'pywebpush==2.5.0' tzdata
           python scripts/verify-experience-art.py --prepare
           python scripts/prepare-compatible-art.py --prepare
       - name: Reuse validated yoga audio

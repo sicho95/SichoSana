@@ -657,3 +657,5 @@ html,body,button,a,input,select,textarea{touch-action:pan-x pan-y}
 /* r3 : couverture enfant entière, spécificité supérieure à la règle cover commune. */
 .routine-card.kids-card .routine-visual.kids-cover{height:clamp(180px,55vw,260px);aspect-ratio:auto;min-height:180px;background:transparent;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .routine-card.kids-card .routine-visual.kids-cover img{display:block;width:auto;height:100%;max-width:100%;max-height:100%;object-fit:contain!important;object-position:center;margin:0 auto}
+
+.notifications-modal .push-setting{padding:12px 0;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}.push-setting>label:first-child,.push-setting>p{width:100%;margin:0}.push-setting input[type=checkbox]{accent-color:var(--sage-dark);width:18px;height:18px;vertical-align:middle}.push-setting input[type=time],.push-setting select{border:1px solid var(--line);border-radius:8px;padding:6px;color:var(--ink);background:var(--surface)}.notifications-modal form>.primary{margin-top:16px;width:100%}.push-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}

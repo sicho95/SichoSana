@@ -465,6 +465,7 @@ def api(handler, method, path, connection_factory):
                     code, result = 200, {"user": public_user(actor)}
                 elif path == "/api/v1/auth/logout":
                     token = handler.headers.get("Authorization", "")[7:]
+                    conn.execute("DELETE FROM push_devices WHERE user_id=? AND token_hash=?", (actor["id"],tokhash(token)))
                     conn.execute("DELETE FROM account_sessions WHERE token_hash=?", (tokhash(token),))
                     code, result = 200, {"message": "Déconnecté."}
                 elif path == "/api/v1/auth/password":

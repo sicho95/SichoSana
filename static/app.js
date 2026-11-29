@@ -3,7 +3,7 @@
 'use strict';
 import * as Accounts from './auth.js';
 const $ = (s) => document.querySelector(s);
-const APP_VERSION='2.3.2', UI_BUILD='20261129-r3';
+const APP_VERSION='2.3.2', UI_BUILD='20261129-r4';
 let serverVersion=null, serverBuild=null, versionChecked=false;
 function versionPanel(){return '<section class="card version-panel"><h2>À propos de SichoSana</h2><p id="ui-version">Application : '+APP_VERSION+' · '+UI_BUILD+'</p><p id="server-version">Serveur : '+escapeHTML((serverVersion?(serverVersion+(serverBuild?' · '+serverBuild:'')):(versionChecked?'indisponible':'vérification…')))+'</p>'+(serverVersion&&(serverVersion!==APP_VERSION||(serverBuild&&serverBuild!==UI_BUILD))?'<p class="attention">Versions différentes. Actualise l’application avant de poursuivre.</p>':'')+'<button class="secondary" data-action="check-version">Vérifier la version</button></section>';}
 async function checkVersion(){try{const r=await fetch('/api/health',{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();serverVersion=typeof d.version==='string'?d.version:null;serverBuild=typeof d.build==='string'?d.build:null;}catch(_){serverVersion=null;}versionChecked=true;if(!session&&(page==='profile'||page==='admin')&&Accounts.loggedIn()&&!Accounts.mustChangePassword())render();}
@@ -27,7 +27,7 @@ const iconPaths={
 function uiIcon(key){return '<svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">'+(iconPaths[key]||iconPaths.lotus)+'</svg>';}
 const signs = ['Bélier','Taureau','Gémeaux','Cancer','Lion','Vierge','Balance','Scorpion','Sagittaire','Capricorne','Verseau','Poissons'];
 let variantArt={easy:{},files:{},alternatives:{}}, transitions={routes:{}}, reflections={reflections:[]}, poseMedia={photos:[]}, poseGuidance={poses:{}}, originalArt={files:[]}, originalBundleReady=false, donationUrl=null, salutations={routines:[],extraPoses:[]}, astrologyLive=null, astroPeriod='daily', yogaTab='seances';
-const defaultProfile = () => ({id:uid(),name:'Mon espace',theme:'linen',meditationStyle:'equilibree',practiceMode:'initiation',dailyGoal:'varie',dailyDuration:20,zodiac:'',favorites:[],history:[],masteredPoseStatus:{},poseVariantStatus:{},createdAt:Date.now(),modifiedAt:Date.now()});
+const defaultProfile = () => ({id:uid(),name:'Mon espace',theme:'linen',meditationStyle:'equilibree',practiceMode:'initiation',dailyGoal:'varie',dailyDuration:20,zodiac:'',favorites:[],history:[],masteredPoseStatus:{},poseVariantStatus:{},learningPoseStatus:{},createdAt:Date.now(),modifiedAt:Date.now()});
 const initialState = () => { const p=defaultProfile(); return {schemaVersion:1,profiles:[p],activeProfileId:p.id,revision:0}; };
 let db, state, yoga={poses:[],routines:[]}, meditations={sessions:[]}, programs={programs:[]}, page='home', routineFilter='Tous', poseFilter='Essentielles', meditationFilter='Toutes', modal='', session=null, timer=null, audio=null, manifest=null, voiceStatus='', syncBusy=false, conflict=null, syncTimer=null, syncStatus='';
 function openDB(){
@@ -311,7 +311,7 @@ function profilePage(){
  '<p class="muted">Le lien de don n’est pas encore configuré. Aucun paiement n’est lancé.</p>')+'</section>'+
  '<section class="card"><h2>Mes données</h2><p>La synchronisation fonctionne automatiquement dès que la connexion est disponible. Tu peux conserver une copie personnelle de tes séances.</p><div class="session-controls"><button class="secondary" data-action="export">Exporter mes données</button><button class="secondary" data-action="import">Importer mes données</button><input type="file" id="import-json" accept="application/json,.json" hidden></div></section></div>'+
  '<div class="stack"><section class="card"><h2>Mes progrès</h2>'+smallStats()+'<h3>Historique</h3>'+(p.history.length?'<div class="history-list">'+p.history.slice().reverse().slice(0,15).map(x=>'<div>'+escapeHTML(x.date)+' · '+escapeHTML(x.name)+' <small>'+x.duration+' min</small></div>').join('')+'</div>':'<p class="muted">Ta première séance apparaîtra ici.</p>')+'</section>'+
- '<section class="card"><h2>Notifications</h2><p>Les rappels seront proposés une fois les horaires choisis et les autorisations activées.</p><button class="secondary" data-action="notifications">Mes notifications</button></section>'+(Accounts.user()?.role==='admin'?'<section class="card admin-entry"><div class="eyebrow">Espace administrateur</div><h2>Gestion des comptes</h2><p class="muted">Inscriptions, permissions et emails.</p><button class="primary" data-action="page" data-value="admin">Ouvrir l’administration</button></section>':'')+'</div></div>';
+ '<section class="card"><h2>Notifications</h2><p>Choisis tes rappels, leurs horaires et active les notifications sur cet appareil.</p><button class="secondary" data-action="notifications">Mes notifications</button></section>'+(Accounts.user()?.role==='admin'?'<section class="card admin-entry"><div class="eyebrow">Espace administrateur</div><h2>Gestion des comptes</h2><p class="muted">Inscriptions, permissions et emails.</p><button class="primary" data-action="page" data-value="admin">Ouvrir l’administration</button></section>':'')+'</div></div>';
 }
 function poseModal(id){
  const p=yoga.poses.find(x=>x.id===id);if(!p)return;
@@ -452,6 +452,7 @@ function startLearning(id){
  if(session)return;
  const p=yoga.poses.find(x=>x.id===id),g=poseGuidance.poses?.[id];if(!p||!g)return;
  closeModal();
+ profile().learningPoseStatus||={};profile().learningPoseStatus[id]={at:Date.now()};touch();
  const steps=[
   {title:'Préparation',sanskrit:p.sanskrit,text:g.preparation,clip:'prepare_'+id,phase:'preparation',imageId:id,weight:1},
   {title:'Version douce',sanskrit:p.sanskrit,text:g.facile,clip:'easy_'+id,phase:'facile',imageId:id,imageVariant:'easy',weight:1},
@@ -612,23 +613,24 @@ function mergedProfiles(local,remote){
   const old=map.get(p.id);if(!old){map.set(p.id,p);continue;}
   const newer=(p.modifiedAt||0)>=(old.modifiedAt||0)?p:old;
   const history=new Map([...(old.history||[]),...(p.history||[])].map(x=>[x.id,x]));
-  const masteredPoseStatus={},poseVariantStatus={};
+  const masteredPoseStatus={},poseVariantStatus={},learningPoseStatus={};
+   for(const obj of [old.learningPoseStatus||{},p.learningPoseStatus||{}])for(const [id,v] of Object.entries(obj))if(Number.isFinite(v?.at)&&v.at>(learningPoseStatus[id]?.at||0))learningPoseStatus[id]={at:v.at};
    for(const obj of [old.poseVariantStatus||{},p.poseVariantStatus||{}])for(const [id,status] of Object.entries(obj))if(!poseVariantStatus[id]||(status?.at||0)>(poseVariantStatus[id]?.at||0))poseVariantStatus[id]=status;
    for(const obj of [old.masteredPoseStatus||{},p.masteredPoseStatus||{}]){
      for(const [id,status] of Object.entries(obj)){
        if(!masteredPoseStatus[id]||(status?.at||0)>(masteredPoseStatus[id]?.at||0))masteredPoseStatus[id]=status;
      }
    }
-   map.set(p.id,{...newer,history:[...history.values()].sort((a,b)=>(a.at||0)-(b.at||0)),favorites:[...new Set([...(old.favorites||[]),...(p.favorites||[])])],masteredPoseStatus,poseVariantStatus});
+   map.set(p.id,{...newer,history:[...history.values()].sort((a,b)=>(a.at||0)-(b.at||0)),favorites:[...new Set([...(old.favorites||[]),...(p.favorites||[])])],masteredPoseStatus,poseVariantStatus,learningPoseStatus});
  }
  return [...map.values()];
 }
 function snapshot(){return {schemaVersion:1,profiles:state.profiles,activeProfileId:state.activeProfileId,exportedAt:new Date().toISOString()};}
 function ingest(data,remote=false){
  if(!data||data.schemaVersion!==1||!Array.isArray(data.profiles)||data.profiles.length>100)throw Error('Fichier de sauvegarde non reconnu.');
- const fresh=data.profiles.filter(x=>x&&typeof x.id==='string'&&typeof x.name==='string'&&Array.isArray(x.history)).map(x=>({...x,name:x.name.slice(0,50),theme:x.theme==='horizon'?'horizon':'linen',favorites:Array.isArray(x.favorites)?x.favorites.slice(0,200):[],masteredPoseStatus:Object.fromEntries(Object.entries(x.masteredPoseStatus||{}).filter(([k,v])=>typeof k==='string'&&k.length<=70&&v&&typeof v.mastered==='boolean'&&Number.isFinite(v.at)).slice(0,200).map(([k,v])=>[k,{mastered:v.mastered,at:v.at}])),poseVariantStatus:Object.fromEntries(Object.entries(x.poseVariantStatus||{}).filter(([k,v])=>typeof k==='string'&&k.length<=70&&v&&['easy','full'].includes(v.variant)&&Number.isFinite(v.at)).slice(0,200).map(([k,v])=>[k,{variant:v.variant,at:v.at}])),meditationStyle:['discrete','equilibree','enveloppante'].includes(x.meditationStyle)?x.meditationStyle:'equilibree',history:x.history.slice(-2000)}));
+ const fresh=data.profiles.filter(x=>x&&typeof x.id==='string'&&typeof x.name==='string'&&Array.isArray(x.history)).map(x=>({...x,name:x.name.slice(0,50),theme:x.theme==='horizon'?'horizon':'linen',favorites:Array.isArray(x.favorites)?x.favorites.slice(0,200):[],masteredPoseStatus:Object.fromEntries(Object.entries(x.masteredPoseStatus||{}).filter(([k,v])=>typeof k==='string'&&k.length<=70&&v&&typeof v.mastered==='boolean'&&Number.isFinite(v.at)).slice(0,200).map(([k,v])=>[k,{mastered:v.mastered,at:v.at}])),poseVariantStatus:Object.fromEntries(Object.entries(x.poseVariantStatus||{}).filter(([k,v])=>typeof k==='string'&&k.length<=70&&v&&['easy','full'].includes(v.variant)&&Number.isFinite(v.at)).slice(0,200).map(([k,v])=>[k,{variant:v.variant,at:v.at}])),learningPoseStatus:Object.fromEntries(Object.entries(x.learningPoseStatus||{}).filter(([k,v])=>k.length<=70&&Number.isFinite(v?.at)&&v.at>0).slice(0,200).map(([k,v])=>[k,{at:v.at}])),meditationStyle:['discrete','equilibree','enveloppante'].includes(x.meditationStyle)?x.meditationStyle:'equilibree',history:x.history.slice(-2000)}));
  if(!fresh.length)throw Error('Aucun profil valide.');
- if(remote&&state.profiles.length===1&&state.profiles[0].name==='Mon espace'&&!state.profiles[0].history.length&&!Object.keys(state.profiles[0].poseVariantStatus||{}).length&&!Object.keys(state.profiles[0].masteredPoseStatus||{}).length&&!state.profiles[0].favorites?.length&&!fresh.some(p=>p.id===state.profiles[0].id)){state.profiles=fresh;state.activeProfileId=fresh[0].id;}
+ if(remote&&state.profiles.length===1&&state.profiles[0].name==='Mon espace'&&!state.profiles[0].history.length&&!Object.keys(state.profiles[0].poseVariantStatus||{}).length&&!Object.keys(state.profiles[0].masteredPoseStatus||{}).length&&!Object.keys(state.profiles[0].learningPoseStatus||{}).length&&!state.profiles[0].favorites?.length&&!fresh.some(p=>p.id===state.profiles[0].id)){state.profiles=fresh;state.activeProfileId=fresh[0].id;}
  else{state.profiles=mergedProfiles(state.profiles,fresh);if(!state.profiles.some(p=>p.id===state.activeProfileId))state.activeProfileId=state.profiles[0].id;}
  save(!remote);render();
 }
@@ -697,10 +699,75 @@ async function exportData(){
  const link=document.createElement('a'),url=URL.createObjectURL(blob);
  link.href=url;link.download='SichoSana-sauvegarde-'+todayKey()+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),3000);
 }
-function notifications(){
- const supported='Notification' in window && 'serviceWorker' in navigator&& 'PushManager' in window;
- modal='<div class="modal" role="dialog" aria-modal="true"><button class="icon-btn modal-close" data-action="close">×</button><h2>Notifications</h2><p>'+ (supported?'Le navigateur est compatible avec les notifications web push.':'Cet appareil ou navigateur ne propose pas toutes les fonctions web push.')+'</p><p>Les horaires et clés VAPID ne sont pas encore configurés. Aucun rappel n’est activé automatiquement.</p><button class="secondary" data-action="close">Compris</button></div>';renderModal();
+const pushDefaults={horoscope:{enabled:true,time:'07:30'},reflection:{enabled:true,time:'08:30'},learning:{enabled:true,time:'18:30'},sequence:{enabled:true,time:'10:00',weekday:6}};
+const pushLabels={horoscope:['Horoscope du jour','Chaque jour, si ton signe est renseigné.'],reflection:['Phrase du jour','Une pensée chaque jour.'],learning:['Reprendre une posture','Après deux jours sans reprendre une posture en apprentissage.'],sequence:['Enchaînement de la semaine','Seulement si une salutation est débloquée.']};
+let pushConfig=null;
+function pushDevice(){
+ let id=localStorage.getItem('sichosana-push-device');
+ if(!id){id=Array.from(crypto.getRandomValues(new Uint8Array(20)),b=>b.toString(16).padStart(2,'0')).join('');localStorage.setItem('sichosana-push-device',id);}
+ return id;
 }
+function pushSupported(){return window.isSecureContext&&'Notification' in window&&'serviceWorker' in navigator&&'PushManager' in window;}
+function pushModal(body){modal='<div class="modal notifications-modal" role="dialog" aria-modal="true" aria-label="Notifications"><button class="icon-btn modal-close" data-action="close" aria-label="Fermer">×</button><h2>Notifications</h2>'+body+'</div>';renderModal();}
+async function notifications(){
+ if(!pushSupported()){
+  const mobile=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  return pushModal('<p>'+ (mobile?'Sur iPhone ou iPad, installe SichoSana : touche Partager, puis « Sur l’écran d’accueil ». Ouvre ensuite l’icône SichoSana et active tes rappels ici.':'Ce navigateur ne prend pas en charge les notifications Web Push.')+'</p><button class="secondary" data-action="close">Compris</button>');
+ }
+ pushModal('<p>Chargement de tes réglages…</p>');
+ try{
+  pushConfig=await Accounts.api('push/config?device='+encodeURIComponent(pushDevice()));
+  const p=pushConfig.preferences||pushDefaults,blocked=Notification.permission==='denied';
+  const reg=await navigator.serviceWorker.getRegistration();
+  const sub=reg&&await reg.pushManager.getSubscription();
+  const active=pushConfig.enabled&&!!sub&&Notification.permission==='granted';
+  const rows=Object.entries(pushLabels).map(([key,[label,description]])=>'<div class="push-setting"><label><input type="checkbox" name="'+key+'-enabled" '+(p[key].enabled?'checked':'')+'> <strong>'+label+'</strong></label><p class="muted">'+description+'</p><label>Heure <input type="time" name="'+key+'-time" value="'+escapeHTML(p[key].time)+'" required></label>'+(key==='sequence'?'<label>Jour <select name="sequence-weekday">'+['Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi','Dimanche'].map((day,i)=>'<option value="'+i+'" '+(p.sequence.weekday===i?'selected':'')+'>'+day+'</option>').join('')+'</select></label>':'')+'</div>').join('');
+  if(!$('#overlay .notifications-modal'))return;
+  pushModal('<p class="muted">Réglages pour cet appareil · profil '+escapeHTML(profile().name)+'. Horaires locaux. Aucun rappel sans ton accord.</p>'+
+    (blocked?'<p class="attention">Autorisation refusée. Réactive les notifications dans les réglages de ton appareil.</p>':'')+
+    (active?'<p>Notifications activées'+(pushConfig.profileId!==profile().id?' pour un autre profil. Enregistre pour utiliser ce profil.':'.')+'</p>':'<p>Notifications non activées sur cet appareil.</p>')+
+    '<form id="push-form">'+rows+'<button type="submit" class="primary" '+(blocked?'disabled':'')+'>'+(active?'Enregistrer les réglages':'Activer les notifications')+'</button></form>'+
+    (pushConfig.enabled?'<div class="push-actions"><button class="secondary" data-action="push-test" '+(!active?'disabled':'')+'>Envoyer un test</button><button class="secondary" data-action="push-off">Désactiver</button></div>':''));
+ }catch(e){if($('#overlay .notifications-modal'))pushModal('<p class="attention">'+escapeHTML(e.message)+'</p><button class="secondary" data-action="notifications">Réessayer</button>');}
+}
+async function enablePush(form){
+ if(!pushConfig?.publicKey||!pushSupported())return;
+ // Appelé directement par le geste utilisateur, avant toute attente réseau.
+ const permission=Notification.permission==='granted'?'granted':await Notification.requestPermission();
+ if(permission!=='granted')return notifications();
+ const fd=new FormData(form),prefs={};
+ for(const key of Object.keys(pushDefaults)){prefs[key]={enabled:fd.has(key+'-enabled'),time:fd.get(key+'-time')};if(key==='sequence')prefs[key].weekday=Number(fd.get('sequence-weekday'));}
+ const reg=await navigator.serviceWorker.ready;
+ let sub=await reg.pushManager.getSubscription();
+ if(!sub){
+  const key=pushConfig.publicKey.replace(/-/g,'+').replace(/_/g,'/');
+  const raw=Uint8Array.from(atob(key+'='.repeat((4-key.length%4)%4)),c=>c.charCodeAt(0));
+  sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:raw});
+ }
+ await autoSync(true);
+ await Accounts.api('push/subscribe',{method:'POST',body:JSON.stringify({deviceId:pushDevice(),profileId:profile().id,timezone:Intl.DateTimeFormat().resolvedOptions().timeZone||'Europe/Paris',subscription:sub.toJSON(),preferences:prefs})});
+ notice('Notifications enregistrées sur cet appareil.');return notifications();
+}
+async function disablePush(){
+ await Accounts.api('push/unsubscribe',{method:'POST',body:JSON.stringify({deviceId:pushDevice()})});
+ const reg=await navigator.serviceWorker.getRegistration(),sub=reg&&await reg.pushManager.getSubscription();
+ if(sub)await sub.unsubscribe();
+ notice('Notifications désactivées.');return notifications();
+}
+function openPushRoute(){
+ if(!Accounts.loggedIn()||!state||session)return;
+ const hash=location.hash;
+ if(!hash.startsWith('#push='))return;
+ let target;try{target=JSON.parse(decodeURIComponent(hash.slice(6)));}catch(_){return;}
+ history.replaceState(null,'',location.pathname+location.search);
+ const p=state.profiles.find(x=>x.id===target.profileId);
+ if(p&&state.activeProfileId!==p.id){state.activeProfileId=p.id;save(false);}
+ if(target.route==='astro'){page='astro';astroPeriod='daily';render();refreshAstrology();}
+ else if(target.route==='reflection'||target.route==='home'){page='home';render();if(target.route==='reflection')$('.reflection-card')?.scrollIntoView({block:'center'});}
+ else if(typeof target.route==='string'&&target.route.startsWith('pose:')){page='yoga';yogaTab='postures';render();poseModal(target.route.slice(5));}
+ else if(typeof target.route==='string'&&target.route.startsWith('sequence:')){page='yoga';yogaTab='seances';routineFilter='Tous';render();$('.salutations-section')?.scrollIntoView({block:'start'});}
+}
+window.addEventListener('hashchange',openPushRoute);
 async function handle(action,value){
  if(action==='check-version')return checkVersion();
  if(action==='page'){if(session)abortSession();page=value;render();if(page==='profile'||page==='admin')checkVersion();if(page==='admin')await Accounts.refreshAdmin();if(page==='astro'||page==='home'){astroPeriod=page==='home'?'daily':astroPeriod;refreshAstrology();}window.scrollTo(0,0);return;}
@@ -735,6 +802,8 @@ async function handle(action,value){
  if(action==='astro-period'){astroPeriod=value;astrologyLive=null;render();refreshAstrology();return;}
  if(action==='replay-voice'){if(session)return playVoice(activeClip(session));return;}
  if(action==='notifications')return notifications();
+ if(action==='push-off')return disablePush();
+ if(action==='push-test'){const r=await Accounts.api('push/test',{method:'POST',body:JSON.stringify({deviceId:pushDevice()})});return notice(r.sent?'Notification de test envoyée au service push.':'Envoi de test échoué. Vérifie les autorisations.');}
 }
 /* iOS : les sélecteurs se pilotent au toucher ou à la souris par glissement,
    en plus du clic, sans bloquer le défilement vertical ni le clavier. */
@@ -791,6 +860,7 @@ document.addEventListener('click',(e)=>{
  Promise.resolve(handle(target.dataset.action,target.dataset.value||'')).catch(err=>notice(err.message));
 });
 document.addEventListener('submit',(e)=>{
+ if(e.target.id==='push-form'){e.preventDefault();enablePush(e.target).catch(err=>notice(err.message));return;}
  const form=e.target.closest('form[data-account-form]');if(!form)return;
  e.preventDefault();Accounts.onSubmit(form).catch(err=>notice(err.message));
 });
@@ -829,7 +899,7 @@ async function init(){
     state=await dbRead('account:'+user.id)||initialState();
     if(!state.profiles?.length)state=initialState();
     page='home';render();
-    if(!user.mustChangePassword){await autoSync(true);refreshAstrology();}
+    if(!user.mustChangePassword){await autoSync(true);refreshAstrology();openPushRoute();}
    },
    welcome:async user=>{
     const key='welcome:'+user.id;

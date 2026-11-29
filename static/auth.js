@@ -130,6 +130,7 @@ export async function onAction(action,target){
   mode=action.replace('show-','');callbacks.render();return;
  }
  if(action==='logout'){
+  try{if('serviceWorker' in navigator){const reg=await navigator.serviceWorker.getRegistration();const sub=reg?.pushManager&&await reg.pushManager.getSubscription();if(sub)await sub.unsubscribe();}}catch(e){}
   try{await api('auth/logout',{method:'POST',body:'{}'});}catch(e){}
   session=null;await callbacks.write('auth',null);await callbacks.exit();
   mode='login';callbacks.render();return;

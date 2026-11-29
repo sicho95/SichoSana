@@ -1,6 +1,7 @@
 FROM python:3.12-slim
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 SICHOSANA_WEB_ROOT=/app/static SICHOSANA_DATA_DIR=/data SICHOSANA_PORT=8080
 WORKDIR /app
+RUN pip install --no-cache-dir 'pywebpush==2.5.0' tzdata
 RUN groupadd --gid 10001 sichosana && useradd --uid 10001 --gid 10001 --no-create-home sichosana
 COPY static/ /app/static/
 COPY server/ /app/server/

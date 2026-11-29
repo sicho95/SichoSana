@@ -18,7 +18,7 @@ from collections import defaultdict, deque
 from http import HTTPStatus
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlsplit, unquote, parse_qs
-from server import accounts, astrology
+from server import accounts, astrology, push
 
 BASE = Path(__file__).resolve().parents[1]
 STATIC = Path(os.environ.get("SICHOSANA_WEB_ROOT", BASE / "static")).resolve()
@@ -82,6 +82,7 @@ def initialize():
                         (pose["id"], json.dumps(pose, ensure_ascii=False), "sichosana-curated", None, int(time.time()))
                     )
         accounts.init_schema(c)
+        push.init_schema(c)
         # Chargé depuis un instantané figé versionné, et jamais depuis une API pendant la pratique.
         frozen = STATIC / "data" / "yoga-api-library.json"
         if frozen.is_file():
@@ -404,6 +405,8 @@ class Handler(SimpleHTTPRequestHandler):
     def do_GET(self):
         path = urlsplit(self.path).path
         try:
+            if push.api(self, 'GET', path, connection):
+                return
             if accounts.api(self, 'GET', path, connection):
                 return
             if path == "/astro/lecture":
@@ -424,7 +427,7 @@ class Handler(SimpleHTTPRequestHandler):
                 params=parse_qs(urlsplit(self.path).query)
                 return self.json_response(200, astrology.daily(params.get('sign',[''])[0], params.get('period',['daily'])[0]))
             if path == "/api/health":
-                return self.json_response(200, {"status": "ok", "storage": "sqlite", "version": "2.3.2", "build": "20261129-r3"})
+                return self.json_response(200, {"status": "ok", "storage": "sqlite", "version": "2.3.2", "build": "20261129-r4"})
             if path == "/api/v1/public-config":
                 return self.json_response(200, {"donationUrl": donation_destination()})
             if path == "/api/v1/media/original-status":
@@ -453,6 +456,8 @@ class Handler(SimpleHTTPRequestHandler):
         try:
             if path.startswith('/api/v1/auth/') and too_many_attempts(self.client_address[0]):
                 return self.json_response(429, {'error': 'Trop de tentatives. Réessaye dans quelques minutes.'})
+            if push.api(self, 'POST', path, connection):
+                return
             if accounts.api(self, 'POST', path, connection):
                 return
             if path not in ("/api/v1/groups", "/api/v1/pair"):
@@ -519,6 +524,12 @@ def main():
     mail_thread = threading.Thread(target=deliver_emails_forever,
                                    name="sichosana-mail-outbox", daemon=True)
     mail_thread.start()
+    def deliver_push_forever():
+        while not stop_emails.wait(45):
+            if os.environ.get('SICHOSANA_TEST_MODE') == '1':continue
+            try:push.deliver(connection,STATIC)
+            except Exception as exc:LOGGER.warning('Web Push indisponible (%s)',type(exc).__name__)
+    threading.Thread(target=deliver_push_forever,name='sichosana-push',daemon=True).start()
     LOGGER.info("SichoSana ready at %s:%s, SQLite %s", HOST, PORT, DB_PATH)
     try:
         server.serve_forever()
