@@ -12,3 +12,6 @@ Neuf transitions contextuelles pour les dix passages des deux séries (chat vers
 
 ## Ajustement du rythme enfants
 Progression manuelle OU automatique après 120 secondes actives par jeu (consigne, mouvement, repos compris). Le bouton Pause suspend le délai. Même transition contextuelle dans les deux cas, nouveau délai à chaque étape. Les durées de 6 et 8 minutes restent indicatives ; plafond de 12 minutes actives pour six jeux en laissant l'automatisme avancer, hors pause et retours en arrière. Aucun maintien immobile imposé. Ce réglage remplace le fonctionnement exclusivement manuel décrit précédemment.
+
+## Recette du 29 novembre
+Archive enfants reçue, neuf empreintes validées. Le téléchargement par les pages Unsplash a échoué HTTP 401. Le manifeste référence désormais les URL publiques des images relevées sur les pages des auteurs, et leurs noms. La récupération de ces fichiers depuis le runner doit encore être confirmée ; les visuels sont ensuite stockés localement. Après recette et validation sur Nestor, inventorier les commits non intégrés, fusionner la version validée vers main, conserver les versions de secours avec tags et retirer uniquement les branches et archives redondantes. Aucun nettoyage destructif avant validation.

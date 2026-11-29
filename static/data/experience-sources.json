@@ -17,121 +17,161 @@
       "source": "https://unsplash.com/photos/woman-meditating-peacefully-on-a-yoga-mat-outdoors-ahSmXcBtej4",
       "photoId": "ahSmXcBtej4",
       "caption": "Assise calme dans un parc",
-      "contain": true
+      "contain": true,
+      "imageUrl": "https://images.unsplash.com/photo-1758274529488-de77fa2e7773?auto=format&fit=crop&fm=jpg&q=85&w=1600",
+      "author": "Vitaly Gariev"
     },
     "yoga-vinyasa-fluide": {
       "source": "https://unsplash.com/photos/woman-practicing-yoga-warrior-ii-pose-on-mat-1XPPzfeuhE4",
       "photoId": "1XPPzfeuhE4",
       "caption": "Guerrier II",
-      "contain": true
+      "contain": true,
+      "imageUrl": "https://images.unsplash.com/photo-1767611134797-b596a27a1aea?auto=format&fit=crop&fm=jpg&q=85&w=1600",
+      "author": "Margaret Young"
     },
     "yoga-eveil-doux": {
       "source": "https://unsplash.com/photos/woman-meditating-in-a-park-with-arms-raised-AvJpaoRuA80",
       "photoId": "AvJpaoRuA80",
       "caption": "Étirement doux bras levés",
-      "contain": true
+      "contain": true,
+      "imageUrl": "https://images.unsplash.com/photo-1758274530033-397c9d96b672?auto=format&fit=crop&fm=jpg&q=85&w=1600",
+      "author": "Vitaly Gariev"
     },
     "yoga-soir-calme": {
       "source": "https://unsplash.com/photos/silhouette-of-woman-sitting-by-the-seashore-during-sunset-oQ7Y1cU-Rlg",
       "photoId": "oQ7Y1cU-Rlg",
       "caption": "Repos au coucher du soleil",
-      "contain": true
+      "contain": true,
+      "imageUrl": "https://images.unsplash.com/photo-1533012562945-b003ce1d3269?auto=format&fit=crop&fm=jpg&q=85&w=1600",
+      "author": "Ash Edmonds"
     },
     "yoga-equilibre": {
       "source": "https://unsplash.com/photos/woman-practicing-yoga-tree-pose-in-living-room-lAL7ORvJEIc",
       "photoId": "lAL7ORvJEIc",
       "caption": "Posture de l’arbre",
-      "contain": true
+      "contain": true,
+      "imageUrl": "https://images.unsplash.com/photo-1758599880598-1e8c8bb237a4?auto=format&fit=crop&fm=jpg&q=85&w=1600",
+      "author": "Vitaly Gariev"
     },
     "yoga-detente": {
       "source": "https://unsplash.com/photos/woman-stretching-on-a-yoga-mat-indoors-FJ3_Pmtkn6M",
       "photoId": "FJ3_Pmtkn6M",
       "caption": "Mobilité en position assise",
-      "contain": true
+      "contain": true,
+      "imageUrl": "https://images.unsplash.com/photo-1758599879178-e5be0375dee9?auto=format&fit=crop&fm=jpg&q=85&w=1600",
+      "author": "Vitaly Gariev"
     },
     "yoga-salutation-soleil": {
       "source": "https://unsplash.com/photos/sunlight-breaking-through-mountain-peaks-at-dawn-tpxy36Pe8qU",
       "photoId": "tpxy36Pe8qU",
       "caption": "Lever du soleil en montagne",
-      "contain": false
+      "contain": false,
+      "imageUrl": "https://images.unsplash.com/photo-1755529582689-7a158b8f9183?auto=format&fit=crop&fm=jpg&q=85&w=1600",
+      "author": "Pascal Brändle"
     },
     "yoga-salutation-lune": {
       "source": "https://unsplash.com/photos/the-moon-is-seen-over-the-mountains-at-night-1niS1_iWdjk",
       "photoId": "1niS1_iWdjk",
       "caption": "Lune au-dessus des montagnes",
-      "contain": false
+      "contain": false,
+      "imageUrl": "https://images.unsplash.com/photo-1706814505858-eb58559ecf48?auto=format&fit=crop&fm=jpg&q=85&w=1600",
+      "author": "Michael Starkie"
     },
     "med-respirer": {
       "source": "https://unsplash.com/photos/misty-forest-and-lake-at-dawn-dM_tAwFnOW8",
       "photoId": "dM_tAwFnOW8",
       "caption": "Lac paisible à l’aube",
-      "contain": false
+      "contain": false,
+      "imageUrl": "https://images.unsplash.com/photo-1779591059800-82ed42a1dada?auto=format&fit=crop&fm=jpg&q=85&w=1600",
+      "author": "Ryleigh Henschen"
     },
     "med-ancrage": {
       "source": "https://unsplash.com/photos/a-stream-in-a-forest-wZcCVy7WTKI",
       "photoId": "wZcCVy7WTKI",
       "caption": "Ruisseau forestier",
-      "contain": false
+      "contain": false,
+      "imageUrl": "https://images.unsplash.com/photo-1664118812606-eeb905fb6d77?auto=format&fit=crop&fm=jpg&q=85&w=1600",
+      "author": "Jue Huang"
     },
     "med-detente": {
       "source": "https://unsplash.com/photos/misty-lake-with-trees-reflecting-at-sunrise-X-5anbBcZik",
       "photoId": "X-5anbBcZik",
       "caption": "Eau calme et reflets",
-      "contain": false
+      "contain": false,
+      "imageUrl": "https://images.unsplash.com/photo-1768518328612-f6529fc5adfc?auto=format&fit=crop&fm=jpg&q=85&w=1600",
+      "author": "Dan Crile"
     },
     "med-sommeil": {
       "source": "https://unsplash.com/photos/crescent-moon-in-a-serene-twilight-sky-with-clouds-NDXEunYZcQE",
       "photoId": "NDXEunYZcQE",
       "caption": "Croissant de lune au crépuscule",
-      "contain": false
+      "contain": false,
+      "imageUrl": "https://images.unsplash.com/photo-1779462303506-c46eb40de2c9?auto=format&fit=crop&fm=jpg&q=85&w=1600",
+      "author": "Dejan Zakic"
     },
     "med-gratitude": {
       "source": "https://unsplash.com/photos/a-cup-of-tea-sitting-on-top-of-a-table-next-to-a-window-SVoqT1Nh518",
       "photoId": "SVoqT1Nh518",
       "caption": "Tasse de thé près d’une fenêtre",
-      "contain": false
+      "contain": false,
+      "imageUrl": "https://images.unsplash.com/photo-1633945984522-a19268cc75ad?auto=format&fit=crop&fm=jpg&q=85&w=1600",
+      "author": "sonia jahandari"
     },
     "med-clarte": {
       "source": "https://unsplash.com/photos/mountain-landscape-with-a-lake-and-morning-mist-n6ENxJilEK8",
       "photoId": "n6ENxJilEK8",
       "caption": "Horizon et montagnes",
-      "contain": false
+      "contain": false,
+      "imageUrl": "https://images.unsplash.com/photo-1759478439124-c63f4f2ddbb5?auto=format&fit=crop&fm=jpg&q=85&w=1600",
+      "author": "Niklas Jonasson"
     },
     "med-pause-minute": {
       "source": "https://unsplash.com/photos/a-woman-sitting-on-a-window-sill-holding-a-cup-of-tea-bs1Mm0xHQNE",
       "photoId": "bs1Mm0xHQNE",
       "caption": "Instant de pause",
-      "contain": true
+      "contain": true,
+      "imageUrl": "https://images.unsplash.com/photo-1728931710079-5fff6ae56b89?auto=format&fit=crop&fm=jpg&q=85&w=1600",
+      "author": "Kelly Sikkema"
     },
     "med-pression": {
       "source": "https://unsplash.com/photos/sunlight-streaming-through-misty-forest-o7_pjm0V9-A",
       "photoId": "o7_pjm0V9-A",
       "caption": "Rayons de soleil dans les arbres",
-      "contain": false
+      "contain": false,
+      "imageUrl": "https://images.unsplash.com/photo-1793024943995-f0f630995f13?auto=format&fit=crop&fm=jpg&q=85&w=1600",
+      "author": "Pascal Debrunner"
     },
     "med-emotions": {
       "source": "https://unsplash.com/photos/pink-cherry-blossoms-on-a-tree-branch-HQJoZCyNcbg",
       "photoId": "HQJoZCyNcbg",
       "caption": "Fleurs de cerisier",
-      "contain": false
+      "contain": false,
+      "imageUrl": "https://images.unsplash.com/photo-1775315877321-9d69fc83af40?auto=format&fit=crop&fm=jpg&q=85&w=1600",
+      "author": "ayumi kubo"
     },
     "med-confiance": {
       "source": "https://unsplash.com/photos/winding-mountain-road-bathed-in-golden-hour-light-zHRtKTttbKg",
       "photoId": "zHRtKTttbKg",
       "caption": "Chemin de montagne",
-      "contain": false
+      "contain": false,
+      "imageUrl": "https://images.unsplash.com/photo-1768935452457-bee8051f8267?auto=format&fit=crop&fm=jpg&q=85&w=1600",
+      "author": "Grianghraf"
     },
     "med-bienveillance": {
       "source": "https://unsplash.com/photos/a-pink-lotus-flower-blooms-among-large-green-leaves-tGq2sDOLazA",
       "photoId": "tGq2sDOLazA",
       "caption": "Lotus rose",
-      "contain": false
+      "contain": false,
+      "imageUrl": "https://images.unsplash.com/photo-1782740728053-559d62d50279?auto=format&fit=crop&fm=jpg&q=85&w=1600",
+      "author": "Kaitlin 99"
     },
     "med-lacher-prise": {
       "source": "https://unsplash.com/photos/dandelion-seeds-are-blowing-away-in-the-wind-l67bvI4haaI",
       "photoId": "l67bvI4haaI",
       "caption": "Graines de pissenlit dans le vent",
-      "contain": false
+      "contain": false,
+      "imageUrl": "https://images.unsplash.com/photo-1745781767476-ae724defb08c?auto=format&fit=crop&fm=jpg&q=85&w=1600",
+      "author": "Jahanzeb Ahsan"
     }
   }
 }

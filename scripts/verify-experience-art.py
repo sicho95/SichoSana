@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Build once in CI from explicit sources and verify all local files offline."""
 import json,zipfile,sys,hashlib,io,time,re
-from html.parser import HTMLParser
-from urllib.parse import urlsplit,urlunsplit
+from urllib.parse import urlsplit
 from urllib.request import Request,urlopen
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]
@@ -16,11 +15,6 @@ assert len({p['source'] for p in photos.values()})==len(photos)
 folder=root/'static/media/experience'
 manifest_path=root/'static/data/experience-art.json'
 archive=root/'SichoSana_enfants_v232.zip'
-class Meta(HTMLParser):
-    def __init__(self):super().__init__();self.image=None
-    def handle_starttag(self,tag,attrs):
-        a=dict(attrs)
-        if tag=='meta' and a.get('property')=='og:image':self.image=a.get('content')
 def download(url,limit):
     req=Request(url,headers={'User-Agent':'SichoSana/2.3.2 (wellness application; licensed images)','Accept':'*/*'})
     with urlopen(req,timeout=35) as r:
@@ -39,15 +33,11 @@ def build_photo(item,out):
     errors=[]
     for attempt in range(3):
         try:
-            parser=Meta()
-            try:
-                parser.feed(download(source,8_000_000).decode('utf-8','replace'))
-                u=urlsplit(parser.image or '')
-                if u.hostname!='images.unsplash.com':raise ValueError('Image publique non disponible')
-                direct=urlunsplit((u.scheme,u.netloc,u.path,'auto=format&w=1600&q=85',''))
-                raw=download(direct,12_000_000)
-            except Exception:
-                raw=download('https://unsplash.com/photos/'+item['photoId']+'/download?force=true&w=1600',12_000_000)
+            direct=item['imageUrl']
+            u=urlsplit(direct)
+            assert u.scheme=='https' and u.hostname=='images.unsplash.com'
+            assert re.fullmatch(r'/photo-[0-9]+-[a-f0-9]+',u.path)
+            raw=download(direct,12_000_000)
             with Image.open(io.BytesIO(raw)) as original:
                 image=ImageOps.exif_transpose(original).convert('RGB')
             if min(image.size)<250:raise ValueError('Résolution insuffisante')
