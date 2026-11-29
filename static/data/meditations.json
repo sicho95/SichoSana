@@ -3292,7 +3292,8 @@
       "papillon>tortue": "Relâche tes pieds, tourne-toi et mets-toi à genoux. Recule un peu les fesses et laisse tes bras devant toi.",
       "tortue>ballon": "Redresse-toi lentement et assieds-toi comme tu veux. Pose tes mains sur ton ventre.",
       "ballon>dodo": "Enlève les mains de ton ventre et allonge-toi doucement sur le dos, si tu en as envie."
-    }
+    },
+    "autoAdvanceSeconds": 120
   },
   "guideIntervals": {
     "discrete": 50,

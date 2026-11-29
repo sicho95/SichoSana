@@ -9,3 +9,6 @@ Durée indicative : explorateur 6 minutes, animaux 8 minutes. La progression se 
 
 ## Transitions enfants
 Neuf transitions contextuelles pour les dix passages des deux séries (chat vers papillon partagé). Un clip de préparation par posture et un encouragement distinct après installation. Transition en appuyant sur Suivante, puis encouragement vers 20 secondes ; aucune progression de posture automatique. En revenant en arrière, consigne d'installation de la posture cible. Vérification des durées audio et test navigateur dédiés.
+
+## Ajustement du rythme enfants
+Progression manuelle OU automatique après 120 secondes actives par jeu (consigne, mouvement, repos compris). Le bouton Pause suspend le délai. Même transition contextuelle dans les deux cas, nouveau délai à chaque étape. Les durées de 6 et 8 minutes restent indicatives ; plafond de 12 minutes actives pour six jeux en laissant l'automatisme avancer, hors pause et retours en arrière. Aucun maintien immobile imposé. Ce réglage remplace le fonctionnement exclusivement manuel décrit précédemment.

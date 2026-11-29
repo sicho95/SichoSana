@@ -446,12 +446,12 @@ test('v231: couvertures uniques sans diamant et deux séries enfants illustrées
  for(const path of covers){const response=await page.request.get(new URL(path,url).href);expect(response.ok()).toBe(true);}
  await page.locator('[data-action="yoga-tab"][data-value="enfants"]').click();
  await expect(page.locator('.kids-card')).toHaveCount(2);
+ await page.clock.install();
  await page.locator('[data-action="start-kids"][data-value="petit-explorateur"]').click();
  await expect(page.locator('.practice-heading')).toContainText('Yoga des petits');
  await expect(page.locator('.session-pose-image img')).toHaveAttribute('src','/media/experience/kid-montagne.webp');
  await expect(page.locator('.practice-instructions h2')).toHaveText('Je grandis');
- await page.clock.install();
- await page.clock.fastForward(9*60*1000);
+ await page.clock.fastForward(60000);
  await expect(page.locator('.practice-instructions h2')).toHaveText('Je grandis');
  await expect(page.locator('.practice-heading .pill')).toHaveText('Étape 1 sur 6');
  await page.locator('[data-action="next-step"]').click();
@@ -461,6 +461,14 @@ test('v231: couvertures uniques sans diamant et deux séries enfants illustrées
  await page.clock.fastForward(25000);
  await expect(page.locator('.practice-instructions p')).toContainText('Bravo !');
  await expect(page.locator('.practice-heading .pill')).toHaveText('Étape 2 sur 6');
+ await page.locator('[data-action="pause"]').click();
+ await page.clock.fastForward(180000);
+ await expect(page.locator('.practice-heading .pill')).toHaveText('Étape 2 sur 6');
+ await page.locator('[data-action="pause"]').click();
+ await page.clock.fastForward(96000);
+ await expect(page.locator('.practice-heading .pill')).toHaveText('Étape 3 sur 6');
+ await expect(page.locator('.practice-instructions h2')).toHaveText('La grande étoile');
+ await expect(page.locator('.practice-instructions p')).toContainText('Redescends les bras');
  await page.locator('[data-action="cancel-session"]').click();
  await expect(page.locator('.kids-card')).toHaveCount(2);
 });

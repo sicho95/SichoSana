@@ -19,6 +19,7 @@ class ExperienceTests(unittest.TestCase):
         data=json.loads((ROOT/'static/data/meditations.json').read_text())['kids']
         self.assertEqual(len(data['poses']),9)
         self.assertEqual(len(data['series']),2)
+        self.assertEqual(data['autoAdvanceSeconds'],120)
         for p in data['poses']:
             self.assertTrue(p['hold'] and p['hold']!=p['text'])
         expected=set()
