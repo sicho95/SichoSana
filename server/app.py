@@ -289,6 +289,10 @@ def original_art_status(root):
 
 class Handler(SimpleHTTPRequestHandler):
     server_version = "SichoSana/2.3"
+    # MIME explicites : certains navigateurs appliquent strictement nosniff.
+    extensions_map = {**SimpleHTTPRequestHandler.extensions_map,
+                      ".jpg":"image/jpeg", ".jpeg":"image/jpeg",
+                      ".png":"image/png", ".webp":"image/webp"}
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=str(STATIC), **kwargs)
@@ -420,7 +424,7 @@ class Handler(SimpleHTTPRequestHandler):
                 params=parse_qs(urlsplit(self.path).query)
                 return self.json_response(200, astrology.daily(params.get('sign',[''])[0], params.get('period',['daily'])[0]))
             if path == "/api/health":
-                return self.json_response(200, {"status": "ok", "storage": "sqlite", "version": "2.3.2", "build": "20261129-r1"})
+                return self.json_response(200, {"status": "ok", "storage": "sqlite", "version": "2.3.2", "build": "20261129-r2"})
             if path == "/api/v1/public-config":
                 return self.json_response(200, {"donationUrl": donation_destination()})
             if path == "/api/v1/media/original-status":

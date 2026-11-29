@@ -392,7 +392,7 @@ test('v231: nom sanskrit et consigne de maintien différente après transition',
  await expect(page.locator('.pose-sanskrit')).toContainText('Tāḍāsana');
  await page.locator('[data-action="next-step"]').click();
  await expect(page.locator('.pose-sanskrit')).toContainText('Adho Mukha Śvānāsana');
- await expect(page.locator('.session-pose-image img')).toHaveAttribute('src','/media/variants/adho-mukha-easy.png');
+ await expect(page.locator('.session-pose-image img')).toHaveAttribute('src','/media/compat/variants/adho-mukha-easy.jpg');
  await expect.poll(()=>page.locator('.session-pose-image img').evaluate(n=>n.complete&&n.naturalWidth>0)).toBe(true);
  await expect(page.locator('.transition-label')).toBeVisible();
  const entry=await page.locator('.practice-instructions p').textContent();
@@ -401,7 +401,7 @@ test('v231: nom sanskrit et consigne de maintien différente après transition',
  const hold=await page.locator('.practice-instructions p').textContent();
  expect(hold).not.toBe(entry);expect(hold).toContain('nuque');
  await page.locator('[data-action="switch-variant"]').click();
- await expect(page.locator('.session-pose-image img')).toHaveAttribute('src','/media/original/adho-mukha.png');
+ await expect(page.locator('.session-pose-image img')).toHaveAttribute('src','/media/compat/original/adho-mukha.jpg');
  await expect(page.locator('.transition-label')).toContainText('Adaptation');
  await expect(page.locator('.practice-instructions p')).toContainText('paumes au sol');
 });
@@ -449,13 +449,13 @@ test('v231: couvertures uniques sans diamant et deux séries enfants illustrées
  await page.clock.install();
  await page.locator('[data-action="start-kids"][data-value="petit-explorateur"]').click();
  await expect(page.locator('.practice-heading')).toContainText('Yoga des petits');
- await expect(page.locator('.session-pose-image img')).toHaveAttribute('src','/media/experience/kid-montagne.webp');
+ await expect(page.locator('.session-pose-image img')).toHaveAttribute('src','/media/compat/experience/kid-montagne.jpg');
  await expect(page.locator('.practice-instructions h2')).toHaveText('Je grandis');
  await page.clock.fastForward(60000);
  await expect(page.locator('.practice-instructions h2')).toHaveText('Je grandis');
  await expect(page.locator('.practice-heading .pill')).toHaveText('Étape 1 sur 6');
  await page.locator('[data-action="next-step"]').click();
- await expect(page.locator('.session-pose-image img')).toHaveAttribute('src','/media/experience/kid-soleil.webp');
+ await expect(page.locator('.session-pose-image img')).toHaveAttribute('src','/media/compat/experience/kid-soleil.jpg');
  await expect(page.locator('.practice-instructions h2')).toHaveText('Bonjour soleil');
  await expect(page.locator('.practice-instructions p')).toContainText('On reste debout');
  await page.clock.fastForward(25000);
@@ -499,5 +499,25 @@ test('v231: méditations cadencées et même vitesse de lecture',async({page})=>
  }
  const clips=await page.evaluate(()=>window.__medClips.filter(x=>x.src.includes('/med_sommeil_')));
  expect(clips.length).toBeGreaterThanOrEqual(6);
- expect(clips.every(x=>x.rate===1&&x.src.includes('/vivienne-fr-v7/'))).toBe(true);
+ expect(clips.every(x=>x.rate===1&&x.src.includes('/vivienne-fr-v8/'))).toBe(true);
+});
+
+test('v231: JPEG standard et repli vers le même original',async({page})=>{
+ await page.setViewportSize({width:390,height:844});await signIn(page);
+ await page.locator('#bottomnav [data-value="yoga"]').click();
+ const cover=page.locator('.session-cover img').first();
+ await expect(cover).toHaveAttribute('src',/\/media\/compat\/experience\/.*\.jpg$/);
+ const imageUrl=await cover.getAttribute('src');
+ const response=await page.request.get(new URL(imageUrl,url).href);
+ expect(response.headers()['content-type']).toContain('image/jpeg');
+ await expect.poll(()=>cover.evaluate(n=>n.complete&&n.naturalWidth>0)).toBe(true);
+ await cover.evaluate(n=>n.dispatchEvent(new Event('error')));
+ await expect(cover).toHaveAttribute('src',/\/media\/experience\/.*\.webp$/);
+ await page.locator('[data-action="yoga-tab"][data-value="enfants"]').click();
+ await page.locator('[data-action="start-kids"][data-value="petit-explorateur"]').click();
+ const pic=page.locator('.session-pose-image img');
+ await expect(pic).toHaveAttribute('src','/media/compat/experience/kid-montagne.jpg');
+ await expect.poll(()=>pic.evaluate(n=>n.complete&&n.naturalWidth>0)).toBe(true);
+ await expect(page.locator('.session-pose-image')).toHaveCSS('background-color','rgba(0, 0, 0, 0)');
+ await expect(pic).toHaveCSS('object-fit','contain');
 });

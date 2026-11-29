@@ -18,3 +18,6 @@ Archive enfants reçue, neuf empreintes validées. Le téléchargement par les p
 
 ## Correctif installation QNAP
 Le commit de livraison contient 160 174 651 octets de fichiers, dont les anciens packs et archives de transfert conservés avant nettoyage. La limite compressée héritée de 150 Mo a bloqué la préparation sur Nestor. Portée à 220 Mo, limite décompressée inchangée à 300 Mo et limite par fichier inchangée à 30 Mo. Contrôles de chemins, doublons, intégrité, tests et retour arrière conservés. Le nettoyage des anciens assets fera l'objet d'une étape après validation réelle.
+
+## r2 — retour terrain
+Version installée v2.3.2-r1 confirmée. 101 JPEG RGB standard (58 originaux, 14 variantes, 29 nouveaux visuels) issus des sources validées, sans chargement différé ni traitement spécifique à Alexa, avec repli vers le même original et type MIME explicite. Fond transparent sans cadre gris, masque doux progressif si pris en charge ; texte enfant compact. Nouveau pack V8 : 27 phrases enfants réécrites avec amorce française, vérification des empreintes des 476 fichiers adultes/méditation inchangés. La synthèse multilingue ne permet pas de garantir l'accent par contrôle de hash ; audition réelle obligatoire. Contrôle fonctionnel Echo Show restant. Notifications et nettoyage après recette terrain.

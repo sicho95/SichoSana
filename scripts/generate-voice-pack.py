@@ -39,14 +39,27 @@ def clips(catalog, yoga, guidance, salutations, transitions):
                     continue
                 seen[key]=text
                 found.append((key,text,"meditation"))
+    # Les titres affichés restent inchangés. Pour la voix multilingue,
+    # amorcer chaque enregistrement enfant par une phrase française naturelle,
+    # jamais un nom isolé : cela réduit les bascules de langue automatiques.
+    kid_openings={
+        "montagne":"On va grandir comme une montagne. ",
+        "soleil":"On va dire bonjour au soleil. ",
+        "chat":"On va jouer au petit chat. ",
+        "papillon":"On va faire le papillon. ",
+        "tortue":"On va se mettre comme une petite tortue. ",
+        "etoile":"On va faire une grande étoile. ",
+        "ballon":"On va sentir notre petit ballon. ",
+        "dodo":"On va faire un petit dodo. ",
+        "salut":"On va se dire au revoir. ",
+    }
     for pose in catalog.get("kids",{}).get("poses",[]):
-        found.append(("kid_"+pose["id"],pose["name"]+". "+pose["text"],"yoga"))
-        found.append(("kid_hold_"+pose["id"],pose["hold"],"yoga"))
+        found.append(("kid_"+pose["id"],kid_openings[pose["id"]]+pose["text"],"yoga"))
+        found.append(("kid_hold_"+pose["id"],"Tu peux continuer à ton rythme. "+pose["hold"],"yoga"))
     kids=catalog.get("kids",{})
-    kid_index={p["id"]:p for p in kids.get("poses",[])}
     for route,text in kids.get("routes",{}).items():
         start,end=route.split(">")
-        found.append(("kid_transition_"+start+"_"+end,kid_index[end]["name"]+". "+text,"yoga"))
+        found.append(("kid_transition_"+start+"_"+end,"Et maintenant, "+kid_openings[end][0].lower()+kid_openings[end][1:]+text,"yoga"))
     # Même identité Vivienne pour les consignes de yoga et les méditations.
     for pose in yoga.get("poses", []):
         text = (spoken_title(pose) + pose.get("instructions", "") + " " + pose.get("prudence", "")).strip()
@@ -84,7 +97,7 @@ def clips(catalog, yoga, guidance, salutations, transitions):
 async def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--catalog", type=Path, default=Path("static/data/meditations.json"))
-    parser.add_argument("--out", type=Path, default=Path("static/voice/vivienne-fr-v7"))
+    parser.add_argument("--out", type=Path, default=Path("static/voice/vivienne-fr-v8"))
     parser.add_argument("--yoga", type=Path, default=Path("static/data/yoga.json"))
     parser.add_argument("--guidance", type=Path, default=Path("static/data/pose-guidance.json"))
     parser.add_argument("--salutations", type=Path, default=Path("static/data/salutations.json"))

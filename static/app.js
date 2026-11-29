@@ -3,7 +3,7 @@
 'use strict';
 import * as Accounts from './auth.js';
 const $ = (s) => document.querySelector(s);
-const APP_VERSION='2.3.2', UI_BUILD='20261129-r1';
+const APP_VERSION='2.3.2', UI_BUILD='20261129-r2';
 let serverVersion=null, serverBuild=null, versionChecked=false;
 function versionPanel(){return '<section class="card version-panel"><h2>À propos de SichoSana</h2><p id="ui-version">Application : '+APP_VERSION+' · '+UI_BUILD+'</p><p id="server-version">Serveur : '+escapeHTML((serverVersion?(serverVersion+(serverBuild?' · '+serverBuild:'')):(versionChecked?'indisponible':'vérification…')))+'</p>'+(serverVersion&&(serverVersion!==APP_VERSION||(serverBuild&&serverBuild!==UI_BUILD))?'<p class="attention">Versions différentes. Actualise l’application avant de poursuivre.</p>':'')+'<button class="secondary" data-action="check-version">Vérifier la version</button></section>';}
 async function checkVersion(){try{const r=await fetch('/api/health',{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();serverVersion=typeof d.version==='string'?d.version:null;serverBuild=typeof d.build==='string'?d.build:null;}catch(_){serverVersion=null;}versionChecked=true;if(!session&&(page==='profile'||page==='admin')&&Accounts.loggedIn()&&!Accounts.mustChangePassword())render();}
@@ -81,12 +81,17 @@ function salutationSection(){
  '<p class="muted">Le soleil dynamise, la lune invite à ralentir. Découvre chaque posture individuellement puis confirme quand elle devient confortable.</p>'+
  '<div class="cards salutations-grid">'+salutations.routines.map(saluteCard).join('')+'</div></section>';
 }
+function compatibleImage(src,alt='',classes='',attributes=''){
+ const match=src.match(/^\/media\/(original|variants|experience)\/([a-z0-9_-]+)\.(?:png|webp)$/);
+ const standard=match?'/media/compat/'+match[1]+'/'+match[2]+'.jpg':src;
+ return '<img class="'+escapeHTML(classes)+'" src="'+escapeHTML(standard)+'" alt="'+escapeHTML(alt)+'"'+(match?' data-fallback="'+escapeHTML(src)+'"':'')+' data-compatible-image="1" '+attributes+'>';
+}
 function coverMarkup(id,kind='yoga'){
- return '<div class="routine-visual session-cover"><img loading="lazy" decoding="async" src="/media/experience/'+encodeURIComponent(kind+'-'+id)+'.webp" alt=""></div>';
+ return '<div class="routine-visual session-cover">'+compatibleImage('/media/experience/'+kind+'-'+id+'.webp')+'</div>';
 }
 function kidsSection(){
  const k=meditations.kids;if(!k)return '';
- return '<section class="kids-section"><div class="section-heading"><h2>Yoga des petits · dès 2 ans</h2></div><p class="muted">De petites aventures à faire avec un adulte. Aucun geste forcé : l’enfant peut bouger librement ou s’arrêter à tout moment.</p><div class="cards">'+k.series.map(r=>'<article class="card routine-card kids-card"><div class="routine-visual kids-cover"><img loading="lazy" src="/media/experience/kid-'+escapeHTML(r.cover)+'.webp" alt=""></div><div class="routine-body"><div class="eyebrow">En famille · dès 2 ans</div><h3>'+escapeHTML(r.name)+'</h3><p>'+escapeHTML(r.description)+'</p><div class="meta"><span>Environ '+Math.round(r.seconds.reduce((a,b)=>a+b,0)/60)+' min</span><span>6 jeux · 12 min maximum hors pause</span></div><button class="primary" data-action="start-kids" data-value="'+escapeHTML(r.id)+'">Jouer ensemble</button></div></article>').join('')+'</div></section>';
+ return '<section class="kids-section"><div class="section-heading"><h2>Yoga des petits · dès 2 ans</h2></div><p class="muted">De petites aventures à faire avec un adulte. Aucun geste forcé : l’enfant peut bouger librement ou s’arrêter à tout moment.</p><div class="cards">'+k.series.map(r=>'<article class="card routine-card kids-card"><div class="routine-visual kids-cover">'+compatibleImage('/media/experience/kid-'+r.cover+'.webp')+'</div><div class="routine-body"><div class="eyebrow">En famille · dès 2 ans</div><h3>'+escapeHTML(r.name)+'</h3><p>'+escapeHTML(r.description)+'</p><div class="meta"><span>Environ '+Math.round(r.seconds.reduce((a,b)=>a+b,0)/60)+' min</span><span>6 jeux · 12 min maximum hors pause</span></div><button class="primary" data-action="start-kids" data-value="'+escapeHTML(r.id)+'">Jouer ensemble</button></div></article>').join('')+'</div></section>';
 }
 function routineCard(r){
  if(r.requiresMastery)return saluteCard(r);
@@ -222,12 +227,12 @@ function posePicture(id,kind='thumb',variant='full'){
  if(!original&&!fallback)return '<span class="pose-missing" aria-label="Illustration exacte non disponible">Illustration exacte à compléter</span>';
  const assetId=originalArt.aliases?.[id]||id;
  const src=original?'/media/original/'+encodeURIComponent(assetId)+'.png':fallback;
- return '<img loading="'+(kind==='session-photo'?'eager':'lazy')+'" decoding="async" data-pose-image="'+escapeHTML(id)+'"'+
-   // Le visuel original validé ne doit jamais être remplacé par un ancien dessin tiers.
-
-   ' class="pose-photo '+kind+'" src="'+escapeHTML(src)+'" alt="Posture '+escapeHTML(yoga.poses.find(p=>p.id===id)?.nom||id)+'">';
+ return compatibleImage(src,'Posture '+(yoga.poses.find(p=>p.id===id)?.nom||id),'pose-photo '+kind,'data-pose-image="'+escapeHTML(id)+'"');
 }
-function variantPicture(id,kind,label){if(!variantArt.files?.[id])return '<span class="pose-missing">Illustration de variante indisponible</span>';return '<img class="pose-photo '+kind+'" loading="'+(kind==='session-photo'?'eager':'lazy')+'" src="/media/variants/'+encodeURIComponent(id)+'.png" alt="'+escapeHTML(label)+' · adaptation" data-variant-image="'+escapeHTML(id)+'">';}
+function variantPicture(id,kind,label){
+ if(!variantArt.files?.[id])return '<span class="pose-missing">Illustration de variante indisponible</span>';
+ return compatibleImage('/media/variants/'+id+'.png',label+' · adaptation','pose-photo '+kind,'data-variant-image="'+escapeHTML(id)+'"');
+}
 function yogaPage(){
  const routines=yoga.routines.filter(r=>!r.requiresMastery&&(routineFilter==='Tous'||r.family===routineFilter||(routineFilter==='Favoris'&&profile().favorites.includes(r.id))));
  const poses=yoga.poses.filter(p=>poseFilter==='Tous'||(poseFilter==='Essentielles'&&!p.id.startsWith('yoga-api-'))||(poseFilter==='Catalogue API'&&p.id.startsWith('yoga-api-'))||p.niveau===poseFilter);
@@ -365,9 +370,9 @@ function sessionPage(){
  const i=stepIndex(session),step=session.steps[i],remaining=session.duration-session.elapsed,progress=session.type==='kids'?100*i/session.steps.length:Math.min(100,100*session.elapsed/session.duration);
  const target=step.phase==='preparation';
  const phase=stepPhase(session,i),transition=phase==='transition'?transitionFor(session,i):null,phaseText=transition?transition.text:((i>0||session.variantSetup?.index===i)&&phase==='hold'&&session.type==='yoga'&&step.holdText?step.holdText:session.type==='kids'&&phase==='hold'?step.holdText:step.text);
- return '<div class="session immersive"><header class="practice-heading"><div class="eyebrow">'+(session.type==='yoga'?'Yoga guidé':session.type==='learning'?'Apprentissage guidé':session.type==='kids'?'Yoga des petits':'Méditation guidée')+'</div><h1>'+escapeHTML(session.name)+'</h1><span class="pill">Étape '+(i+1)+' sur '+session.steps.length+'</span></header>'+
- (session.type==='kids'?'<p class="muted">Prends le temps de jouer et de bouger. Continue quand vous êtes prêts, ou le jeu suivant arrive après 2 minutes. Tu peux te reposer ou mettre en pause.</p><div class="practice-clocks"><div><span>Avant le jeu suivant</span><div class="session-clock" id="step-countdown">'+formatTime(Math.max(0,meditations.kids.autoAdvanceSeconds-session.kidElapsed))+'</div></div><div><span>Temps ensemble</span><div class="session-clock" id="countdown">'+formatTime(session.elapsed)+'</div></div></div>':'<div class="practice-clocks"><div><span>Posture / étape</span><div class="session-clock" id="step-countdown">'+formatTime(stepBoundary(session,i)-session.elapsed)+'</div></div><div><span>Séance</span><div class="session-clock" id="countdown">'+formatTime(remaining)+'</div></div></div>')+
- '<div class="session-stage '+(step.imageId?'has-pose':'no-pose')+'">'+(step.imageId?'<div class="practice-visual"><div class="session-pose-image">'+(step.childImage?'<img class="pose-photo session-photo" src="/media/experience/kid-'+escapeHTML(step.childImage)+'.webp" alt="'+escapeHTML(step.title)+'">':posePicture(step.imageId,'session-photo',step.imageVariant||'full'))+'</div>'+(target?'<span class="target-caption">Posture cible · préparation</span>':'')+'</div>':'')+
+ return '<div class="session immersive'+(session.type==='kids'?' kids-session':'')+'"><header class="practice-heading"><div class="eyebrow">'+(session.type==='yoga'?'Yoga guidé':session.type==='learning'?'Apprentissage guidé':session.type==='kids'?'Yoga des petits':'Méditation guidée')+'</div><h1>'+escapeHTML(session.name)+'</h1><span class="pill">Étape '+(i+1)+' sur '+session.steps.length+'</span></header>'+
+ (session.type==='kids'?'<p class="muted kids-session-hint">À votre rythme · jeu suivant après 2 min ou sur le bouton.</p><div class="practice-clocks"><div><span>Avant le jeu suivant</span><div class="session-clock" id="step-countdown">'+formatTime(Math.max(0,meditations.kids.autoAdvanceSeconds-session.kidElapsed))+'</div></div><div><span>Temps ensemble</span><div class="session-clock" id="countdown">'+formatTime(session.elapsed)+'</div></div></div>':'<div class="practice-clocks"><div><span>Posture / étape</span><div class="session-clock" id="step-countdown">'+formatTime(stepBoundary(session,i)-session.elapsed)+'</div></div><div><span>Séance</span><div class="session-clock" id="countdown">'+formatTime(remaining)+'</div></div></div>')+
+ '<div class="session-stage '+(step.imageId?'has-pose':'no-pose')+'">'+(step.imageId?'<div class="practice-visual"><div class="session-pose-image">'+(step.childImage?compatibleImage('/media/experience/kid-'+step.childImage+'.webp',step.title,'pose-photo session-photo'):posePicture(step.imageId,'session-photo',step.imageVariant||'full'))+'</div>'+(target?'<span class="target-caption">Posture cible · préparation</span>':'')+'</div>':'')+
  '<div class="practice-instructions">'+(transition||phase==='adaptation'?'<div class="transition-label" role="status">'+(phase==='adaptation'?'Adaptation · installe-toi doucement':session.type==='kids'?'On se prépare ensemble':'Transition · installe-toi doucement')+'</div>':'')+'<h2>'+escapeHTML(step.title)+'</h2>'+(step.sanskrit?'<div class="pose-sanskrit" lang="sa-Latn">'+escapeHTML(step.sanskrit)+'</div>':'')+(step.breath?'<div class="breath-indicator">'+(step.breath==='inspiration'?'Inspire':'Expire')+'</div>':'')+'<p>'+escapeHTML(phaseText)+'</p>'+(step.canAdapt&&(step.variant!=='easy'||step.canReturnFull)?'<button class="secondary variant-toggle" data-action="switch-variant">'+(step.variant==='easy'?'Passer en version normale':'Adapter en version douce')+'</button>':'')+'</div><div class="audio-panel"><p class="muted" id="audio-label" role="status">'+escapeHTML(voiceStatus||'Voix guidée disponible')+'</p><button class="secondary audio-replay" data-action="replay-voice" type="button">Réécouter la consigne</button></div></div>'+
  (session.type==='kids'?'':previewMarkup(session,i))+'<div class="progress-track" aria-label="Progression"><span id="session-progress" style="width:'+progress+'%"></span></div><div class="session-controls"><button class="secondary" data-action="previous-step" '+(i===0?'disabled':'')+'>Précédente</button><button class="primary" data-action="pause">'+(session.running?'Pause':'Reprendre')+'</button><button class="secondary" data-action="next-step">'+(session.type==='kids'?(i===session.steps.length-1?'Finir le jeu':'Je suis prêt, on continue'):'Suivante')+'</button><button class="secondary" data-action="finish">Terminer</button><button class="secondary" data-action="cancel-session">Quitter sans enregistrer</button></div><p class="practice-safety muted">'+(session.type==='kids'?'Avec un adulte. Aucun mouvement forcé. Arrête si tu n’as plus envie.':session.type==='meditate'?'Tu peux garder les yeux ouverts et arrêter à tout moment.':'Interromps toute posture douloureuse. Écoute ton corps.')+'</p></div>';
 }
@@ -492,7 +497,7 @@ function stopAudio(){
 }
 async function voiceManifest(){
  if(manifest)return manifest;
- for(const path of ['/voice/vivienne-fr-v7/manifest.json']){
+ for(const path of ['/voice/vivienne-fr-v8/manifest.json']){
   const res=await fetch(path,{cache:'no-store'});
   if(!res.ok)continue;
   const obj=await res.json();
@@ -536,7 +541,7 @@ function playVoice(clip){
  if(!session)return;
  // Safari iOS exige que play() soit appelé directement dans le geste de l'utilisateur.
  // La V2 produit un MP3 nommé exactement comme l'identifiant de la consigne.
- const pack=manifest?.files?.[clip]?manifest:{packId:'vivienne-fr-v7',files:{[clip]:{src:clip+'.mp3'}}};
+ const pack=manifest?.files?.[clip]?manifest:{packId:'vivienne-fr-v8',files:{[clip]:{src:clip+'.mp3'}}};
  try{playReadyClip(clip,pack);}
  catch(err){
   voiceStatus='Impossible de lancer la voix. Appuie sur « Écouter la consigne ».';
@@ -680,6 +685,8 @@ async function cacheVoicePack(){
   for(const id of variants){const url='/media/variants/'+encodeURIComponent(id)+'.png';if(!await cache.match(url)){const r=await fetch(url);if(!r.ok)throw Error('Variante absente : '+id);await cache.put(url,r.clone());}}
   const experience=[...yoga.routines.map(r=>'yoga-'+r.id),...meditations.sessions.map(r=>'med-'+r.id),...(meditations.kids?.poses||[]).map(p=>'kid-'+p.id)];
   for(const id of experience){const url='/media/experience/'+encodeURIComponent(id)+'.webp';if(!await cache.match(url)){const r=await fetch(url);if(!r.ok)throw Error('Illustration absente : '+id);await cache.put(url,r.clone());}}
+  const compatible=[...artIds.map(id=>'original/'+id),...variants.map(id=>'variants/'+id),...experience.map(id=>'experience/'+id)];
+  for(const id of compatible){const url='/media/compat/'+id+'.jpg';if(!await cache.match(url)){const r=await fetch(url);if(!r.ok)throw Error('Illustration compatible absente : '+id);await cache.put(url,r.clone());}}
   voiceStatus=done+' fichiers audio et '+(artIds.length+variants.length+experience.length)+' illustrations disponibles hors ligne.';render();notice('Pack vocal installé.');
  }catch(err){voiceStatus='Téléchargement hors ligne bloqué par Safari. Les consignes restent accessibles en ligne ; réessaie depuis l’écran d’accueil ou un autre navigateur.';render();notice('Téléchargement audio non autorisé sur cet appareil.');}
 }
@@ -799,13 +806,13 @@ document.addEventListener('change',async(e)=>{
 });
 document.addEventListener('error',e=>{
  const target=e.target;
- if(target instanceof HTMLImageElement && target.hasAttribute('data-pose-image')){
+ if(target instanceof HTMLImageElement && (target.hasAttribute('data-compatible-image')||target.hasAttribute('data-pose-image'))){
   if(target.dataset.fallback&&!target.dataset.fallbackUsed){
    target.dataset.fallbackUsed='1';target.src=target.dataset.fallback;return;
   }
   const span=document.createElement('span');
   span.className='pose-missing';span.textContent='Illustration indisponible';
-  target.replaceWith(span);
+  if(target.parentNode)target.parentNode.replaceChild(span,target);
  }
 },true);
 window.addEventListener('online',()=>{render();autoSync(true);refreshAstrology();});
@@ -848,9 +855,9 @@ async function init(){
   try{
     const q=await fetch('/data/original-art.json');
     if(q.ok){const d=await q.json();if(Array.isArray(d.files))originalArt=d;}
-    const status=await fetch('/api/v1/media/original-status',{cache:'no-store'}).then(r=>r.ok?r.json():null);
-    const expectedPhysical=originalArt.expectedPhysicalFiles||originalArt.files.length;
-     originalBundleReady=Boolean(status?.ready&&status?.installed===expectedPhysical&&status?.expected===expectedPhysical&&originalArt.files?.length===73);
+    // Le manifeste vérifié à la livraison est la référence. Une API indisponible
+    // ne doit pas masquer les images déjà présentes dans le cache ou sur le NAS.
+    originalBundleReady=originalArt.status==='published-58-canonical-assets-73-references'&&originalArt.files?.length===73&&originalArt.expectedPhysicalFiles===58;
   }catch(e){
     // Le manifeste livré est versionné et mis en cache avec la PWA.
     // Hors ligne, conserver les originaux déjà mis en cache, sans réintroduire les anciens dessins.

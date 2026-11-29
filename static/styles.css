@@ -631,3 +631,25 @@ html,body,button,a,input,select,textarea{touch-action:pan-x pan-y}
 .routine-visual.session-cover:before,.routine-visual.kids-cover:before{display:none!important}.routine-visual.session-cover img,.routine-visual.kids-cover img{display:block;width:100%;height:100%;object-fit:cover}.kids-card .kids-cover{aspect-ratio:2/1}.kids-cover img{object-position:center 42%}.kids-section{margin:24px 0}.salutation-card .session-cover{width:100%}.kids-card .routine-body{flex:1}.kids-card .primary{align-self:start}
 
 .routine-card.kids-card .kids-cover{background:var(--sage-light);aspect-ratio:2/1}.kids-cover img{object-fit:contain;object-position:center}.med-collection-list{display:grid;gap:8px;margin-top:12px}.med-collection-list button{text-align:left;justify-content:flex-start}.med-collection h3{margin-bottom:8px}.med-collection .progress-track{height:5px}
+
+/* Finition r2 : image entière, sans panneau gris ; dégradation sans masque CSS. */
+.immersive .session-pose-image{background:transparent;box-shadow:none;border:0;border-radius:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.immersive .session-pose-image img{position:static;inset:auto;width:auto;height:auto;max-width:100%;max-height:100%;flex:0 1 auto;padding:0;border-radius:0;object-fit:contain!important}
+.immersive .practice-visual{min-height:110px}
+.immersive .kids-session-hint{margin:0;text-align:center;font-size:12px;line-height:1.3;flex:none}
+.kids-session .practice-visual{min-height:150px}
+.routine-card.kids-card .kids-cover{background:transparent}
+.routine-card .routine-visual.session-cover,.salutation-card .routine-visual.session-cover{border-radius:0}
+@supports ((-webkit-mask-image:linear-gradient(black,transparent)) or (mask-image:linear-gradient(black,transparent))){
+ .immersive .session-pose-image img,.kids-cover img{
+  -webkit-mask-image:linear-gradient(to right,transparent 0%,black 6%,black 94%,transparent 100%),linear-gradient(to bottom,transparent 0%,black 4%,black 96%,transparent 100%);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to right,transparent 0%,black 6%,black 94%,transparent 100%),linear-gradient(to bottom,transparent 0%,black 4%,black 96%,transparent 100%);
+  mask-composite:intersect;
+ }
+ .session-cover img{
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0%,black 5%,black 95%,transparent 100%);
+  mask-image:linear-gradient(to bottom,transparent 0%,black 5%,black 95%,transparent 100%);
+ }
+}
+@media(min-width:760px) and (min-height:550px){.kids-session .practice-visual{min-height:180px}}
