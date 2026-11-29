@@ -128,7 +128,11 @@ assert len(physical)==58
 for n in sorted(physical):
     path='media/original/'+n+'.png'; b=read('/'+path)
     assert b.startswith(b'\x89PNG\r\n\x1a\n') and hashlib.sha256(b).digest()==hashlib.sha256((root/path).read_bytes()).digest(),n
-for name in ('pose_balasana.mp3',):
+experience=json.loads(read('/data/experience-art.json'))['files']
+assert len(experience)==29
+for name,sha in experience.items():
+    assert hashlib.sha256(read('/media/experience/'+name+'.webp')).hexdigest()==sha,name
+for name in ('pose_balasana.mp3','med_respirer_00.mp3','kid_montagne.mp3'):
     req=urllib.request.Request(base+'/voice/vivienne-fr-v7/'+name,headers={'Range':'bytes=0-63'})
     with urllib.request.urlopen(req,timeout=6) as r:assert r.status==206 and len(r.read())==64
 print('HEALTH_OK 2.3.2 ; ART_58_73_OK ; AUDIO_RANGE_206_OK')

@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "license": "https://unsplash.com/license",
+  "kids": {
+    "kid-montagne": "321701eb6d17a8ef704ed938be59595d4c64e779a7d9f6bbd6f169f4759d057b",
+    "kid-soleil": "05e694fd40d652031cc6a864f8b14dcf63432085f592e6b3d30e472a113b0f67",
+    "kid-chat": "ae1b0356b1cf845823aa862ceb3b79ced0c52a8f7584a700ad8c25692322c01d",
+    "kid-papillon": "a440fdeafda546bc0be5d1f5d04d3559016746e5982151280f8489fcbbc65de7",
+    "kid-tortue": "a577e6adcfa7ae85492793abb34bedc66d405e17b657c2f4002b1559dafbf228",
+    "kid-etoile": "100087ba0c587b59fa20af4154c5c89496865d595982dff5946e9b6f17914113",
+    "kid-ballon": "4e3a99de8d7cc10cf48f8337053c6267282551f53db4565d61d6263a3faf5d98",
+    "kid-dodo": "3840df6c701b14d030a8743b004bde4c5346f466dcdb5bbab85a8daad033ec6a",
+    "kid-salut": "7b721e94e67c095a23f34ab3971c5fe37f429aa02ddc37b1c79042bae4be4426"
+  },
+  "photos": {
+    "yoga-hatha-doux": {
+      "source": "https://unsplash.com/photos/woman-meditating-peacefully-on-a-yoga-mat-outdoors-ahSmXcBtej4",
+      "photoId": "ahSmXcBtej4",
+      "caption": "Assise calme dans un parc",
+      "contain": true
+    },
+    "yoga-vinyasa-fluide": {
+      "source": "https://unsplash.com/photos/woman-practicing-yoga-warrior-ii-pose-on-mat-1XPPzfeuhE4",
+      "photoId": "1XPPzfeuhE4",
+      "caption": "Guerrier II",
+      "contain": true
+    },
+    "yoga-eveil-doux": {
+      "source": "https://unsplash.com/photos/woman-meditating-in-a-park-with-arms-raised-AvJpaoRuA80",
+      "photoId": "AvJpaoRuA80",
+      "caption": "Étirement doux bras levés",
+      "contain": true
+    },
+    "yoga-soir-calme": {
+      "source": "https://unsplash.com/photos/silhouette-of-woman-sitting-by-the-seashore-during-sunset-oQ7Y1cU-Rlg",
+      "photoId": "oQ7Y1cU-Rlg",
+      "caption": "Repos au coucher du soleil",
+      "contain": true
+    },
+    "yoga-equilibre": {
+      "source": "https://unsplash.com/photos/woman-practicing-yoga-tree-pose-in-living-room-lAL7ORvJEIc",
+      "photoId": "lAL7ORvJEIc",
+      "caption": "Posture de l’arbre",
+      "contain": true
+    },
+    "yoga-detente": {
+      "source": "https://unsplash.com/photos/woman-stretching-on-a-yoga-mat-indoors-FJ3_Pmtkn6M",
+      "photoId": "FJ3_Pmtkn6M",
+      "caption": "Mobilité en position assise",
+      "contain": true
+    },
+    "yoga-salutation-soleil": {
+      "source": "https://unsplash.com/photos/sunlight-breaking-through-mountain-peaks-at-dawn-tpxy36Pe8qU",
+      "photoId": "tpxy36Pe8qU",
+      "caption": "Lever du soleil en montagne",
+      "contain": false
+    },
+    "yoga-salutation-lune": {
+      "source": "https://unsplash.com/photos/the-moon-is-seen-over-the-mountains-at-night-1niS1_iWdjk",
+      "photoId": "1niS1_iWdjk",
+      "caption": "Lune au-dessus des montagnes",
+      "contain": false
+    },
+    "med-respirer": {
+      "source": "https://unsplash.com/photos/misty-forest-and-lake-at-dawn-dM_tAwFnOW8",
+      "photoId": "dM_tAwFnOW8",
+      "caption": "Lac paisible à l’aube",
+      "contain": false
+    },
+    "med-ancrage": {
+      "source": "https://unsplash.com/photos/a-stream-in-a-forest-wZcCVy7WTKI",
+      "photoId": "wZcCVy7WTKI",
+      "caption": "Ruisseau forestier",
+      "contain": false
+    },
+    "med-detente": {
+      "source": "https://unsplash.com/photos/misty-lake-with-trees-reflecting-at-sunrise-X-5anbBcZik",
+      "photoId": "X-5anbBcZik",
+      "caption": "Eau calme et reflets",
+      "contain": false
+    },
+    "med-sommeil": {
+      "source": "https://unsplash.com/photos/crescent-moon-in-a-serene-twilight-sky-with-clouds-NDXEunYZcQE",
+      "photoId": "NDXEunYZcQE",
+      "caption": "Croissant de lune au crépuscule",
+      "contain": false
+    },
+    "med-gratitude": {
+      "source": "https://unsplash.com/photos/a-cup-of-tea-sitting-on-top-of-a-table-next-to-a-window-SVoqT1Nh518",
+      "photoId": "SVoqT1Nh518",
+      "caption": "Tasse de thé près d’une fenêtre",
+      "contain": false
+    },
+    "med-clarte": {
+      "source": "https://unsplash.com/photos/mountain-landscape-with-a-lake-and-morning-mist-n6ENxJilEK8",
+      "photoId": "n6ENxJilEK8",
+      "caption": "Horizon et montagnes",
+      "contain": false
+    },
+    "med-pause-minute": {
+      "source": "https://unsplash.com/photos/a-woman-sitting-on-a-window-sill-holding-a-cup-of-tea-bs1Mm0xHQNE",
+      "photoId": "bs1Mm0xHQNE",
+      "caption": "Instant de pause",
+      "contain": true
+    },
+    "med-pression": {
+      "source": "https://unsplash.com/photos/sunlight-streaming-through-misty-forest-o7_pjm0V9-A",
+      "photoId": "o7_pjm0V9-A",
+      "caption": "Rayons de soleil dans les arbres",
+      "contain": false
+    },
+    "med-emotions": {
+      "source": "https://unsplash.com/photos/pink-cherry-blossoms-on-a-tree-branch-HQJoZCyNcbg",
+      "photoId": "HQJoZCyNcbg",
+      "caption": "Fleurs de cerisier",
+      "contain": false
+    },
+    "med-confiance": {
+      "source": "https://unsplash.com/photos/winding-mountain-road-bathed-in-golden-hour-light-zHRtKTttbKg",
+      "photoId": "zHRtKTttbKg",
+      "caption": "Chemin de montagne",
+      "contain": false
+    },
+    "med-bienveillance": {
+      "source": "https://unsplash.com/photos/a-pink-lotus-flower-blooms-among-large-green-leaves-tGq2sDOLazA",
+      "photoId": "tGq2sDOLazA",
+      "caption": "Lotus rose",
+      "contain": false
+    },
+    "med-lacher-prise": {
+      "source": "https://unsplash.com/photos/dandelion-seeds-are-blowing-away-in-the-wind-l67bvI4haaI",
+      "photoId": "l67bvI4haaI",
+      "caption": "Graines de pissenlit dans le vent",
+      "contain": false
+    }
+  }
+}

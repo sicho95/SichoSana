@@ -233,12 +233,12 @@ function yogaPage(){
  const poses=yoga.poses.filter(p=>poseFilter==='Tous'||(poseFilter==='Essentielles'&&!p.id.startsWith('yoga-api-'))||(poseFilter==='Catalogue API'&&p.id.startsWith('yoga-api-'))||p.niveau===poseFilter);
  return heading('Pratiquer','Yoga','Une séance à ton rythme et une bibliothèque pour découvrir chaque posture.')+
  '<div class="card yoga-mode-panel"><div><div class="eyebrow">Pratique adaptée</div><h3>Comment souhaites-tu pratiquer ?</h3><p class="muted">Une seule version par posture. Le mode adaptatif tient compte des postures maîtrisées et des adaptations mémorisées.</p></div><div class="segment yoga-practice-modes sliding-segment" role="group" aria-label="Mode de pratique" style="--count:3;--index:'+['initiation','douce','complete'].indexOf(practiceMode())+'">'+[['initiation','Adaptatif'],['douce','Version douce'],['complete','Normal']].map(([id,label])=>'<button type="button" data-action="practice-mode" data-value="'+id+'" aria-pressed="'+(practiceMode()===id)+'">'+label+'</button>').join('')+'</div></div>'+
- '<div class="yoga-tabs sliding-segment" role="tablist" aria-label="Explorer le yoga" style="--count:2;--index:'+(yogaTab==='postures'?1:0)+'">'+
+ '<div class="yoga-tabs sliding-segment" role="tablist" aria-label="Explorer le yoga" style="--count:3;--index:'+['seances','postures','enfants'].indexOf(yogaTab)+'">'+
  '<button type="button" role="tab" aria-selected="'+(yogaTab==='seances')+'" data-action="yoga-tab" data-value="seances">Mes séances</button>'+
- '<button type="button" role="tab" aria-selected="'+(yogaTab==='postures')+'" data-action="yoga-tab" data-value="postures">Bibliothèque des postures <small>'+yoga.poses.length+'</small></button></div>'+
+ '<button type="button" role="tab" aria-selected="'+(yogaTab==='postures')+'" data-action="yoga-tab" data-value="postures">Postures <small>'+yoga.poses.length+'</small></button><button type="button" role="tab" aria-selected="'+(yogaTab==='enfants')+'" data-action="yoga-tab" data-value="enfants">Enfants</button></div>'+
  (yogaTab==='seances'?
  '<div class="section-heading"><h2>Les enchaînements</h2></div>'+pills(['Tous','Hatha','Vinyasa','Favoris'],routineFilter,'routine-filter')+
- '<div class="cards">'+(routines.length?routines.map(routineCard).join(''):'<p class="empty">Aucune séance pour ce filtre.</p>')+'</div>'+salutationSection()+kidsSection()+programsSection():
+ '<div class="cards">'+(routines.length?routines.map(routineCard).join(''):'<p class="empty">Aucune séance pour ce filtre.</p>')+'</div>'+salutationSection()+programsSection():yogaTab==='enfants'?kidsSection():
  '<div class="section-heading"><h2>Découvrir les postures</h2><span class="muted">'+poses.length+' postures</span></div>'+
  '<p class="muted">La bibliothèque propose 13 fiches essentielles initiales, 12 postures supplémentaires pour les salutations et 48 fiches Yoga API. Déclare chaque posture maîtrisée depuis sa fiche avant de débloquer les salutations. Les illustrations inexactes sont exclues. Crédits dans Profil.</p>'+
  pills(['Essentielles','Catalogue API','Tous','Débutant','Intermédiaire'],poseFilter,'pose-filter')+
@@ -246,6 +246,13 @@ function yogaPage(){
  '<p class="library-info">La bibliothèque fonctionne sans réseau après une première ouverture. Les postures doivent rester confortables et adaptées à chacun.</p>');
 }
 function medCard(m){return '<article class="card routine-card meditation-card">'+coverMarkup(m.id,'med')+'<div class="routine-body"><div class="eyebrow">'+escapeHTML(m.category)+'</div><h3>'+escapeHTML(m.name)+'</h3><p>'+escapeHTML(m.description)+'</p><div class="meta"><span>'+m.minutes+' min</span><span>Voix guidée · FR</span></div><button class="primary" data-action="start-med" data-value="'+escapeHTML(m.id)+'">Méditer</button></div></article>';}
+function meditationCollections(){
+ const history=profile().history||[];
+ return '<section class="meditation-collections"><div class="section-heading"><h2>Parcours thématiques</h2></div><div class="cards">'+(meditations.collections||[]).map(c=>{
+ const done=c.sessions.filter(id=>history.some(h=>h.type==='meditate'&&h.ref===id&&h.completed)).length;
+ return '<article class="card med-collection"><h3>'+escapeHTML(c.name)+'</h3><p class="muted">'+escapeHTML(c.description)+'</p><p class="muted">'+done+' / '+c.sessions.length+' séances terminées</p><div class="progress-track"><span style="width:'+Math.round(100*done/c.sessions.length)+'%"></span></div><div class="med-collection-list">'+c.sessions.map(id=>{const m=meditations.sessions.find(x=>x.id===id);return '<button class="secondary" data-action="start-med" data-value="'+escapeHTML(id)+'">'+escapeHTML(m.name)+' · '+m.minutes+' min</button>';}).join('')+'</div></article>';
+ }).join('')+'</div></section>';
+}
 function meditationPage(){
  const opts=['Toutes',...new Set(meditations.sessions.map(m=>m.category))];
  const subset=meditations.sessions.filter(m=>meditationFilter==='Toutes'||m.category===meditationFilter);
@@ -253,7 +260,7 @@ function meditationPage(){
  '<div class="card meditation-intro"><div><div class="eyebrow">Un accompagnement à ton rythme</div><h3>Une voix apaisante, et des silences pour respirer</h3><p>Prends le temps d’écouter, de ressentir ou de savourer les pauses. L’accompagnement reste disponible sans réseau après téléchargement.</p></div><button class="secondary" data-action="cache-voice">Rendre les séances disponibles hors ligne</button><small id="voice-status">'+escapeHTML(voiceStatus)+'</small></div>'+
  '<div class="section-heading"><h2>Intensité du guidage</h2></div>'+
  '<div class="segment meditation-levels sliding-segment" role="group" aria-label="Intensité du guidage" style="--count:3;--index:'+['discrete','equilibree','enveloppante'].indexOf(profile().meditationStyle)+'">'+[['discrete','Discrète'],['equilibree','Équilibrée'],['enveloppante','Enveloppante']].map(([id,t])=>'<button data-action="med-level" data-value="'+id+'" aria-pressed="'+(profile().meditationStyle===id)+'">'+t+'</button>').join('')+'</div><p class="muted">Discrète : un repère toutes les 50 s au plus · Équilibrée : toutes les 30 s · Enveloppante : toutes les 20 s. Même voix que le yoga.</p>'+
- '<div class="section-heading"><h2>Choisir un moment</h2></div>'+pills(opts,meditationFilter,'med-filter')+
+ meditationCollections()+'<div class="section-heading"><h2>Choisir un moment</h2></div>'+pills(opts,meditationFilter,'med-filter')+
  '<div class="cards">'+subset.map(medCard).join('')+'</div>';
 }
 function formatAstroDate(a){
@@ -676,7 +683,7 @@ async function handle(action,value){
  if(action==='switch-variant')return switchStepVariant();
  if(action==='start-yoga')return startSession('yoga',value);
  if(action==='start-med')return startSession('meditate',value);
- if(action==='start-kids')return startSession('kids',value);
+ if(action==='start-kids'){yogaTab='enfants';return startSession('kids',value);}
  if(action==='pose')return poseModal(value);
   if(action==='toggle-mastery'){const p=profile();p.masteredPoseStatus||={};p.masteredPoseStatus[value]={mastered:!isMastered(value),at:Date.now()};if(p.masteredPoseStatus[value].mastered){p.poseVariantStatus||={};p.poseVariantStatus[value]={variant:'full',at:Date.now()};}else{p.poseVariantStatus||={};p.poseVariantStatus[value]={variant:'easy',at:Date.now()};}touch();render();return poseModal(value);}
  if(action==='close')return closeModal();

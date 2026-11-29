@@ -128,6 +128,10 @@ async def main():
         }
 
     await asyncio.gather(*(render(k, t, kind) for k, t, kind in clips(source, yoga, guidance, salutations, transitions)))
+    # Remove obsolete clips from a reused directory: every physical file is referenced.
+    for path in dest.glob("*.mp3"):
+        if path.stem not in entries:
+            path.unlink()
     manifest = {
         "format": "sichosana-voice-pack", "packId": dest.name,
         "locale": "fr-FR", "voiceId": VOICE, "rateYoga": RATE_YOGA,

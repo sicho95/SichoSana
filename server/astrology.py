@@ -75,7 +75,7 @@ def public_reading(sign, period, result):
     return ('<!doctype html><html lang="fr"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1">'
             '<title>'+title+' — SichoSana</title>'+head+
-            '<link rel="stylesheet" href="/styles.css?v=20261125-r9"></head>'
+            '<link rel="stylesheet" href="/styles.css?v=20261129-r1"></head>'
             '<body><main class="astro-public"><a href="/astro-source.html">Horoscopes publics</a>'
             '<article class="card astrology-card"><h1>'+title+'</h1><div class="astro-quote">'+body+'</div>'
             '<p class="muted">Lecture symbolique, sans prédiction scientifique.</p>'

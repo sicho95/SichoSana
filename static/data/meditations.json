@@ -3247,12 +3247,12 @@
         "name": "Les animaux vont dormir",
         "description": "Le papillon, la tortue et le petit chat se préparent à une pause tranquille.",
         "steps": [
+          "montagne",
           "chat",
           "papillon",
           "tortue",
           "ballon",
-          "dodo",
-          "salut"
+          "dodo"
         ],
         "cover": "dodo"
       }
@@ -3262,5 +3262,47 @@
     "discrete": 50,
     "equilibree": 30,
     "enveloppante": 20
-  }
+  },
+  "collections": [
+    {
+      "id": "souffler",
+      "name": "Une pause dans la journée",
+      "description": "Trois séances pour reprendre un peu d’espace.",
+      "sessions": [
+        "pause-minute",
+        "respirer",
+        "pression"
+      ]
+    },
+    {
+      "id": "repos",
+      "name": "Vers le calme et le sommeil",
+      "description": "Relâcher le corps et préparer le repos.",
+      "sessions": [
+        "detente",
+        "lacher-prise",
+        "sommeil"
+      ]
+    },
+    {
+      "id": "attention",
+      "name": "Revenir au présent",
+      "description": "Concentration, ancrage et attention aux petites choses.",
+      "sessions": [
+        "ancrage",
+        "clarte",
+        "gratitude"
+      ]
+    },
+    {
+      "id": "douceur",
+      "name": "Prendre soin de soi",
+      "description": "Émotions, bienveillance et confiance.",
+      "sessions": [
+        "emotions",
+        "bienveillance",
+        "confiance"
+      ]
+    }
+  ]
 }

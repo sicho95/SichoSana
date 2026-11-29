@@ -15,6 +15,7 @@ def verify():
     assert m['packId']=='vivienne-fr-v7' and m['voiceId']==mod.VOICE and m['locale']=='fr-FR'
     assert m['rateYoga']==mod.RATE_YOGA and m['rateMeditation']==mod.RATE_MEDITATION
     assert set(expected)==set(m['files'])
+    assert {p.stem for p in folder.glob('*.mp3')}==set(expected)
     assert m['rateYoga']==m['rateMeditation']
     for key,(text,kind) in expected.items():
         item=m['files'][key]
