@@ -15,3 +15,6 @@ Progression manuelle OU automatique après 120 secondes actives par jeu (consign
 
 ## Recette du 29 novembre
 Archive enfants reçue, neuf empreintes validées. Le téléchargement par les pages Unsplash a échoué HTTP 401. Le manifeste référence désormais les URL publiques des images relevées sur les pages des auteurs, et leurs noms. La récupération de ces fichiers depuis le runner doit encore être confirmée ; les visuels sont ensuite stockés localement. Après recette et validation sur Nestor, inventorier les commits non intégrés, fusionner la version validée vers main, conserver les versions de secours avec tags et retirer uniquement les branches et archives redondantes. Aucun nettoyage destructif avant validation.
+
+## Correctif installation QNAP
+Le commit de livraison contient 160 174 651 octets de fichiers, dont les anciens packs et archives de transfert conservés avant nettoyage. La limite compressée héritée de 150 Mo a bloqué la préparation sur Nestor. Portée à 220 Mo, limite décompressée inchangée à 300 Mo et limite par fichier inchangée à 30 Mo. Contrôles de chemins, doublons, intégrité, tests et retour arrière conservés. Le nettoyage des anciens assets fera l'objet d'une étape après validation réelle.

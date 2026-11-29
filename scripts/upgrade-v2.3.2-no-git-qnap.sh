@@ -59,14 +59,14 @@ log "1/7 — Téléchargement unique depuis GitHub : $REF"
 docker run --rm -i --network bridge -e ARCHIVE="$ARCHIVE" -v "$STAGE:/stage" python:3.12-slim python - <<'PY'
 import os,pathlib,tarfile,urllib.request,shutil
 root=pathlib.Path('/stage'); target=root/'src'; archive=root/'source.tar.gz'
-req=urllib.request.Request(os.environ['ARCHIVE'],headers={'User-Agent':'SichoSana-QNAP-v231'})
+req=urllib.request.Request(os.environ['ARCHIVE'],headers={'User-Agent':'SichoSana-QNAP-v232'})
 with urllib.request.urlopen(req,timeout=90) as response, archive.open('wb') as f:
     total=0
     while True:
         b=response.read(1024*1024)
         if not b: break
         total+=len(b)
-        if total>150_000_000: raise SystemExit('Archive trop volumineuse')
+        if total>220_000_000: raise SystemExit(f'Archive compressée trop volumineuse : {total} octets (limite 220 Mo)')
         f.write(b)
 if total<10000:raise SystemExit('Archive GitHub trop petite')
 with tarfile.open(archive,'r:gz') as t:
@@ -87,7 +87,7 @@ with tarfile.open(archive,'r:gz') as t:
         dest.chmod(0o644)
 for name in ('Dockerfile','compose.yaml','server/app.py','static/app.js','static/sw.js','static/data/original-art.json','scripts/verify-v23-art-and-salutations.py','tests/test_original_art.py'):
     if not (target/name).is_file():raise SystemExit('Fichier requis absent: '+name)
-print('GITHUB_ARCHIVE_STAGED_OK',total,'octets')
+print('GITHUB_ARCHIVE_STAGED_OK',total,'octets compressés ;',expanded,'octets extraits')
 PY
 log '2/7 — 58 PNG uniques, 73 références, 15 alias, 30 étapes et 183 MP3'
 docker run --rm --network none -v "$STAGE/src:/src:ro" -w /src python:3.12-slim python scripts/verify-v23-art-and-salutations.py --root /src || error 'Bibliothèque, audio ou salutations incomplets. Application inchangée.'
