@@ -446,26 +446,33 @@ test('v231: couvertures uniques sans diamant et deux séries enfants illustrées
  for(const path of covers){const response=await page.request.get(new URL(path,url).href);expect(response.ok()).toBe(true);}
  await page.locator('[data-action="yoga-tab"][data-value="enfants"]').click();
  await expect(page.locator('.kids-card')).toHaveCount(2);
+ const kidCover=page.locator('.kids-cover img').first();
+ await expect(kidCover).toHaveCSS('object-fit','contain');
+ await expect.poll(()=>kidCover.evaluate(n=>n.complete&&n.naturalWidth>0)).toBe(true);
  await page.clock.install();
  await page.locator('[data-action="start-kids"][data-value="petit-explorateur"]').click();
  await expect(page.locator('.practice-heading')).toContainText('Yoga des petits');
  await expect(page.locator('.session-pose-image img')).toHaveAttribute('src','/media/experience/kid-montagne.webp');
  await expect(page.locator('.practice-instructions h2')).toHaveText('Je grandis');
- await page.clock.fastForward(60000);
+ await page.clock.fastForward(21000);
+ await expect(page.locator('.practice-instructions p')).toContainText('C’est très bien');
  await expect(page.locator('.practice-instructions h2')).toHaveText('Je grandis');
+ await page.clock.fastForward(27000);
  await expect(page.locator('.practice-heading .pill')).toHaveText('Étape 1 sur 6');
  await page.locator('[data-action="next-step"]').click();
  await expect(page.locator('.session-pose-image img')).toHaveAttribute('src','/media/experience/kid-soleil.webp');
  await expect(page.locator('.practice-instructions h2')).toHaveText('Bonjour soleil');
  await expect(page.locator('.practice-instructions p')).toContainText('On reste debout');
  await page.clock.fastForward(25000);
- await expect(page.locator('.practice-instructions p')).toContainText('Bravo !');
+ await expect(page.locator('.practice-instructions p')).toContainText('Tu as très bien levé les bras');
  await expect(page.locator('.practice-heading .pill')).toHaveText('Étape 2 sur 6');
  await page.locator('[data-action="pause"]').click();
  await page.clock.fastForward(180000);
  await expect(page.locator('.practice-heading .pill')).toHaveText('Étape 2 sur 6');
  await page.locator('[data-action="pause"]').click();
- await page.clock.fastForward(96000);
+ await page.clock.fastForward(23000);
+ await expect(page.locator('.practice-heading .pill')).toHaveText('Étape 2 sur 6');
+ await page.clock.fastForward(3000);
  await expect(page.locator('.practice-heading .pill')).toHaveText('Étape 3 sur 6');
  await expect(page.locator('.practice-instructions h2')).toHaveText('La grande étoile');
  await expect(page.locator('.practice-instructions p')).toContainText('Redescends les bras');
@@ -499,7 +506,7 @@ test('v231: méditations cadencées et même vitesse de lecture',async({page})=>
  }
  const clips=await page.evaluate(()=>window.__medClips.filter(x=>x.src.includes('/med_sommeil_')));
  expect(clips.length).toBeGreaterThanOrEqual(6);
- expect(clips.every(x=>x.rate===1&&x.src.includes('/vivienne-fr-v8/'))).toBe(true);
+ expect(clips.every(x=>x.rate===1&&x.src.includes('/vivienne-fr-v9/'))).toBe(true);
 });
 
 test('v231: originaux prioritaires et JPEG seulement en secours',async({page})=>{

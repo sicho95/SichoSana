@@ -91,7 +91,7 @@ print('GITHUB_ARCHIVE_STAGED_OK',total,'octets compressés ;',expanded,'octets e
 PY
 log '2/7 — 58 PNG uniques, 73 références, 15 alias, 30 étapes et 183 MP3'
 docker run --rm --network none -v "$STAGE/src:/src:ro" -w /src python:3.12-slim python scripts/verify-v23-art-and-salutations.py --root /src || error 'Bibliothèque, audio ou salutations incomplets. Application inchangée.'
-docker run --rm --network none -v "$STAGE/src:/src:ro" -w /src python:3.12-slim python scripts/verify-v232-voice.py || error 'Pack Vivienne v8 incomplet. Application inchangée.'
+docker run --rm --network none -v "$STAGE/src:/src:ro" -w /src python:3.12-slim python scripts/verify-v232-voice.py || error 'Pack Vivienne v9 incomplet. Application inchangée.'
 log '3/7 — Tests API et SQLite en base temporaire, syntaxe JavaScript'
 docker run --rm --network none -v "$STAGE/src:/src:ro" -w /src -e PYTHONDONTWRITEBYTECODE=1 python:3.12-slim python -m unittest discover -s tests -v || error 'Tests Python en échec. Application inchangée.'
 docker run --rm --network none -v "$STAGE/src:/src:ro" -w /src node:22-alpine sh -ec 'node --check static/app.js; node --check static/auth.js; node --check static/sw.js; node --check tests/ui.spec.cjs' || error 'Syntaxe JavaScript invalide. Application inchangée.'
@@ -117,7 +117,7 @@ base='http://127.0.0.1:8080'; root=pathlib.Path('/app/static')
 def read(path):
     with urllib.request.urlopen(base+path,timeout=6) as r:return r.read()
 health=json.loads(read('/api/health'))
-assert health.get('version')=='2.3.2' and health.get('build')=='20261129-r2',health
+assert health.get('version')=='2.3.2' and health.get('build')=='20261129-r3',health
 art=json.loads(read('/api/v1/media/original-status'))
 assert art.get('ready') and art.get('installed')==58 and art.get('expected')==58 and art.get('references')==73 and art.get('shared')==15,art
 variants=json.loads(read('/data/variant-art.json'))['files']
@@ -140,7 +140,7 @@ for key,item in compat.items():
         assert r.headers.get_content_type()=='image/jpeg',key
         assert hashlib.sha256(r.read()).hexdigest()==item['sha256'],key
 for name in ('pose_balasana.mp3','med_respirer_00.mp3','kid_montagne.mp3'):
-    req=urllib.request.Request(base+'/voice/vivienne-fr-v8/'+name,headers={'Range':'bytes=0-63'})
+    req=urllib.request.Request(base+'/voice/vivienne-fr-v9/'+name,headers={'Range':'bytes=0-63'})
     with urllib.request.urlopen(req,timeout=6) as r:assert r.status==206 and len(r.read())==64
 print('HEALTH_OK 2.3.2 ; ART_58_73_OK ; AUDIO_RANGE_206_OK')
 PY

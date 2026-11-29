@@ -19,15 +19,16 @@ class ExperienceTests(unittest.TestCase):
         data=json.loads((ROOT/'static/data/meditations.json').read_text())['kids']
         self.assertEqual(len(data['poses']),9)
         self.assertEqual(len(data['series']),2)
-        self.assertEqual(data['autoAdvanceSeconds'],120)
+        self.assertEqual(data['holdSeconds'],30)
+        self.assertEqual(data['transitionSeconds'],20)
         for p in data['poses']:
             self.assertTrue(p['hold'] and p['hold']!=p['text'])
         expected=set()
         for r in data['series']:
             self.assertEqual(len(r['steps']),6)
             self.assertEqual(len(r['seconds']),len(r['steps']))
-            self.assertIn(sum(r['seconds']),(360,480))
-            self.assertTrue(all(30<=s<=120 for s in r['seconds']))
+            self.assertEqual(sum(r['seconds']),180)
+            self.assertTrue(all(s==30 for s in r['seconds']))
             self.assertTrue(set(r['steps'])<={p['id'] for p in data['poses']})
             expected.update(a+'>'+b for a,b in zip(r['steps'],r['steps'][1:]))
         self.assertEqual(set(data['routes']),expected)

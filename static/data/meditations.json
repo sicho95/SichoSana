@@ -3185,19 +3185,19 @@
         "id": "montagne",
         "name": "Je grandis",
         "text": "Debout, les pieds bien au sol. Grandis comme une montagne !",
-        "hold": "Super ! Tu peux relâcher les épaules et bouger un peu les pieds."
+        "hold": "C’est très bien ! Tu peux relâcher les épaules et bouger un peu les pieds."
       },
       {
         "id": "soleil",
         "name": "Bonjour soleil",
         "text": "Lève doucement les bras vers le ciel. Bonjour, soleil ! Puis baisse les bras.",
-        "hold": "Bravo ! Tu peux dire encore bonjour au soleil avec tes bras, ou te reposer."
+        "hold": "Tu as très bien levé les bras. Tu peux dire encore bonjour au soleil avec tes bras, ou te reposer."
       },
       {
         "id": "chat",
         "name": "Le petit chat",
         "text": "Mets tes mains et tes genoux au sol. Fais un petit dos rond, puis reviens tout doux.",
-        "hold": "Miaou ! Fais un petit dos rond, puis reviens doucement. Tu peux te reposer quand tu veux."
+        "hold": "Tu imites le petit chat. Fais un petit dos rond, puis reviens doucement. Tu peux te reposer quand tu veux."
       },
       {
         "id": "papillon",
@@ -3232,8 +3232,8 @@
       {
         "id": "salut",
         "name": "Au revoir",
-        "text": "Assieds-toi comme tu veux. Fais coucou avec ta main. Bravo pour ce petit moment !",
-        "hold": "Bravo pour tous ces petits jeux ! Merci d’avoir joué avec moi."
+        "text": "Assieds-toi comme tu veux. Fais coucou avec ta main. Merci pour ce petit moment !",
+        "hold": "Tu as très bien joué ! Merci d’avoir joué avec moi."
       }
     ],
     "series": [
@@ -3251,11 +3251,11 @@
         ],
         "cover": "soleil",
         "seconds": [
-          60,
-          60,
-          60,
-          80,
-          70,
+          30,
+          30,
+          30,
+          30,
+          30,
           30
         ]
       },
@@ -3273,12 +3273,12 @@
         ],
         "cover": "dodo",
         "seconds": [
-          60,
-          75,
-          75,
-          75,
-          75,
-          120
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
         ]
       }
     ],
@@ -3293,7 +3293,8 @@
       "tortue>ballon": "Redresse-toi lentement et assieds-toi comme tu veux. Pose tes mains sur ton ventre.",
       "ballon>dodo": "Enlève les mains de ton ventre et allonge-toi doucement sur le dos, si tu en as envie."
     },
-    "autoAdvanceSeconds": 120
+    "holdSeconds": 30,
+    "transitionSeconds": 20
   },
   "guideIntervals": {
     "discrete": 50,

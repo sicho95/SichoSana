@@ -653,3 +653,7 @@ html,body,button,a,input,select,textarea{touch-action:pan-x pan-y}
  }
 }
 @media(min-width:760px) and (min-height:550px){.kids-session .practice-visual{min-height:180px}}
+
+/* r3 : couverture enfant entière, spécificité supérieure à la règle cover commune. */
+.routine-card.kids-card .routine-visual.kids-cover{height:clamp(180px,55vw,260px);aspect-ratio:auto;min-height:180px;background:transparent;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.routine-card.kids-card .routine-visual.kids-cover img{display:block;width:auto;height:100%;max-width:100%;max-height:100%;object-fit:contain!important;object-position:center;margin:0 auto}

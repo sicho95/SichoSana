@@ -24,3 +24,6 @@ Version installée v2.3.2-r1 confirmée. 101 JPEG RGB standard (58 originaux, 14
 
 ### Priorité qualité originale
 Décision utilisateur : conserver systématiquement les PNG adultes et WebP enfants/couvertures d'origine. Le JPEG RGB standard n'est utilisé qu'en cas d'erreur de chargement ou de décodage de l'original, sans discrimination par navigateur. Les deux formats restent disponibles hors ligne. Test navigateur de la priorité et du repli ajouté.
+
+## r3 — recette terrain enfants
+30 secondes de jeu par posture, en plus de la préparation de 20 secondes (ou durée de la consigne + 1 s si supérieure). Six jeux = environ 5 minutes, pauses et passages manuels possibles. Compteurs distincts préparation/jeu. Couvertures enfants entièrement contenues, sans recadrage, fondu conservé. Remplacement des interjections ambiguës « Super », « Miaou », « Bravo » par des phrases françaises. Nouveau pack V9 : seules les consignes modifiées sont régénérées ; empreintes des autres fichiers V8 conservées. Prononciation réelle à confirmer par écoute ; même voix Vivienne multilingue et débit. Les tests de durée sont mis à jour.
