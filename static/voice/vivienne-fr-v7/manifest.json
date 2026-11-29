@@ -1,0 +1,4546 @@
+{
+  "format": "sichosana-voice-pack",
+  "packId": "vivienne-fr-v7",
+  "locale": "fr-FR",
+  "voiceId": "fr-FR-VivienneMultilingualNeural",
+  "rateYoga": "-22%",
+  "rateMeditation": "-22%",
+  "pitch": "-1Hz",
+  "volume": "+0%",
+  "sourceIdentity": "ResurGo_Fitness Running female coach v2",
+  "status": "candidate-awaiting-damien-audition",
+  "catalogSha256": "7c9fdeb529c77a018520537c2a83aa9a0fa8a8c78039aee0edc80f6a5b735102",
+  "yogaCatalogSha256": "24e91edeb62a77c31b0aa344f183e78b5c47a8b212eb223f28a2968bd2827a1d",
+  "guidanceSha256": "73172a5236a6eb45a51804e885f91c76427388f6460a1651309f0dd767de1702",
+  "salutationsSha256": "0c63738fb5a8071ddde143c07e2238cf4e870981eb297bcfd12154bd9a9d4369",
+  "transitionsSha256": "1cb304c5367e9a65ec2c90aa6da66876b9dc289b48c37d83cd08f5db81e642ac",
+  "files": {
+    "easy_adho-mukha": {
+      "src": "easy_adho-mukha.mp3",
+      "sha256": "261ba8f15c3a0b9a4424c2a8c38f945e1a9cbbf827e7148738685cecba572eaf",
+      "bytes": 98208,
+      "textSha256": "635b1aa97a7b2395720aa5d02a38f7e415bf5d9aa266cee485491aa4d75d2538",
+      "durationSeconds": 16.368,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "easy_anjaneyasana": {
+      "src": "easy_anjaneyasana.mp3",
+      "sha256": "a3f2171c9a8c930d87939a766356edf11b962d3d197a2975a6caf7e5906231f2",
+      "bytes": 90432,
+      "textSha256": "0aa674098957feb6e0f4452f9f954022fc019384df3f2fca7828daf936ac8062",
+      "durationSeconds": 15.072,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "easy_baddha-konasana": {
+      "src": "easy_baddha-konasana.mp3",
+      "sha256": "06ffcb026aa51ca5e696be1d23f954ddfd8bd74e447190c736646b0998ad7f13",
+      "bytes": 89424,
+      "textSha256": "81a13a0dc518aaae31fdf297c2930dad053ed8014eb6495135992dc2ae11bbd0",
+      "durationSeconds": 14.904,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "easy_balasana": {
+      "src": "easy_balasana.mp3",
+      "sha256": "51fa937031b3149a044cfb294b7c431bfc7d884b9bae39e3b39a0e4da3fb0e7c",
+      "bytes": 84960,
+      "textSha256": "55be6e663565ac4aafa4ac94e5f0e4e0ccdc7b01dad8768874c779fa0d31038b",
+      "durationSeconds": 14.16,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "easy_bhujangasana": {
+      "src": "easy_bhujangasana.mp3",
+      "sha256": "b69ed54ae8d677cadfa279242caf77bfef5dc55164a35dfdf3b5104cb6524f51",
+      "bytes": 88992,
+      "textSha256": "d8b75fe9cd48f19e9bb85efb7339f4ae2ea44b4be7cb4923d13ff8acd46b5415",
+      "durationSeconds": 14.832,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "easy_marjaryasana": {
+      "src": "easy_marjaryasana.mp3",
+      "sha256": "f8bc8178a3d614971220da0a800f93f2fa96dd7022abf8aa23fb3591a79f00a1",
+      "bytes": 86688,
+      "textSha256": "0ffe9e6c274eb9080664146b6cadc4c3ca09648abd8dc14aa6ab712eea5a7e98",
+      "durationSeconds": 14.448,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "easy_paschimottanasana": {
+      "src": "easy_paschimottanasana.mp3",
+      "sha256": "9d02a34f6dd70674c8f8ecaff9fa5f7e67599972d585550ad987fd6e555634af",
+      "bytes": 95328,
+      "textSha256": "2dc2356d0fa0cfbd2ad6f6ce97d8c31cc3d79f2e57f931fa6093614ccc0e1cfa",
+      "durationSeconds": 15.888,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "easy_savasana": {
+      "src": "easy_savasana.mp3",
+      "sha256": "fb045e99af6740e98b9c54b8b43e17252cd87e5ab8e71525055dfbf15778bcd6",
+      "bytes": 82512,
+      "textSha256": "4bee9b5ae560544a0c5096c23941aba8e71b63091a5cc9ce73ca0304acec6811",
+      "durationSeconds": 13.752,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "easy_setu-bandha": {
+      "src": "easy_setu-bandha.mp3",
+      "sha256": "6ffe99bc3233cd5d01940db64ca73ce45db2222b416c4a43d098d608579061f2",
+      "bytes": 82944,
+      "textSha256": "a1cb37a95259112c51c810381730c934420fcf58856dbc084ebabe4b0702065c",
+      "durationSeconds": 13.824,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "easy_supta-matsyendrasana": {
+      "src": "easy_supta-matsyendrasana.mp3",
+      "sha256": "6b8d5dffce8cd23ea7d819663afd23c43c9f43687b0aca61d945e4396a6c3513",
+      "bytes": 90288,
+      "textSha256": "00d011e7b7301bbf6d3879a5f0bf2135c0527fb1a5200c2470cc06493c7939c0",
+      "durationSeconds": 15.048,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "easy_tadasana": {
+      "src": "easy_tadasana.mp3",
+      "sha256": "03a9faaa0b331f044122bfbd12fe92e994678f3ac95641ee5f8a63bb733e984e",
+      "bytes": 89280,
+      "textSha256": "a2ef75f67f809096f0275bfa74b34ba53b414b1d891c5f61a96a0d7f464e9b98",
+      "durationSeconds": 14.88,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "easy_virabhadrasana2": {
+      "src": "easy_virabhadrasana2.mp3",
+      "sha256": "d787d38d0be5f1935d5708eddfe855df22af9f7e3bfe6db2d749fae4b33ad5a9",
+      "bytes": 77616,
+      "textSha256": "571c4079c0d7ae7cad66c141f8f778d1d9d1dd302e4b3124cb8b339189ebd390",
+      "durationSeconds": 12.936,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "easy_vrksasana": {
+      "src": "easy_vrksasana.mp3",
+      "sha256": "96eb657d26b7fa86fb47ccb2def68e2885418b8bb373b13c4848b1d41f1038cc",
+      "bytes": 97632,
+      "textSha256": "1dc6fa833937bbe84cad9f9c38a38ba4901c723463036bf8df81ae8ff0dd7819",
+      "durationSeconds": 16.272,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_adho-mukha_easy": {
+      "src": "hold_adho-mukha_easy.mp3",
+      "sha256": "f8a50aeca35c3c8c1bf65aaa1d0b80891f0ed700f1f6e0b25169e477d2e4d9bd",
+      "bytes": 71856,
+      "textSha256": "720ab8a4257e9527ed5724ebc7e4a7345f42f0c3b8a389662d29febcb77a3938",
+      "durationSeconds": 11.976,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_adho-mukha_full": {
+      "src": "hold_adho-mukha_full.mp3",
+      "sha256": "177bcf6cf2427f345eb79ed116fb2900fca172cb3e5778fbdab9521c4f9e4011",
+      "bytes": 64944,
+      "textSha256": "df75246a7f80eb04fc039f4a364842ba86c70bf347fc8da6ce6e7cf08960cadf",
+      "durationSeconds": 10.824,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_anjaneyasana_easy": {
+      "src": "hold_anjaneyasana_easy.mp3",
+      "sha256": "f97bdbd0dbf04bff513b04508adb5715eb2853d588960203b17315520a1ad32e",
+      "bytes": 51264,
+      "textSha256": "4d3189451d5c0b65ae4c37636495c2a4b372081a6471b5775783812e0a0be052",
+      "durationSeconds": 8.544,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_anjaneyasana_full": {
+      "src": "hold_anjaneyasana_full.mp3",
+      "sha256": "932a93119cb17d350043e67c945f2b7d53fb00d40a13d9ea5944d75148238350",
+      "bytes": 50832,
+      "textSha256": "cb1ecbee20793295e15d09e5c34813de8a5623577ecf2276401887591406a41d",
+      "durationSeconds": 8.472,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_baddha-konasana_easy": {
+      "src": "hold_baddha-konasana_easy.mp3",
+      "sha256": "cb9d7644eea4b6115818af9d988239a29490778da670b1ae9fa6314351c70a9b",
+      "bytes": 44928,
+      "textSha256": "1f24c37bbdd574955c69f1019b5b056e72ed946739abfed842bfe1df7b3db3d8",
+      "durationSeconds": 7.488,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_baddha-konasana_full": {
+      "src": "hold_baddha-konasana_full.mp3",
+      "sha256": "9bb145773e0b1b3427c8856d0d3ae08f8c1a20030392ce48d040f5883bec31cc",
+      "bytes": 34272,
+      "textSha256": "2890fd17665495d6932e7b95f6b92d19ec08ff0896b0fbbc3d555f7886810541",
+      "durationSeconds": 5.712,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_balasana_easy": {
+      "src": "hold_balasana_easy.mp3",
+      "sha256": "4dbab72636e51ff02167af897fc917426f54cbbd90affb1fbac12c08e125a17f",
+      "bytes": 41184,
+      "textSha256": "14870dffd4ea232a3a023ebcdf3b041fa8647f2a228a198d483a2248e3f2eedf",
+      "durationSeconds": 6.864,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_balasana_full": {
+      "src": "hold_balasana_full.mp3",
+      "sha256": "d43ca98cbebcfd6cd2e8f8086bf24c6ac8c9294d5b892a116357ee3578881f78",
+      "bytes": 41040,
+      "textSha256": "ef258dd2e0d0db3ee66e9239f26b745025703e2c373d33823e450dbfd9684f68",
+      "durationSeconds": 6.84,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_bhujangasana_easy": {
+      "src": "hold_bhujangasana_easy.mp3",
+      "sha256": "6e98cc8e7dd0424c4fce284bcf983eaf52ebf649ebecfc23a411af456ad81510",
+      "bytes": 48096,
+      "textSha256": "0015511eb27c3caaa69f695d528137f20d210d7b77af3ede32d84d1f43fe3ff9",
+      "durationSeconds": 8.016,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_bhujangasana_full": {
+      "src": "hold_bhujangasana_full.mp3",
+      "sha256": "c51ff65833cf2e33ae62c39be44cac6358b41bb267fd859d75cde07ce23fc369",
+      "bytes": 59760,
+      "textSha256": "10d694a5c2a898e072192f12ef5a6e43ccc8cb6c5b187a1370ee72a1909c5a9e",
+      "durationSeconds": 9.96,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_marjaryasana_easy": {
+      "src": "hold_marjaryasana_easy.mp3",
+      "sha256": "444763c58b38680f6fa3942ca80dcd146b29ccd4bdac5ea32cd3a6d06fc2e847",
+      "bytes": 41184,
+      "textSha256": "48f0446caead7f8c625c27feff7fb2a3887bd28dd0f5634b89ec787defc5896e",
+      "durationSeconds": 6.864,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_marjaryasana_full": {
+      "src": "hold_marjaryasana_full.mp3",
+      "sha256": "798c0e783693154062681713742e9b8316b9e47479439f12718af69a0dba2b09",
+      "bytes": 26352,
+      "textSha256": "7c84e5813d011703987ab627194e82a16765fa09a6c72bf030bf2121f417174d",
+      "durationSeconds": 4.392,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_paschimottanasana_easy": {
+      "src": "hold_paschimottanasana_easy.mp3",
+      "sha256": "c36056abcb52f492921cd03f90b3796096e5ed3c48cb3c64185ce5db2d06d946",
+      "bytes": 36720,
+      "textSha256": "26f1925131b5813f3e804ae6d6362aaa95dcb37499daa39c18c593a68f0a9d59",
+      "durationSeconds": 6.12,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_paschimottanasana_full": {
+      "src": "hold_paschimottanasana_full.mp3",
+      "sha256": "5bb119e57c7b87c1b27107bceaa88d0a0ad13351927e57f9d14e8bad0fd4c74b",
+      "bytes": 33984,
+      "textSha256": "4cea9b25c66c34d4056b97a812b17bbbb3d751179073928433544ba221076dce",
+      "durationSeconds": 5.664,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_savasana_easy": {
+      "src": "hold_savasana_easy.mp3",
+      "sha256": "9f0a5a3867ec81ea269aacd68309d0fcdcf76cbfe041aa2e6e15d44e6858649e",
+      "bytes": 54720,
+      "textSha256": "4274ea305aba72d26f3a04fbbcb8a0f4f748b9aa99b4d1c33f694b4f28ccc85b",
+      "durationSeconds": 9.12,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_savasana_full": {
+      "src": "hold_savasana_full.mp3",
+      "sha256": "a3e594d97e0e31ae0bf96e4afef50cebac29ad7075f7f591a00ab3f8117bcdb8",
+      "bytes": 40608,
+      "textSha256": "0f78094d3c820545aa8372aec66a54a46be05407e187ff39808718473f015e59",
+      "durationSeconds": 6.768,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_setu-bandha_easy": {
+      "src": "hold_setu-bandha_easy.mp3",
+      "sha256": "b9d91284de995e2dda45a5201d6787a7e5502b0f77b061ad205faafe1b676b1c",
+      "bytes": 30816,
+      "textSha256": "dfedf3a85dcc13ef01c1f5d8c28fdf3761c9087178e97cf955e3527c68151a6b",
+      "durationSeconds": 5.136,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_setu-bandha_full": {
+      "src": "hold_setu-bandha_full.mp3",
+      "sha256": "cc16077322290359472b2a9d47f25ccd3818770f14f03c517172a5a7d0c3d9ce",
+      "bytes": 37152,
+      "textSha256": "9bb5cc01fd543dff90b72053255d0b497703aaf0bf90d0627522a8b637ccb1d5",
+      "durationSeconds": 6.192,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_supta-matsyendrasana_easy": {
+      "src": "hold_supta-matsyendrasana_easy.mp3",
+      "sha256": "f7a9fa80d82d81a196e62e88f1eb2207e6d1db2dde19d4982aa8a4874d36d8ee",
+      "bytes": 46368,
+      "textSha256": "316127e7a2fd761b2a480870a61f0054cbcd0393c1256604752f48d58c8a92b8",
+      "durationSeconds": 7.728,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_supta-matsyendrasana_full": {
+      "src": "hold_supta-matsyendrasana_full.mp3",
+      "sha256": "4295ea6866532b179d0c81add6de0e86a8f169531e10d240efee21dffdfcd12f",
+      "bytes": 43488,
+      "textSha256": "be5e35e033af147b4b6a8b45995bed71f54e37611c1b6ec5f8609280f9094c48",
+      "durationSeconds": 7.248,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_tadasana_easy": {
+      "src": "hold_tadasana_easy.mp3",
+      "sha256": "bbf094dacde8ff5778f6d479b2e9298bcdb6708e880268d7e1852ed08ea91d40",
+      "bytes": 35568,
+      "textSha256": "026b62d827eeb61c08bff6474591d2d799ea6e89f1e36f087b528bad23d0f9c3",
+      "durationSeconds": 5.928,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_tadasana_full": {
+      "src": "hold_tadasana_full.mp3",
+      "sha256": "c40810ddb81c9c40bdf3b7d6f1caf72df71b920f0a0e0afac5b02b1b987633f5",
+      "bytes": 34848,
+      "textSha256": "87a2e787d8261979f110e75fa62198e985c676d1d9b47497b327d65a0fcc8907",
+      "durationSeconds": 5.808,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_virabhadrasana2_easy": {
+      "src": "hold_virabhadrasana2_easy.mp3",
+      "sha256": "eb97f996c332030fd6cafd5e91128131250b227b5fb262212fc79f7684be2722",
+      "bytes": 47808,
+      "textSha256": "45b611fc6b59727cd9778b81b5205c42f5540ef964cbb5339bd0708b5f3484b3",
+      "durationSeconds": 7.968,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_virabhadrasana2_full": {
+      "src": "hold_virabhadrasana2_full.mp3",
+      "sha256": "ff715770a474995660c164661e65158b8bc11780b8a3ab2912f2bee1208d9d56",
+      "bytes": 54000,
+      "textSha256": "6d416e9253cfceded60cbe90a310f0d9e5ab991b6affb9045c5ae9915400949e",
+      "durationSeconds": 9.0,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_vrksasana_easy": {
+      "src": "hold_vrksasana_easy.mp3",
+      "sha256": "99370ff29151c1caa147a23aa78138421bb00fd0ea244ea6de1552f0e8907eba",
+      "bytes": 39600,
+      "textSha256": "a930a44fc47c78a5745e3a79c765c06eec175f42fb1e38f5fdc621178f811512",
+      "durationSeconds": 6.6,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_vrksasana_full": {
+      "src": "hold_vrksasana_full.mp3",
+      "sha256": "1e1b5e0bf8891ae31c5b9a02a4b181fafa1af9923d7289def32353b9ece6bfd3",
+      "bytes": 41184,
+      "textSha256": "612be6b3d596ea7c010a3274b7a9d7a581586cf445635ed13d6f29d2632919b9",
+      "durationSeconds": 6.864,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_ballon": {
+      "src": "kid_ballon.mp3",
+      "sha256": "f292a629dafe6a75314abe4fdbce8b5ee8e459b12448bde0fd11c5577e67f34c",
+      "bytes": 46512,
+      "textSha256": "f7ff9425fca7356bc63fd7fe2d1c916608cf4da2b8f019e4ea33ceff70280205",
+      "durationSeconds": 7.752,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_chat": {
+      "src": "kid_chat.mp3",
+      "sha256": "491e090dc7c6e350bd790daad80f8dc0bd21d7f20583ff90d858258b804d1e4f",
+      "bytes": 42624,
+      "textSha256": "cd8c6187817eb4d77c1990f68827b7630950416f87a32656033b168c908e4375",
+      "durationSeconds": 7.104,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_dodo": {
+      "src": "kid_dodo.mp3",
+      "sha256": "df90bdcbdfc6a088d0c4d4f9489572de737c098aca2845cd036b8a7c14aa1b18",
+      "bytes": 41472,
+      "textSha256": "c713d61726a1816cf6f18a079484c0fdc3a1692435999884dc1728c185af04cf",
+      "durationSeconds": 6.912,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_etoile": {
+      "src": "kid_etoile.mp3",
+      "sha256": "3d4c47776196ddc14c425e0b43d557e429645a45968b8e343c427d86fa876a15",
+      "bytes": 38448,
+      "textSha256": "e2e6922bddc45c22ed12ada89da08986294ebd399689d02d14ff5ad6169b2c63",
+      "durationSeconds": 6.408,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_hold_ballon": {
+      "src": "kid_hold_ballon.mp3",
+      "sha256": "66f5dca66268b51596f23c13c34b4a05a8b039a037ea048fad0c955b3a63ce2d",
+      "bytes": 32256,
+      "textSha256": "0f136386efcef5d39ea018be7453ec5bf60ac43dde9f4a69c0f5a4dfce7af36e",
+      "durationSeconds": 5.376,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_hold_chat": {
+      "src": "kid_hold_chat.mp3",
+      "sha256": "3192142ebbc3438b0dddb476fa279e9c5ec5ab99ec39410a14a3b65e7cbf59dd",
+      "bytes": 40320,
+      "textSha256": "68356db21aafb31365048df7ccd6d5d22fd31f9e8fd84e17463722c1ee0edc4a",
+      "durationSeconds": 6.72,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_hold_dodo": {
+      "src": "kid_hold_dodo.mp3",
+      "sha256": "19e52123b48814693f6475dae8c302961779c835feee875e6e0a8ae607edcb86",
+      "bytes": 29664,
+      "textSha256": "5556587024d3beffcebfb98e7d2e279572ea557c0b4d515075b18da922b3a629",
+      "durationSeconds": 4.944,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_hold_etoile": {
+      "src": "kid_hold_etoile.mp3",
+      "sha256": "34713e3a00f16e09516c2a3d8c38020c234ebadb796ccd565e1c34ee0bd78bb4",
+      "bytes": 34560,
+      "textSha256": "86b4b02cc6736807e81ed79fb70fe16d5fa8020716e0bf89ddec570dc83f2566",
+      "durationSeconds": 5.76,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_hold_montagne": {
+      "src": "kid_hold_montagne.mp3",
+      "sha256": "d60d9d0ce6d3edf3de93b276633c268da2b2d899373849ab539241cf6089272b",
+      "bytes": 26064,
+      "textSha256": "4be3c20b614f0db17a43b2a67443239a144f77a078470c04038cedbf69848ff0",
+      "durationSeconds": 4.344,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_hold_papillon": {
+      "src": "kid_hold_papillon.mp3",
+      "sha256": "1423e87b977f2d4c831f6d4095c3f61c16aaefc2703f051b629e5d28fca43dd2",
+      "bytes": 26064,
+      "textSha256": "e9d43c44b43ca086a77166f160f65950d6179b9c5d8365af284126eeaad0d6c5",
+      "durationSeconds": 4.344,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_hold_salut": {
+      "src": "kid_hold_salut.mp3",
+      "sha256": "c66afceec834392d9f4b20e32ff573a1ad6192b15df9cdeb1af5a87664513c19",
+      "bytes": 27936,
+      "textSha256": "7a8da18f6ad835a8579033dec4b1cbba37aa3e34999dd3a75bb3eafeb63acec1",
+      "durationSeconds": 4.656,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_hold_soleil": {
+      "src": "kid_hold_soleil.mp3",
+      "sha256": "a1f88ed87b6575d1d95c2835d07491c0bf10b828f20364b6be6a4308679a7e96",
+      "bytes": 33552,
+      "textSha256": "106834c33ac54d71d6a96dcf1aec02062f938c982a2e9653f2a877ead991d4a0",
+      "durationSeconds": 5.592,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_hold_tortue": {
+      "src": "kid_hold_tortue.mp3",
+      "sha256": "32e0658fc766f238b62e7531641481bfeb7f61343cf0277cc69e972073b7d3a1",
+      "bytes": 30096,
+      "textSha256": "c5813aafec3d25f0138fe33ffa75765654c0511de4e467d5f74fbc10a53bed8f",
+      "durationSeconds": 5.016,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_montagne": {
+      "src": "kid_montagne.mp3",
+      "sha256": "d4d12091db0dcff8dc7e1471d3ad080da994bc5a1a4f2f741c43a9a65d6123b0",
+      "bytes": 38016,
+      "textSha256": "5cd47c77d36964d173b0782a89ccc131f4bfcfe8505bf7ce50c838750a742a1d",
+      "durationSeconds": 6.336,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_papillon": {
+      "src": "kid_papillon.mp3",
+      "sha256": "117b1a5cc3183b431dbce346adbe4f12415028e4cd68b7e5391f48db255bfa7e",
+      "bytes": 46368,
+      "textSha256": "942c76c915d973c9fa4a9965359b818aa9af5bedaabab32e23574eeb8df0e863",
+      "durationSeconds": 7.728,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_salut": {
+      "src": "kid_salut.mp3",
+      "sha256": "2e49717630bf0a0b7373d0aba7eb59dae90ed34fa1178eba9914e01c6913df2a",
+      "bytes": 44352,
+      "textSha256": "47da6022123c35296ef5287542653882dac16144bd2968298ee03427b3d5b0c8",
+      "durationSeconds": 7.392,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_soleil": {
+      "src": "kid_soleil.mp3",
+      "sha256": "807faa220abd990ba6d565eb305abe167dc754affaf19c4ddc0c0a35d96030f2",
+      "bytes": 50256,
+      "textSha256": "edf142fcdbb5381fea1b834f99de3ff81da3434a9045188f52fa7786f1507165",
+      "durationSeconds": 8.376,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_tortue": {
+      "src": "kid_tortue.mp3",
+      "sha256": "0d942438547f582c1ed1685371f0f6f4f5e59ff56afba32e7f7c6856b80fe28e",
+      "bytes": 42624,
+      "textSha256": "37a232bc9d2f29230c80f0e76ad0e468296a5d662899292ec58fdd24552d2337",
+      "durationSeconds": 7.104,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_transition_ballon_dodo": {
+      "src": "kid_transition_ballon_dodo.mp3",
+      "sha256": "0c9fa9de40798a1d331347f9c5eae72730bd7deb04548d5a0fa271e98009ad53",
+      "bytes": 40464,
+      "textSha256": "47b941ae4504fddfcacd1e6a9b74a84c20e206d81782a0c23b9cca08a2b03401",
+      "durationSeconds": 6.744,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_transition_chat_papillon": {
+      "src": "kid_transition_chat_papillon.mp3",
+      "sha256": "791c7cf553b26bd76047732b2163b4394185f86859de042bb2d94e56732ed2af",
+      "bytes": 52848,
+      "textSha256": "d74ac9dd6c01405eaaf2f723783aa9e38d75452542b5d8f23ce24299e6eacc76",
+      "durationSeconds": 8.808,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_transition_etoile_chat": {
+      "src": "kid_transition_etoile_chat.mp3",
+      "sha256": "3015402d0c99b1c0861bc0969fb46ee4d576d04826e7855f4a7facfa781b8238",
+      "bytes": 50256,
+      "textSha256": "54d24cb53af00c82e467dcfc009b61cb681ed3f204d610b9a214309191bbd70c",
+      "durationSeconds": 8.376,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_transition_montagne_chat": {
+      "src": "kid_transition_montagne_chat.mp3",
+      "sha256": "4b9438a80b9654c619d9fca06e4204c16e834339417f539644cf73fcf480167e",
+      "bytes": 48816,
+      "textSha256": "a1119dc23de40eaa8c15b5ebcc035785e0498289b6de7906d770fefa30f674e0",
+      "durationSeconds": 8.136,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_transition_montagne_soleil": {
+      "src": "kid_transition_montagne_soleil.mp3",
+      "sha256": "b289fc560b8bbf30936751a99372dfcc14c741c40dbe7378008a8e77f82dcda6",
+      "bytes": 52128,
+      "textSha256": "bdb6d1eb0f2863a7a722774a6042c5d662156c18f3801715a0c127208aacdc85",
+      "durationSeconds": 8.688,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_transition_papillon_salut": {
+      "src": "kid_transition_papillon_salut.mp3",
+      "sha256": "08fb9cf88615771b93882fd0528c34480ae973e141db75403187b1c6d8b3d2dc",
+      "bytes": 36864,
+      "textSha256": "fa53db8b7047c39afa12badeaed34267e69c30030eb6f73acf7b826846517303",
+      "durationSeconds": 6.144,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_transition_papillon_tortue": {
+      "src": "kid_transition_papillon_tortue.mp3",
+      "sha256": "90fab453bccc806492a3d782ee909f157e6dff8dcf0a1b198d8367d97414dad9",
+      "bytes": 49392,
+      "textSha256": "f6d93c9838a37cd265d605a40014b9e750f58c94adbd52053d60f15049572306",
+      "durationSeconds": 8.232,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_transition_soleil_etoile": {
+      "src": "kid_transition_soleil_etoile.mp3",
+      "sha256": "946bad958b34f1dad874510c5354e949df3246142a03b8f6f1b640e882278900",
+      "bytes": 51984,
+      "textSha256": "0e43ea6359df83bdbb9bf68996478a5d3f5f0ba831208548ed919b790343281d",
+      "durationSeconds": 8.664,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "kid_transition_tortue_ballon": {
+      "src": "kid_transition_tortue_ballon.mp3",
+      "sha256": "f92cf30efccb1533fb4a39272005ce8170d6926e1241d0bdc12faaaaa2030d3c",
+      "bytes": 42048,
+      "textSha256": "0b99d48f88d473737ef85ca0db86d86e12a2c6d667b075500b1a7c2e2b81df1c",
+      "durationSeconds": 7.008,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_full_adho-mukha": {
+      "src": "learn_full_adho-mukha.mp3",
+      "sha256": "f543c21fd6ed15ce7e242fc721639874df27bedd6dba235677c130eeca1e2ed3",
+      "bytes": 208944,
+      "textSha256": "f26c9983d710dd8575a3738f0abce1f2b645ab1ef007c1133c116ad2b9869e82",
+      "durationSeconds": 34.824,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_full_anjaneyasana": {
+      "src": "learn_full_anjaneyasana.mp3",
+      "sha256": "91e4a62a6fa484550d496d7e714cad40e8ac593603ffb219576ad819272fb646",
+      "bytes": 144720,
+      "textSha256": "c9e0506a71baddb5397ae08d0b3e4571d2e6ec9a7c0f35952020d084007fa189",
+      "durationSeconds": 24.12,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_full_baddha-konasana": {
+      "src": "learn_full_baddha-konasana.mp3",
+      "sha256": "d33b4331f64ae5b7b846a62aaa6e71c413918d6d3cb7aa8f952ed80b64c15e85",
+      "bytes": 128736,
+      "textSha256": "a67ebc19a8e63597d41904bd4e81b7951f6dca64e7bfdaacd8e0453f81c15a5b",
+      "durationSeconds": 21.456,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_full_balasana": {
+      "src": "learn_full_balasana.mp3",
+      "sha256": "39f55ce23cea0a1c3651c5de3f8fa0f84c105e642d6f3008a084b7472617a0dc",
+      "bytes": 151056,
+      "textSha256": "8537525d0ada543fe95968ddcb16cd8637ce5f4e2ac40e24f83eadf315cdbba8",
+      "durationSeconds": 25.176,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_full_bhujangasana": {
+      "src": "learn_full_bhujangasana.mp3",
+      "sha256": "9dd2fd89da6a40cf982a152f380913cbaa3a5bb760940774dcd67f58b36aef3b",
+      "bytes": 164160,
+      "textSha256": "1e623d9870613c6fe680c7deba6c7d60cbc47d491029e22db19153c8e2b4756d",
+      "durationSeconds": 27.36,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_full_marjaryasana": {
+      "src": "learn_full_marjaryasana.mp3",
+      "sha256": "b4a6ab4cf0837ec8b73cee4d4722017fb0b5d46761632b523ccb2a3d650597c8",
+      "bytes": 160848,
+      "textSha256": "ee4d11ff26ed1606313756188271589c400c444b8091f3aa7cfb1743c1fbbbbe",
+      "durationSeconds": 26.808,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_full_paschimottanasana": {
+      "src": "learn_full_paschimottanasana.mp3",
+      "sha256": "666b3ca1dafb45b97ac823bbcec0f32455765218073f8b848728737d53c33a12",
+      "bytes": 153216,
+      "textSha256": "f2b3126985a46009d1cc4c6dff8d45363fc327859cc96a4189a93ab79bab65fc",
+      "durationSeconds": 25.536,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_full_savasana": {
+      "src": "learn_full_savasana.mp3",
+      "sha256": "df4b0ceb5cfc3be5349201125db264d2c2999b362241003164d58a72f3b058c1",
+      "bytes": 137952,
+      "textSha256": "7da8becc8f0d04e0c82fb639cded0e1ebf28368d24884c72c42d61714ea6a465",
+      "durationSeconds": 22.992,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_full_setu-bandha": {
+      "src": "learn_full_setu-bandha.mp3",
+      "sha256": "467d8ce8c468cfa894298dfb4b2093a175043638dfbf48d834d020692376f031",
+      "bytes": 159408,
+      "textSha256": "9f4df60fe5edefed645fd386f160a7a6d3cbad8e6ea354325fe182d15f381d51",
+      "durationSeconds": 26.568,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_full_supta-matsyendrasana": {
+      "src": "learn_full_supta-matsyendrasana.mp3",
+      "sha256": "b7b4ed06968c6552ab4b0f164d3800f57c2ebed9c530abe109de0f7e87dc1800",
+      "bytes": 147312,
+      "textSha256": "32695a7986a390f50273a55fe2d853548987f156d51555c1c94e171a545a69dc",
+      "durationSeconds": 24.552,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_full_tadasana": {
+      "src": "learn_full_tadasana.mp3",
+      "sha256": "a6c64f019a8f1ac56a98419dcb9ff69a289201974e53df2fa4435fcbd1514d43",
+      "bytes": 145872,
+      "textSha256": "150d5df085b00fa510b128989c8ad9122bc6975cabd1966f78e22a689ca79cf6",
+      "durationSeconds": 24.312,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_full_virabhadrasana2": {
+      "src": "learn_full_virabhadrasana2.mp3",
+      "sha256": "221c1b05d37fd49f44de98ead861e6693f524050f6801eaf958a4740817c26ad",
+      "bytes": 144720,
+      "textSha256": "85f9fc64de14cfe9dfd5e051379c616c2a87ce6bbebc9865ceade3dab78738c8",
+      "durationSeconds": 24.12,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_full_vrksasana": {
+      "src": "learn_full_vrksasana.mp3",
+      "sha256": "2d1be85fcfc98d161e023c9b4a0a2e3c9a72732ef561419c1f5becbb2ae6e5c8",
+      "bytes": 133056,
+      "textSha256": "53190f3f0041829f5099793e8e8821f930a0197b4443573e84a306c0d1dc56a7",
+      "durationSeconds": 22.176,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "med_ancrage_00": {
+      "src": "med_ancrage_00.mp3",
+      "sha256": "0b68d99b007e10cda71c27e09d307c571cc95c2324face71acc0d3bdff90f7de",
+      "bytes": 27360,
+      "textSha256": "1f55d814394e398fc189171f73898960106d229ae89783e8c44c2fca30d954c8",
+      "durationSeconds": 4.56,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_ancrage_01": {
+      "src": "med_ancrage_01.mp3",
+      "sha256": "f11ebf92dca43925a1b12b77b10a6b58d92bfba036a4e032274b2e9846ab4fd3",
+      "bytes": 17712,
+      "textSha256": "5272e10a503bbcc879fc591a005db831d4cf6903c14c5b6c504cad6b23d78013",
+      "durationSeconds": 2.952,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_ancrage_02": {
+      "src": "med_ancrage_02.mp3",
+      "sha256": "07fbc521505bc9532347479658309bb98d47a90974d96ace25a34d46271bb490",
+      "bytes": 22464,
+      "textSha256": "31f5ca1f9ca4f2a47be00784d3120c22759f030a88df3d18f78ac625b479cdd9",
+      "durationSeconds": 3.744,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_ancrage_03": {
+      "src": "med_ancrage_03.mp3",
+      "sha256": "cfe98e959ba4deebd19465f0157eaee0ade86d0b9ed143fc426abd60bd47578c",
+      "bytes": 14832,
+      "textSha256": "29ea26b7b59319bc8dbbc5d86a85a73305d49e96caaec47e5253fe6981fa8371",
+      "durationSeconds": 2.472,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_ancrage_04": {
+      "src": "med_ancrage_04.mp3",
+      "sha256": "c14642285e83b9269ae7483cb6b5e31ef0eb6e8121a8d830fc614cbac72a9598",
+      "bytes": 25632,
+      "textSha256": "c272e25cc1160d4cf6eed48dcf886ebdee9a1da9db165be54dedc39489242805",
+      "durationSeconds": 4.272,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_ancrage_05": {
+      "src": "med_ancrage_05.mp3",
+      "sha256": "fcb98775c8a33efba2f2f62d7797237b7ccfa7883f3636816f8e39056cc28b98",
+      "bytes": 19440,
+      "textSha256": "4b42ea7a84fc27028b649609186eb1fd709622f5d6d96f57e31ae92ce1dfd38f",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_ancrage_06": {
+      "src": "med_ancrage_06.mp3",
+      "sha256": "070a189c353b20c86629397ddc121d06119f4e60a57725c9dd4d2c141a0d86d6",
+      "bytes": 18720,
+      "textSha256": "feebab067a2904066f39d01c76cb2221c4ab4892f3a0e72950602119a7b54427",
+      "durationSeconds": 3.12,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_ancrage_07": {
+      "src": "med_ancrage_07.mp3",
+      "sha256": "9f79ffeca4c00662b2462e6f61079fa7349992b30f6aea8f54d7b91f8448e960",
+      "bytes": 12528,
+      "textSha256": "3d3f13d88ab0688dae9e32b594554cee9d327ac3582b86586551867856ab833e",
+      "durationSeconds": 2.088,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_ancrage_08": {
+      "src": "med_ancrage_08.mp3",
+      "sha256": "ee89f8ae21519645d004e9bd19a68db741939ac8672e6c56016143e2d3dd6007",
+      "bytes": 19440,
+      "textSha256": "d1898b8657b616af2aca126744e24cb6a8e132411ff6f6e7a4633b95ca26663d",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_ancrage_09": {
+      "src": "med_ancrage_09.mp3",
+      "sha256": "5ada72b373ccd7f0ca1fab71e4827b2f8fabffaa313e5fa7b6b9093878275fed",
+      "bytes": 13392,
+      "textSha256": "3ba19713b26d604109b643851bd8be5e86a727ef26e42afc477491e993fd74e4",
+      "durationSeconds": 2.232,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_ancrage_10": {
+      "src": "med_ancrage_10.mp3",
+      "sha256": "a1c217329ebbddd08784e296e43e3aacd11c9240fed988e4cf1fa686f196920a",
+      "bytes": 19440,
+      "textSha256": "64280ea34503a9eaae2d4ce169e19920773425c7f60565a5afe2ba8754bcfcb1",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_ancrage_11": {
+      "src": "med_ancrage_11.mp3",
+      "sha256": "906e2afc1bf3e179c582b89eba3f5b47f63d94a18a933f5c999c3c91834c39cf",
+      "bytes": 17712,
+      "textSha256": "2c4cb8e8ed778f86f47f228bce00012da66363a2d427adc05c8a39fabff24729",
+      "durationSeconds": 2.952,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_ancrage_12": {
+      "src": "med_ancrage_12.mp3",
+      "sha256": "661205a935042de5276b82ceafa18091864ad3f5a10d4bc5c0dbe64c0a24741b",
+      "bytes": 18576,
+      "textSha256": "d5a0a3bec79e0269adf9e3f3db73d1cf2e5b4b0ac7107806ac73da9f71b784ea",
+      "durationSeconds": 3.096,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_ancrage_13": {
+      "src": "med_ancrage_13.mp3",
+      "sha256": "3f191e9e7194c7c945e64a892a8c197a0555ff21a5f6cc0cfe8f518e7388c881",
+      "bytes": 16704,
+      "textSha256": "c6ded371aab76bb114933879787228bd0dbcce9e19a164addc9b6abb40b1924e",
+      "durationSeconds": 2.784,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_ancrage_14": {
+      "src": "med_ancrage_14.mp3",
+      "sha256": "75c00e6a3c75dc97af04e3112afa2c6a41e1661e8de10b14dc08828e085be76e",
+      "bytes": 26928,
+      "textSha256": "fffc1aa01d378b56b5ae66fe7eefbe936ca1543d4265efce968533e9ba38f97e",
+      "durationSeconds": 4.488,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_ancrage_15": {
+      "src": "med_ancrage_15.mp3",
+      "sha256": "d1457fd3196a51c37c8a5ce827ec918a233d4c0f09d6b7776b3cb2072be0d3a0",
+      "bytes": 15696,
+      "textSha256": "cc29dfa250d16a97f34d97824830706ff72e17246796db648b74217f73afc852",
+      "durationSeconds": 2.616,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_ancrage_16": {
+      "src": "med_ancrage_16.mp3",
+      "sha256": "7f41c4a4b10a3e7995b9c8d7f516dcd9fb6e0abd32ae0bd10442447cda21a335",
+      "bytes": 16128,
+      "textSha256": "39183ea207cfb1e3327927c2e4e3f5ea9aa8c3c63432904215ea09cf05c61054",
+      "durationSeconds": 2.688,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_ancrage_17": {
+      "src": "med_ancrage_17.mp3",
+      "sha256": "2488a4f79356cdecaca45e74884e732c1974ce05e98213f23ea626acd7139514",
+      "bytes": 16560,
+      "textSha256": "28458f827f0aeca1349e31cd5ad11605a5a80a0cc5bd81222db1a06029f2e659",
+      "durationSeconds": 2.76,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_ancrage_18": {
+      "src": "med_ancrage_18.mp3",
+      "sha256": "6c195df3bd47f0075db794116923710b4e39579a68675552cff70231e3e07afd",
+      "bytes": 16416,
+      "textSha256": "6076c24d068336383759653afcb48ad4d3a6617b5975a5096328b4394cf141ad",
+      "durationSeconds": 2.736,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_ancrage_19": {
+      "src": "med_ancrage_19.mp3",
+      "sha256": "4a105e2dfd440d2c57ddaaffc420b66b184c43a61f6048eb90ade1dfff143607",
+      "bytes": 17712,
+      "textSha256": "8263118a98e75ab548e3dbb810f42b373b07e0d4e4a5a8c0e9265fc1d88b87fc",
+      "durationSeconds": 2.952,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_ancrage_20": {
+      "src": "med_ancrage_20.mp3",
+      "sha256": "630680ab86f74db0a6b2a4bbff0e4c12a12f6cc3b22adac617697b9606edbc32",
+      "bytes": 20592,
+      "textSha256": "5b97d708f895653f4bb15299da0d5ec66cc9e06e63b4f795ce340a8b45213299",
+      "durationSeconds": 3.432,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_ancrage_21": {
+      "src": "med_ancrage_21.mp3",
+      "sha256": "cce41bdd7e5fc415a53e20d218a20eef0dd705066ce5b081a12541e2b97f8dc2",
+      "bytes": 20304,
+      "textSha256": "7b6f508a6d56f9556364eae659711fd58672c2a688bda7d6d12dbe7df8e6fd7d",
+      "durationSeconds": 3.384,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_ancrage_22": {
+      "src": "med_ancrage_22.mp3",
+      "sha256": "a1661e4c7fd6e85061e9ef4ae0eb370a1d5656b7119dac560fccb3f9a74796c2",
+      "bytes": 17280,
+      "textSha256": "2ac927ee56db22bc78a4a5fc085bb976ba63e7a871e3ebbfc1a34fc4bf5a66f0",
+      "durationSeconds": 2.88,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_ancrage_23": {
+      "src": "med_ancrage_23.mp3",
+      "sha256": "65f63018ef206edf924fccdb91514851df5ecd4c5101232bac4a94e3f26a4d5b",
+      "bytes": 21312,
+      "textSha256": "9d112c1c4f2da46fdfdb88941e2b419bd0892fc199d01dc4b9d3c94e7ca72086",
+      "durationSeconds": 3.552,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_00": {
+      "src": "med_bienveillance_00.mp3",
+      "sha256": "8d1a71ab07788a73e5d3bedd43e1e5c66e2bab75b891134c8bae25930d9febc8",
+      "bytes": 27360,
+      "textSha256": "1f55d814394e398fc189171f73898960106d229ae89783e8c44c2fca30d954c8",
+      "durationSeconds": 4.56,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_01": {
+      "src": "med_bienveillance_01.mp3",
+      "sha256": "a9220265c71ed004a9d9912cc773b401be62999dbf8feb0a93cb1c3bc738a908",
+      "bytes": 19296,
+      "textSha256": "c1ce4671c823e99b22e06c22a16153fd58f783f70a7a881b08d0c3bce448f514",
+      "durationSeconds": 3.216,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_02": {
+      "src": "med_bienveillance_02.mp3",
+      "sha256": "ffe8b2f5076cf9ff85b3b5b204cef990b3426695c8f4ba0dc7278b55b86e03bf",
+      "bytes": 22320,
+      "textSha256": "31f5ca1f9ca4f2a47be00784d3120c22759f030a88df3d18f78ac625b479cdd9",
+      "durationSeconds": 3.72,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_03": {
+      "src": "med_bienveillance_03.mp3",
+      "sha256": "daa26ea36282c86c3f4007bc815ab9eac1037f341b4c3a505fe164273cb728cb",
+      "bytes": 16272,
+      "textSha256": "564ffc2749a39f1aa354d64c95a1cfdfe6b173ca315b68a036e2680cce2c049f",
+      "durationSeconds": 2.712,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_04": {
+      "src": "med_bienveillance_04.mp3",
+      "sha256": "08df47497a3e23fb5907b97397f45bcdf0c8b1c79550b85a02ab2765546d5093",
+      "bytes": 25632,
+      "textSha256": "c272e25cc1160d4cf6eed48dcf886ebdee9a1da9db165be54dedc39489242805",
+      "durationSeconds": 4.272,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_05": {
+      "src": "med_bienveillance_05.mp3",
+      "sha256": "5881b0a0cf6c60716a3a7823e5c1cb2eb546d4bbe6cf4265f4e478f6e9d98872",
+      "bytes": 20448,
+      "textSha256": "3eb896de97c27d8e2ee3601f3625c5bd37b213fa47f08bd0fe28a4ae069d1311",
+      "durationSeconds": 3.408,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_06": {
+      "src": "med_bienveillance_06.mp3",
+      "sha256": "3cbf1bd63323b11ca8bcbb24c6e9be66e87c3e0b009fe8d2b973543e476f27f7",
+      "bytes": 18720,
+      "textSha256": "feebab067a2904066f39d01c76cb2221c4ab4892f3a0e72950602119a7b54427",
+      "durationSeconds": 3.12,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_07": {
+      "src": "med_bienveillance_07.mp3",
+      "sha256": "ae46d28d7466a3d68d31bfc466ed74ae812f16ec1bae27d0a2c841eba320a1c6",
+      "bytes": 16560,
+      "textSha256": "07f5cdee1e1fb6f24855b77cb9b5d16aa71625c750567152d40b1620aa4e8571",
+      "durationSeconds": 2.76,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_08": {
+      "src": "med_bienveillance_08.mp3",
+      "sha256": "aec6ea9d75141b41a047c18a4e829438a9b9ec7ca8b467518e536071fa4aecab",
+      "bytes": 19440,
+      "textSha256": "d1898b8657b616af2aca126744e24cb6a8e132411ff6f6e7a4633b95ca26663d",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_09": {
+      "src": "med_bienveillance_09.mp3",
+      "sha256": "1067330cb6b80d52b759150151ac36cb71153d9cda4467b0e85cc31f6a9f0a96",
+      "bytes": 20448,
+      "textSha256": "a93d323cddc24ee0a67e8db2159523d851aeb87908733ade9d51a86d11c7018c",
+      "durationSeconds": 3.408,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_10": {
+      "src": "med_bienveillance_10.mp3",
+      "sha256": "49eb8461cb481328526931ab05f0767d0b124816cf8aca453963317dee9eb7bb",
+      "bytes": 19440,
+      "textSha256": "64280ea34503a9eaae2d4ce169e19920773425c7f60565a5afe2ba8754bcfcb1",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_11": {
+      "src": "med_bienveillance_11.mp3",
+      "sha256": "ba83567df9f9211a8cf950b6d36062980f4d721e42e05e2d12dbdfa721cd220c",
+      "bytes": 15408,
+      "textSha256": "0e1e04ee2dffa3b5d8c0ea052871de7e8289dd07cd524864fd58dbc97427b482",
+      "durationSeconds": 2.568,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_12": {
+      "src": "med_bienveillance_12.mp3",
+      "sha256": "fdded0e11fa69cb0240dd3a230e1b6edeb9c08dd93846f408ba1c8a424e8ddf0",
+      "bytes": 18288,
+      "textSha256": "d5a0a3bec79e0269adf9e3f3db73d1cf2e5b4b0ac7107806ac73da9f71b784ea",
+      "durationSeconds": 3.048,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_13": {
+      "src": "med_bienveillance_13.mp3",
+      "sha256": "58434b5dfd6187fde6490e92ab21c0b6802c94d948c82734f8e6836ac40eb4fb",
+      "bytes": 17568,
+      "textSha256": "29362bb134b04528ee54c0c6459c38ae8592b027b58186c466074ffc8986c7ea",
+      "durationSeconds": 2.928,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_14": {
+      "src": "med_bienveillance_14.mp3",
+      "sha256": "64a0031e8fa0d9f20e45f467c0c42b025f2b36ca6f8846ecf448c3ef616bc9e4",
+      "bytes": 26928,
+      "textSha256": "fffc1aa01d378b56b5ae66fe7eefbe936ca1543d4265efce968533e9ba38f97e",
+      "durationSeconds": 4.488,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_15": {
+      "src": "med_bienveillance_15.mp3",
+      "sha256": "52d44cb0e0b4adf3af2e54b13a08b4ba9a3031727c553482cb8058d97fd05567",
+      "bytes": 16560,
+      "textSha256": "8a6154fd1eef1210020e5e7372b05a134f7072b453ccf23f4f9c1ca91b16071a",
+      "durationSeconds": 2.76,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_16": {
+      "src": "med_bienveillance_16.mp3",
+      "sha256": "d55908c797bd70a314c15b4fad5b0f7a57cb9d30703a9b52a68c9ac39462704c",
+      "bytes": 16128,
+      "textSha256": "39183ea207cfb1e3327927c2e4e3f5ea9aa8c3c63432904215ea09cf05c61054",
+      "durationSeconds": 2.688,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_17": {
+      "src": "med_bienveillance_17.mp3",
+      "sha256": "c7c56a55418ce23c09327a4de588e03e1b91209249fe7b612803d457e49dc22a",
+      "bytes": 19440,
+      "textSha256": "e4583b75f4f120b9d9608f018bb3461886c8748c5368ec5072485152e8b18b90",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_18": {
+      "src": "med_bienveillance_18.mp3",
+      "sha256": "50d26b67454562b37031bb201024d3498edcd325d60ed76a9f8bc10fc219109d",
+      "bytes": 16416,
+      "textSha256": "6076c24d068336383759653afcb48ad4d3a6617b5975a5096328b4394cf141ad",
+      "durationSeconds": 2.736,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_19": {
+      "src": "med_bienveillance_19.mp3",
+      "sha256": "e27bc49b755f2bcc16edea3c9152780d8684ee7b3db29f68b98edd5fb455f4de",
+      "bytes": 20592,
+      "textSha256": "78e5711bfefe55e7090bb3cf98448759a43f619405773759856588e0899fd4e0",
+      "durationSeconds": 3.432,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_20": {
+      "src": "med_bienveillance_20.mp3",
+      "sha256": "c7a053a005cefb701baa98b0e4d445af32c6be865d281f498f951cdf1eceb29d",
+      "bytes": 20592,
+      "textSha256": "5b97d708f895653f4bb15299da0d5ec66cc9e06e63b4f795ce340a8b45213299",
+      "durationSeconds": 3.432,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_21": {
+      "src": "med_bienveillance_21.mp3",
+      "sha256": "c6213e94480c23caf8af7760d30d42089826fa5140f65b9003b2d3f080717246",
+      "bytes": 13104,
+      "textSha256": "4a7a43bd02f30fd44eed612f3a9f15bac4ff18ebcdb05e9ad7035b9474aa185a",
+      "durationSeconds": 2.184,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_22": {
+      "src": "med_bienveillance_22.mp3",
+      "sha256": "86fb85ff8fedaef77bf35ccc3049a709c8251d07f250620b254c11fe2c302ae9",
+      "bytes": 17280,
+      "textSha256": "2ac927ee56db22bc78a4a5fc085bb976ba63e7a871e3ebbfc1a34fc4bf5a66f0",
+      "durationSeconds": 2.88,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_23": {
+      "src": "med_bienveillance_23.mp3",
+      "sha256": "e83f864af536425e59f8809d2cad99bad6725974b4ed69cb057500c17ef2bcf0",
+      "bytes": 19152,
+      "textSha256": "52c32eb688c7308f7964c91594952bef1f436778d2c25f8330149c8060f70df9",
+      "durationSeconds": 3.192,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_24": {
+      "src": "med_bienveillance_24.mp3",
+      "sha256": "7ef5a64944b5ca30b553cfc2f87e5715eba7af04675853ac8d109fef24d337cc",
+      "bytes": 19008,
+      "textSha256": "a5531f595ded703cf1caff2e3c863884794e0d9b85f63049409e86dabdb20837",
+      "durationSeconds": 3.168,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_25": {
+      "src": "med_bienveillance_25.mp3",
+      "sha256": "24cb13e12cd033aba46269d492bfac032e3e2c223537984972d25e8e3450c3ef",
+      "bytes": 26208,
+      "textSha256": "11ad1a0ab9be57b63c2ace79f17ab79ec2636ae2ffe682ffc18feecad3b6e9ae",
+      "durationSeconds": 4.368,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_26": {
+      "src": "med_bienveillance_26.mp3",
+      "sha256": "31aae47d3d1a1f1f7abc6ff9e36edb94c859dcf97bf1bb972e9ba23de8409d9a",
+      "bytes": 16272,
+      "textSha256": "0c812a72be6d68c4863aa3e3fd685153b4b8a4e9859ed4d70a3aa30255163678",
+      "durationSeconds": 2.712,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_27": {
+      "src": "med_bienveillance_27.mp3",
+      "sha256": "38be7490769c1791f34b9cb8d00d4100001c57c5da8fcebe529e6a37c22c1e5e",
+      "bytes": 20592,
+      "textSha256": "7e6e889621b00757ae4d0dd19d34c7b567fe7e0d40f36bc34e972a0b33768f2e",
+      "durationSeconds": 3.432,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_28": {
+      "src": "med_bienveillance_28.mp3",
+      "sha256": "455963244f42b906758b4e7f7e2c03b62aee125925a47b09b2f0ffdbe0fc711b",
+      "bytes": 21024,
+      "textSha256": "789e0934cb15cca42d57b2867e1481364a223019bda3a8f7a0edd8c70138d4d9",
+      "durationSeconds": 3.504,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_bienveillance_29": {
+      "src": "med_bienveillance_29.mp3",
+      "sha256": "6c8d3b0a5e3edf3fb98e58b5f91ab550f24f2d86454ebef50c53b259048828c6",
+      "bytes": 21312,
+      "textSha256": "9d112c1c4f2da46fdfdb88941e2b419bd0892fc199d01dc4b9d3c94e7ca72086",
+      "durationSeconds": 3.552,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_00": {
+      "src": "med_clarte_00.mp3",
+      "sha256": "782d823ebd3cee7d7ff50c7a9edf4b3d17c138508be654f33752e0997283cc8b",
+      "bytes": 27360,
+      "textSha256": "1f55d814394e398fc189171f73898960106d229ae89783e8c44c2fca30d954c8",
+      "durationSeconds": 4.56,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_01": {
+      "src": "med_clarte_01.mp3",
+      "sha256": "116a84129d63c2d8aca68d5a010c65d961cab47cafa8e6a74f3a0fbd9ee81eee",
+      "bytes": 22320,
+      "textSha256": "bbd3599cd682034829be8d0cf117dac3827f0c09348c49177f25b91af6f20fce",
+      "durationSeconds": 3.72,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_02": {
+      "src": "med_clarte_02.mp3",
+      "sha256": "a709d7c4558ddbf9727f5c7ebb2befacda8dfb461ad12f3197b9cc7208f64887",
+      "bytes": 22320,
+      "textSha256": "31f5ca1f9ca4f2a47be00784d3120c22759f030a88df3d18f78ac625b479cdd9",
+      "durationSeconds": 3.72,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_03": {
+      "src": "med_clarte_03.mp3",
+      "sha256": "9af513b0e664d96f0207e844fc316c7f35c580bf1fc40387f5ec177493d373ce",
+      "bytes": 15696,
+      "textSha256": "08835e534fa1eeb7cc21f2a70241b3e4f0aab0407dfb34d71b44cd763f6fc89b",
+      "durationSeconds": 2.616,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_04": {
+      "src": "med_clarte_04.mp3",
+      "sha256": "a5075f448f7078a8a62202d0a356818baa91c9fa96fe38499b6319b67bd31dfe",
+      "bytes": 25632,
+      "textSha256": "c272e25cc1160d4cf6eed48dcf886ebdee9a1da9db165be54dedc39489242805",
+      "durationSeconds": 4.272,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_05": {
+      "src": "med_clarte_05.mp3",
+      "sha256": "97ca9222027853d306b335038c6225ba33211aed489b4a930b0bad26f8e6d40f",
+      "bytes": 17712,
+      "textSha256": "f33fd02c13ead83d3a908c2591095d48f5d5a5235fce9b7feee69c45e95f54e6",
+      "durationSeconds": 2.952,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_06": {
+      "src": "med_clarte_06.mp3",
+      "sha256": "4f7bb5c856f1c638cd0e5bf96e7fb6df4a215d6606dcf31702e0dd5740803fce",
+      "bytes": 18720,
+      "textSha256": "feebab067a2904066f39d01c76cb2221c4ab4892f3a0e72950602119a7b54427",
+      "durationSeconds": 3.12,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_07": {
+      "src": "med_clarte_07.mp3",
+      "sha256": "c41692e2d803abd09f8ee71219fba260a220066d1a903fd9b45b6fb93ab8fcce",
+      "bytes": 14832,
+      "textSha256": "8069e48dccfc9d73f4e07da038e0cbd1e1980b9cef28daeba40317d6bdd5eb51",
+      "durationSeconds": 2.472,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_08": {
+      "src": "med_clarte_08.mp3",
+      "sha256": "815cee63e3cc0c7438c088e2df500e1ce4bbb5a271dcbd9d3e9ead53ca31a05e",
+      "bytes": 19440,
+      "textSha256": "d1898b8657b616af2aca126744e24cb6a8e132411ff6f6e7a4633b95ca26663d",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_09": {
+      "src": "med_clarte_09.mp3",
+      "sha256": "4b833c1cb7404cd375b57dbd2a657721d4de793932d14adfcde1c2ee38413ebc",
+      "bytes": 19296,
+      "textSha256": "b59cd777fbf639c1aaa6f7418dd6cf18886db23292b9eb8105217ae8f1fdee1e",
+      "durationSeconds": 3.216,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_10": {
+      "src": "med_clarte_10.mp3",
+      "sha256": "bd706ade0ef891a206b1ac6a13cd7e9e63f69b5f757aa8f9120ea57f2d43d3e8",
+      "bytes": 19440,
+      "textSha256": "64280ea34503a9eaae2d4ce169e19920773425c7f60565a5afe2ba8754bcfcb1",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_11": {
+      "src": "med_clarte_11.mp3",
+      "sha256": "272d85318d0bba408860c095fe166e95c061c0c702679904fee9f82818fbd855",
+      "bytes": 14256,
+      "textSha256": "ada635c12a2f606aeb957125d2463bbc27e7a72c46abe83e64bdc7626b97c651",
+      "durationSeconds": 2.376,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_12": {
+      "src": "med_clarte_12.mp3",
+      "sha256": "40a382ebda7de43666dce90978d575ed61834b81f2f68d56771389c49d4abea2",
+      "bytes": 18288,
+      "textSha256": "d5a0a3bec79e0269adf9e3f3db73d1cf2e5b4b0ac7107806ac73da9f71b784ea",
+      "durationSeconds": 3.048,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_13": {
+      "src": "med_clarte_13.mp3",
+      "sha256": "511426623823bdc61d30c299e040bbb7914edc8ea1477ab9a15e58d27291a762",
+      "bytes": 19296,
+      "textSha256": "d89d51c71dbd7cb0e89ae7def41b3157ab12da200003175c11cc81fe9ce08d8f",
+      "durationSeconds": 3.216,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_14": {
+      "src": "med_clarte_14.mp3",
+      "sha256": "2c15526843ea3e7abed2653c860462d5dcde37ffb7a8832547a5e678cec4aadb",
+      "bytes": 26928,
+      "textSha256": "fffc1aa01d378b56b5ae66fe7eefbe936ca1543d4265efce968533e9ba38f97e",
+      "durationSeconds": 4.488,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_15": {
+      "src": "med_clarte_15.mp3",
+      "sha256": "b348f37c669a12cd94bf30ddff03efe9235cc8977bf8e6515e44d8807d1082a3",
+      "bytes": 16560,
+      "textSha256": "834e0c2aae6e412eb80f130067c5c00d528dcba0883484eb7e1de40ddd636bba",
+      "durationSeconds": 2.76,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_16": {
+      "src": "med_clarte_16.mp3",
+      "sha256": "96738d61cb692f3cff3ee34e9066ffc2754399e3aebb57e3d03ac3c1e786450e",
+      "bytes": 16128,
+      "textSha256": "39183ea207cfb1e3327927c2e4e3f5ea9aa8c3c63432904215ea09cf05c61054",
+      "durationSeconds": 2.688,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_17": {
+      "src": "med_clarte_17.mp3",
+      "sha256": "b3f7ff91eba49c915b23dfa941a5c83e5e6d176bf24d4c7f6322254f185d6922",
+      "bytes": 14256,
+      "textSha256": "6ea8f4ce5a8476a9644f9ee10c8525e57b5c576fac1df4a2dd7041646f9c81ce",
+      "durationSeconds": 2.376,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_18": {
+      "src": "med_clarte_18.mp3",
+      "sha256": "fd3e201a0329c8c66994e57a6bf5dfa56fc4dc13dfeaa993996993948dd00f97",
+      "bytes": 16416,
+      "textSha256": "6076c24d068336383759653afcb48ad4d3a6617b5975a5096328b4394cf141ad",
+      "durationSeconds": 2.736,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_19": {
+      "src": "med_clarte_19.mp3",
+      "sha256": "d76fe81269f198af850e8d7e433f9c83c90b31bbd78433a6701a44678df419d9",
+      "bytes": 14832,
+      "textSha256": "5b2fff80df020a5159a635d6da4da6ad330a060f243f7ce8b51a2ba106c41d59",
+      "durationSeconds": 2.472,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_20": {
+      "src": "med_clarte_20.mp3",
+      "sha256": "fb5e8b17bdc856eb10997994e04ba4b540662e8e175ca8116a19cac63ae8344b",
+      "bytes": 20592,
+      "textSha256": "5b97d708f895653f4bb15299da0d5ec66cc9e06e63b4f795ce340a8b45213299",
+      "durationSeconds": 3.432,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_21": {
+      "src": "med_clarte_21.mp3",
+      "sha256": "adef5c9bdecafed041d6e67788dc7e58f44c853a4e57b2041f74e31c439881bf",
+      "bytes": 15408,
+      "textSha256": "8723478fdea604b7713fd7360414ac9ea9baaa5d2bb6135e1a323e3162a2a428",
+      "durationSeconds": 2.568,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_22": {
+      "src": "med_clarte_22.mp3",
+      "sha256": "1b88448c78dedadca24299351df39897d8994e73b3489529ad2602f590d41612",
+      "bytes": 17280,
+      "textSha256": "2ac927ee56db22bc78a4a5fc085bb976ba63e7a871e3ebbfc1a34fc4bf5a66f0",
+      "durationSeconds": 2.88,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_23": {
+      "src": "med_clarte_23.mp3",
+      "sha256": "e7d16a9154315e6a6aa45e1a3d76ae5536e3322347485fe811ea6f1c02e0e035",
+      "bytes": 18576,
+      "textSha256": "a98db0289814042274aeb09acf0780d25223a1cc9e1fc03869f2a76133d75823",
+      "durationSeconds": 3.096,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_24": {
+      "src": "med_clarte_24.mp3",
+      "sha256": "94ac0f83294146fd5183aa969802f2d5655e7d9ae9fd5f0dd32e90371f0c36f4",
+      "bytes": 19008,
+      "textSha256": "a5531f595ded703cf1caff2e3c863884794e0d9b85f63049409e86dabdb20837",
+      "durationSeconds": 3.168,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_25": {
+      "src": "med_clarte_25.mp3",
+      "sha256": "fb14eef35404f01591cead3d526d4d8b564340bee8f303b8ffa7ba604352b180",
+      "bytes": 26208,
+      "textSha256": "11ad1a0ab9be57b63c2ace79f17ab79ec2636ae2ffe682ffc18feecad3b6e9ae",
+      "durationSeconds": 4.368,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_clarte_26": {
+      "src": "med_clarte_26.mp3",
+      "sha256": "be553935c082abfc27e0019fbbaea4ee0ef9cda143ce13ea9da6c5863e266bf2",
+      "bytes": 21312,
+      "textSha256": "9d112c1c4f2da46fdfdb88941e2b419bd0892fc199d01dc4b9d3c94e7ca72086",
+      "durationSeconds": 3.552,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_00": {
+      "src": "med_confiance_00.mp3",
+      "sha256": "59f8e0cc471414919e18441bd0fbf716f26aa6b148d5ba477621be228043d635",
+      "bytes": 27360,
+      "textSha256": "1f55d814394e398fc189171f73898960106d229ae89783e8c44c2fca30d954c8",
+      "durationSeconds": 4.56,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_01": {
+      "src": "med_confiance_01.mp3",
+      "sha256": "1557f208c2c0d6ef417c44e6375b2037786d5368f038d38c1c2e217215c8946f",
+      "bytes": 20304,
+      "textSha256": "7836f564135f30c095aa722f1866572e747af44c9450d1721276ff22bc9bf1e1",
+      "durationSeconds": 3.384,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_02": {
+      "src": "med_confiance_02.mp3",
+      "sha256": "3dc15dc33ce31da6fd32fb746102912e9915f00d06eb965de36645d3f7cc54d0",
+      "bytes": 22320,
+      "textSha256": "31f5ca1f9ca4f2a47be00784d3120c22759f030a88df3d18f78ac625b479cdd9",
+      "durationSeconds": 3.72,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_03": {
+      "src": "med_confiance_03.mp3",
+      "sha256": "decb1324ca9bf181544352cfe82150a6722ac5a5f1609c0e70f8d922da2c8ff3",
+      "bytes": 17424,
+      "textSha256": "36f9cd3b1f82b54b3379a3fad5fad0a6b0707f195ea4a91972e3ef13f9bcd438",
+      "durationSeconds": 2.904,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_04": {
+      "src": "med_confiance_04.mp3",
+      "sha256": "51a65c19a8bfaee4ded28597b0ccfd1507bc58ec78d186683fbab156a9c8d5a1",
+      "bytes": 25632,
+      "textSha256": "c272e25cc1160d4cf6eed48dcf886ebdee9a1da9db165be54dedc39489242805",
+      "durationSeconds": 4.272,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_05": {
+      "src": "med_confiance_05.mp3",
+      "sha256": "606168319812d2521fe6996b3d4a360ee7e1631c2d8cbb77131ae7d30c9a2397",
+      "bytes": 19296,
+      "textSha256": "bb6edd904a918f7556cc56140429af9cba8fd75b63fe6da2ad7e795986d8703f",
+      "durationSeconds": 3.216,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_06": {
+      "src": "med_confiance_06.mp3",
+      "sha256": "0049f95fcd056a4cab60340ee6ad2e728b496c6d7ed31a3fb2279eece1aa89ff",
+      "bytes": 18720,
+      "textSha256": "feebab067a2904066f39d01c76cb2221c4ab4892f3a0e72950602119a7b54427",
+      "durationSeconds": 3.12,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_07": {
+      "src": "med_confiance_07.mp3",
+      "sha256": "63c99ab9096782df439f58826b30a996c7a0becb7cfa4fd9aec4dbaa07585166",
+      "bytes": 16416,
+      "textSha256": "3398782e4ca037b39e6de12942b76541557029ddbc4e1c0e195f860358639a13",
+      "durationSeconds": 2.736,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_08": {
+      "src": "med_confiance_08.mp3",
+      "sha256": "07f227cd4deef8e96c8340e7c1144b3d2b70eb1c52dbcce298d3e314f989f187",
+      "bytes": 19440,
+      "textSha256": "d1898b8657b616af2aca126744e24cb6a8e132411ff6f6e7a4633b95ca26663d",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_09": {
+      "src": "med_confiance_09.mp3",
+      "sha256": "d32c51a8cc80039bd79c3a2873c9640a43fd84adcd26537b0cd9d883934dfe9f",
+      "bytes": 14976,
+      "textSha256": "a04767f05a00557263b0e169c234c753b3ae3675ded2197a2ba8ee6730143655",
+      "durationSeconds": 2.496,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_10": {
+      "src": "med_confiance_10.mp3",
+      "sha256": "1fdc123cfb9f78d325c6de7ae2d2d99314dd4e14e3adb070ec3184d056651827",
+      "bytes": 19440,
+      "textSha256": "64280ea34503a9eaae2d4ce169e19920773425c7f60565a5afe2ba8754bcfcb1",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_11": {
+      "src": "med_confiance_11.mp3",
+      "sha256": "ec632616ce001196efff8d8bc605ffbc2917123434e323268fdd8ed5ca83adb5",
+      "bytes": 15840,
+      "textSha256": "a43300f7971e03f84c3eebadebf10c88487b1cae235b1481eb5ec717f0ff0c70",
+      "durationSeconds": 2.64,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_12": {
+      "src": "med_confiance_12.mp3",
+      "sha256": "db8cef3cded122f2ea82526d08d4b78ebda0d7fb1e07e04e1c09a280e8dc43f0",
+      "bytes": 18288,
+      "textSha256": "d5a0a3bec79e0269adf9e3f3db73d1cf2e5b4b0ac7107806ac73da9f71b784ea",
+      "durationSeconds": 3.048,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_13": {
+      "src": "med_confiance_13.mp3",
+      "sha256": "9c3bc6ba2d22af9c8ddcb3b6d89f8d895156119926dc9670fef41a5ee41feb99",
+      "bytes": 20304,
+      "textSha256": "ff68df125a80da6e584205c96336d356130e465be738d7b90cd4f1c5020dd31c",
+      "durationSeconds": 3.384,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_14": {
+      "src": "med_confiance_14.mp3",
+      "sha256": "b24c461850876c4cea3a606d8fa1b3e340eca307186c25c2e203e7011c9fa3aa",
+      "bytes": 26928,
+      "textSha256": "fffc1aa01d378b56b5ae66fe7eefbe936ca1543d4265efce968533e9ba38f97e",
+      "durationSeconds": 4.488,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_15": {
+      "src": "med_confiance_15.mp3",
+      "sha256": "c22159a55c2e7a4f8bc9fd13c9ead4a85e0c2e44aaf1cf60542bc18186221fc9",
+      "bytes": 14832,
+      "textSha256": "07b242df8a62d5cd9334b8f211fd6e14134099a006141c0d791dc379883d3669",
+      "durationSeconds": 2.472,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_16": {
+      "src": "med_confiance_16.mp3",
+      "sha256": "afccc097c874a34ed804835908f075c937722c869c5bf53bff52c36aeabc14af",
+      "bytes": 16128,
+      "textSha256": "39183ea207cfb1e3327927c2e4e3f5ea9aa8c3c63432904215ea09cf05c61054",
+      "durationSeconds": 2.688,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_17": {
+      "src": "med_confiance_17.mp3",
+      "sha256": "58349fc1ef7d462371c6d9967da5da11627af6360270aa49f8a40f9e19f2c703",
+      "bytes": 13536,
+      "textSha256": "9191589d94026189a02ad3c3d762cc36b854bdbcd8ff9de35720d2829f7e0e5f",
+      "durationSeconds": 2.256,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_18": {
+      "src": "med_confiance_18.mp3",
+      "sha256": "580f55db5dafa7a35d7077241007dcc935d8998103d897cc4180efc874d5b02e",
+      "bytes": 16416,
+      "textSha256": "6076c24d068336383759653afcb48ad4d3a6617b5975a5096328b4394cf141ad",
+      "durationSeconds": 2.736,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_19": {
+      "src": "med_confiance_19.mp3",
+      "sha256": "1c44031a04c39b95751917f824dabc2cda55e83e37374252b858704c9d84d1ca",
+      "bytes": 16128,
+      "textSha256": "e3c935e36309812b27d01d2616587fed6caec95e224a5b8eea495834fd8222c1",
+      "durationSeconds": 2.688,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_20": {
+      "src": "med_confiance_20.mp3",
+      "sha256": "816612bba811d23fd428c03148b47fb7fafddb32a22767768a3912c028c64b04",
+      "bytes": 20592,
+      "textSha256": "5b97d708f895653f4bb15299da0d5ec66cc9e06e63b4f795ce340a8b45213299",
+      "durationSeconds": 3.432,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_21": {
+      "src": "med_confiance_21.mp3",
+      "sha256": "a01a49224b5ec0ea794aba04a5d3bf2e52a9629283892e4d98a878d534ba7664",
+      "bytes": 15984,
+      "textSha256": "12a0d83eb361acdc9b1eb7eebfa5feb9661df9b40517266f2bb37265c281860d",
+      "durationSeconds": 2.664,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_22": {
+      "src": "med_confiance_22.mp3",
+      "sha256": "5e378d4cc1a14174e6b8b6fe03a66f041da72b4e5ec464d810b4cc1c28287081",
+      "bytes": 17280,
+      "textSha256": "2ac927ee56db22bc78a4a5fc085bb976ba63e7a871e3ebbfc1a34fc4bf5a66f0",
+      "durationSeconds": 2.88,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_confiance_23": {
+      "src": "med_confiance_23.mp3",
+      "sha256": "d0f27e0edcda7fd6a11471868afd240d31ec356ef284d7fbe25fb7a5a49312d3",
+      "bytes": 21312,
+      "textSha256": "9d112c1c4f2da46fdfdb88941e2b419bd0892fc199d01dc4b9d3c94e7ca72086",
+      "durationSeconds": 3.552,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_00": {
+      "src": "med_detente_00.mp3",
+      "sha256": "71c01651325bcefc655a30e5c9011dd4899a37488a074cb2f70590384367a1ea",
+      "bytes": 27360,
+      "textSha256": "1f55d814394e398fc189171f73898960106d229ae89783e8c44c2fca30d954c8",
+      "durationSeconds": 4.56,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_01": {
+      "src": "med_detente_01.mp3",
+      "sha256": "1d69e026dbc4d9c22f23b0dc1dfbb2ce192ab9ec44966b06446745780be649c2",
+      "bytes": 18144,
+      "textSha256": "50186c7fac77c077daec3561090f6d3930b1019bf7cb8d27b7a6ee08406eddff",
+      "durationSeconds": 3.024,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_02": {
+      "src": "med_detente_02.mp3",
+      "sha256": "244b695f85371fbe0b377f6334e5c26418014a3bfca24834f1ff643b5932305c",
+      "bytes": 22464,
+      "textSha256": "31f5ca1f9ca4f2a47be00784d3120c22759f030a88df3d18f78ac625b479cdd9",
+      "durationSeconds": 3.744,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_03": {
+      "src": "med_detente_03.mp3",
+      "sha256": "957de6493175443fe5c7af676551fe1320e9905a77860ab21c0f1fd1ba86b20b",
+      "bytes": 14112,
+      "textSha256": "f6c65f171cda8267c1490c06e01d059492fd4058dcec0708c5affa240d346aba",
+      "durationSeconds": 2.352,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_04": {
+      "src": "med_detente_04.mp3",
+      "sha256": "d20798352625f646bfe8b900f6f8248e20e96e35b8536c9403a621b1857468e2",
+      "bytes": 25632,
+      "textSha256": "c272e25cc1160d4cf6eed48dcf886ebdee9a1da9db165be54dedc39489242805",
+      "durationSeconds": 4.272,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_05": {
+      "src": "med_detente_05.mp3",
+      "sha256": "de912746d545201e7b6e268baf06742e6d29db83ab122145ae965658da13f0b9",
+      "bytes": 20592,
+      "textSha256": "d6279aa8330d5f49692f4db6c336587a7baa32f9651d35bf6a7c952bbe7f77e9",
+      "durationSeconds": 3.432,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_06": {
+      "src": "med_detente_06.mp3",
+      "sha256": "70ccfb496533fe38a01f84e73ebbf5cd17b181fbf4914b0d0d8ae1824c580e59",
+      "bytes": 18720,
+      "textSha256": "feebab067a2904066f39d01c76cb2221c4ab4892f3a0e72950602119a7b54427",
+      "durationSeconds": 3.12,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_07": {
+      "src": "med_detente_07.mp3",
+      "sha256": "b279eefe5f5d06523ac8a89ed695b5234285b0e0f6f233801bbeabdd866914d5",
+      "bytes": 16416,
+      "textSha256": "bb06a971707b343046d5c1eb8bb20617d9543d84ce77a35862ca86b673176131",
+      "durationSeconds": 2.736,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_08": {
+      "src": "med_detente_08.mp3",
+      "sha256": "6930d35bdfaa9f412591c667b611327161a08069c810969a461dc0bec372e605",
+      "bytes": 19440,
+      "textSha256": "d1898b8657b616af2aca126744e24cb6a8e132411ff6f6e7a4633b95ca26663d",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_09": {
+      "src": "med_detente_09.mp3",
+      "sha256": "c7a23941d99e14865f759bc674d74f854f498dd5535bbdce63328039066b302e",
+      "bytes": 13536,
+      "textSha256": "1daa81c70078a5f9550175aae871bd052c636c70767d8f99127b4729469e337f",
+      "durationSeconds": 2.256,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_10": {
+      "src": "med_detente_10.mp3",
+      "sha256": "fdd3339f7ff12a3faeb59dfd0dfc246e5e836e0a979a9bc4295a9171295129d8",
+      "bytes": 19440,
+      "textSha256": "64280ea34503a9eaae2d4ce169e19920773425c7f60565a5afe2ba8754bcfcb1",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_11": {
+      "src": "med_detente_11.mp3",
+      "sha256": "e8979f762580f2b2f46185c2e2f868e52faea2826fabf71f0224b7e596df2e52",
+      "bytes": 12816,
+      "textSha256": "51658ff6d38570ace4f3d1f41d3bacc846a138e479c93313fe2a4e36210018ea",
+      "durationSeconds": 2.136,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_12": {
+      "src": "med_detente_12.mp3",
+      "sha256": "1681cde177a5d8f9fe131172ee2f378fb66f86cffa19ce3bdd6bc058dc6952e3",
+      "bytes": 18576,
+      "textSha256": "d5a0a3bec79e0269adf9e3f3db73d1cf2e5b4b0ac7107806ac73da9f71b784ea",
+      "durationSeconds": 3.096,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_13": {
+      "src": "med_detente_13.mp3",
+      "sha256": "0dfae543534c83ccb94f0422a8d5d405e71e3961305feda1f19bcc4419b5e688",
+      "bytes": 17136,
+      "textSha256": "86e7269e1b82af285ac8f7892fdfadd76e156ed7bcd4e9499e4d3cdc5a1663bd",
+      "durationSeconds": 2.856,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_14": {
+      "src": "med_detente_14.mp3",
+      "sha256": "3bc581c59b6f5edd70ca0d42e105f06eb2ad14c9a0ee8a9b8acea0f978bcf00e",
+      "bytes": 26928,
+      "textSha256": "fffc1aa01d378b56b5ae66fe7eefbe936ca1543d4265efce968533e9ba38f97e",
+      "durationSeconds": 4.488,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_15": {
+      "src": "med_detente_15.mp3",
+      "sha256": "a6a7f70f8e51df3d81d8e6433ab679fd0172c581d034d45dec9d62ddd6c014e6",
+      "bytes": 15696,
+      "textSha256": "c6c54e662f1b18ab3edc37b5bd14517e57f83e094eb4e9b704416824ab1e689f",
+      "durationSeconds": 2.616,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_16": {
+      "src": "med_detente_16.mp3",
+      "sha256": "dfb7fd9e55fab7c8f7fc2c5280b99ff244e8a32ad9e8ee8e97b18202c5a91804",
+      "bytes": 16128,
+      "textSha256": "39183ea207cfb1e3327927c2e4e3f5ea9aa8c3c63432904215ea09cf05c61054",
+      "durationSeconds": 2.688,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_17": {
+      "src": "med_detente_17.mp3",
+      "sha256": "c8cb1588f9a45aef80d6042fc12f4ef97f721ea6defe04fe77ca61cfea1d1224",
+      "bytes": 15840,
+      "textSha256": "7f00dacf2d6fca0c91f746d8c7b1d152d8d0631268e1aea2a26f3e86bbcba5e4",
+      "durationSeconds": 2.64,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_18": {
+      "src": "med_detente_18.mp3",
+      "sha256": "61b72535fe16c7d761d1aba2d740e82eab849da8710ef15cda20eeabf8b98d55",
+      "bytes": 16416,
+      "textSha256": "6076c24d068336383759653afcb48ad4d3a6617b5975a5096328b4394cf141ad",
+      "durationSeconds": 2.736,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_19": {
+      "src": "med_detente_19.mp3",
+      "sha256": "ae1a51e86169cd966c7a434cde4666e57bd40e835902d89d9015ae4b7f8d2993",
+      "bytes": 18576,
+      "textSha256": "161294d4aefc19f8a40e34bb14e44a26c7c407b687ed8e5fb4ed44d29afc1baa",
+      "durationSeconds": 3.096,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_20": {
+      "src": "med_detente_20.mp3",
+      "sha256": "d254955f077b6cf68d37762129a24b93cd480a1af92001fe7c5bc3d37c9ed9ae",
+      "bytes": 20592,
+      "textSha256": "5b97d708f895653f4bb15299da0d5ec66cc9e06e63b4f795ce340a8b45213299",
+      "durationSeconds": 3.432,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_21": {
+      "src": "med_detente_21.mp3",
+      "sha256": "8fc5f11979fb3a9e238c928d1ba9bf13e25b3f93af13c4aa6c22db58807c43b7",
+      "bytes": 13968,
+      "textSha256": "e2337a236222b070260007daf0a1072ed442f455ee3a3c1383b86d676579ddf9",
+      "durationSeconds": 2.328,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_22": {
+      "src": "med_detente_22.mp3",
+      "sha256": "0d3ad28db891266b36a1c21b342a8e5bf639e0aefbb2a67c2d0df553e1c1c730",
+      "bytes": 17280,
+      "textSha256": "2ac927ee56db22bc78a4a5fc085bb976ba63e7a871e3ebbfc1a34fc4bf5a66f0",
+      "durationSeconds": 2.88,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_23": {
+      "src": "med_detente_23.mp3",
+      "sha256": "43fb3090742b57a22818e6ae994b7835110315508cd5fe771dd26280e9d5a102",
+      "bytes": 23904,
+      "textSha256": "6e027fbe0ec29ccb0c49fb19108995b5b2fa27f967e82f0a4586c40deeaddbda",
+      "durationSeconds": 3.984,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_24": {
+      "src": "med_detente_24.mp3",
+      "sha256": "85b8e4a27c919552c45103001a7f5f2349c5a6a141f4197f5a7ebb82451ceed6",
+      "bytes": 19008,
+      "textSha256": "a5531f595ded703cf1caff2e3c863884794e0d9b85f63049409e86dabdb20837",
+      "durationSeconds": 3.168,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_25": {
+      "src": "med_detente_25.mp3",
+      "sha256": "9ca7d41bc98d905694abaa6d8543c5938aa071b1cfd0d268bb5180953520b9b6",
+      "bytes": 26208,
+      "textSha256": "11ad1a0ab9be57b63c2ace79f17ab79ec2636ae2ffe682ffc18feecad3b6e9ae",
+      "durationSeconds": 4.368,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_26": {
+      "src": "med_detente_26.mp3",
+      "sha256": "fd17066cfbf3b36e47ee554c8806fce55a7dfc655d05319a84fdb3983dfc0b74",
+      "bytes": 16272,
+      "textSha256": "0c812a72be6d68c4863aa3e3fd685153b4b8a4e9859ed4d70a3aa30255163678",
+      "durationSeconds": 2.712,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_27": {
+      "src": "med_detente_27.mp3",
+      "sha256": "d2c13ebf2e004922d060f14e004502f320253c50bbab8de3a62e6a30622d7e92",
+      "bytes": 20592,
+      "textSha256": "7e6e889621b00757ae4d0dd19d34c7b567fe7e0d40f36bc34e972a0b33768f2e",
+      "durationSeconds": 3.432,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_28": {
+      "src": "med_detente_28.mp3",
+      "sha256": "c6961f8522848568473d9718b4992a405a0d893f5c81cd4e9947435c717c332c",
+      "bytes": 21024,
+      "textSha256": "789e0934cb15cca42d57b2867e1481364a223019bda3a8f7a0edd8c70138d4d9",
+      "durationSeconds": 3.504,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_detente_29": {
+      "src": "med_detente_29.mp3",
+      "sha256": "051cf197c8d6de87de471003ae234d7334401587ff15ce555a6a95f2d835c956",
+      "bytes": 21312,
+      "textSha256": "9d112c1c4f2da46fdfdb88941e2b419bd0892fc199d01dc4b9d3c94e7ca72086",
+      "durationSeconds": 3.552,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_00": {
+      "src": "med_emotions_00.mp3",
+      "sha256": "66109b7e776b9f7744e1cf11c27eb10bdf90d206c2a1d48a639932744e82334a",
+      "bytes": 27360,
+      "textSha256": "1f55d814394e398fc189171f73898960106d229ae89783e8c44c2fca30d954c8",
+      "durationSeconds": 4.56,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_01": {
+      "src": "med_emotions_01.mp3",
+      "sha256": "7b4fcb6b4376920fde863d926b073c7468ec43ce69ad6d7f789a1a45f95c2e38",
+      "bytes": 22752,
+      "textSha256": "2147ad7f62586e5f1f674b5ad5556f3f310c11790b396c1b3f59250f91bf2574",
+      "durationSeconds": 3.792,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_02": {
+      "src": "med_emotions_02.mp3",
+      "sha256": "355dd21425da33915ed451bd81db5520ad35429ecf41bc372856922da4d933b0",
+      "bytes": 22320,
+      "textSha256": "31f5ca1f9ca4f2a47be00784d3120c22759f030a88df3d18f78ac625b479cdd9",
+      "durationSeconds": 3.72,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_03": {
+      "src": "med_emotions_03.mp3",
+      "sha256": "d3fe8c6e36d5aa8b7e62468ddfe9db378674a7db45b6148cd8cfa5b184576bf0",
+      "bytes": 19728,
+      "textSha256": "4da7de6ed17622aa8e6dbd5d57aa2b6fc56b998a42cd8ebde0fadf1ba994be99",
+      "durationSeconds": 3.288,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_04": {
+      "src": "med_emotions_04.mp3",
+      "sha256": "a3ccf289035b224c85122ac7242f90fc1fa4288f61716242bc28388f60cc13f6",
+      "bytes": 25632,
+      "textSha256": "c272e25cc1160d4cf6eed48dcf886ebdee9a1da9db165be54dedc39489242805",
+      "durationSeconds": 4.272,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_05": {
+      "src": "med_emotions_05.mp3",
+      "sha256": "4c7d968e6dab0d5913dfb392d5731d461b5d824886050462b72cfac455723800",
+      "bytes": 20880,
+      "textSha256": "f421697edced3ce80b57582a00565fb9bc395049097d85344bc07818bb5ad2db",
+      "durationSeconds": 3.48,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_06": {
+      "src": "med_emotions_06.mp3",
+      "sha256": "a6c4f330ab75de61043c0af96c77fb7bb9cc167d7e96686cf0202154c7f054f9",
+      "bytes": 18720,
+      "textSha256": "feebab067a2904066f39d01c76cb2221c4ab4892f3a0e72950602119a7b54427",
+      "durationSeconds": 3.12,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_07": {
+      "src": "med_emotions_07.mp3",
+      "sha256": "d6fd8faaeec4a5ff07ab212db65e13789a2fb3b850939a21c22fcebf0fe862ab",
+      "bytes": 23616,
+      "textSha256": "883cb997b7b9fdfec984c7a5ae403598bef797469af474fa721258d4faabcd33",
+      "durationSeconds": 3.936,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_08": {
+      "src": "med_emotions_08.mp3",
+      "sha256": "547d2edc543cc640cc3c720bb0546ba922641e892b6f2dc89af95adc2bcf14af",
+      "bytes": 19440,
+      "textSha256": "d1898b8657b616af2aca126744e24cb6a8e132411ff6f6e7a4633b95ca26663d",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_09": {
+      "src": "med_emotions_09.mp3",
+      "sha256": "8e8cc9d44cc9fcec0f037826073568d6c10f3167aa8be943e062e0ac8c4b2a4f",
+      "bytes": 16848,
+      "textSha256": "9371c9abb02251530d8a0227662579324e03572ebc6c8f58cb853a77bd6d3339",
+      "durationSeconds": 2.808,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_10": {
+      "src": "med_emotions_10.mp3",
+      "sha256": "48f23b0238ac0bb91bd787ecd62b53c71c252a55cfc3fa2be5a9f844859ca50c",
+      "bytes": 19440,
+      "textSha256": "64280ea34503a9eaae2d4ce169e19920773425c7f60565a5afe2ba8754bcfcb1",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_11": {
+      "src": "med_emotions_11.mp3",
+      "sha256": "06ead36e7e135b9e20886d2fa4cf76476090a60a286719671bb906d48bba0c89",
+      "bytes": 17856,
+      "textSha256": "1094c6ee458622971964a14542e7de4dbe8e023997de7d7fd256451a81a8e6e9",
+      "durationSeconds": 2.976,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_12": {
+      "src": "med_emotions_12.mp3",
+      "sha256": "9b81b929889e3582dd3387bd1bfb5e0d2ee0ae2d40e818ea01068f928ec40525",
+      "bytes": 18288,
+      "textSha256": "d5a0a3bec79e0269adf9e3f3db73d1cf2e5b4b0ac7107806ac73da9f71b784ea",
+      "durationSeconds": 3.048,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_13": {
+      "src": "med_emotions_13.mp3",
+      "sha256": "573f74dcbb1b9d54c4b63e731bdf1bc5ec17058def7ce955b132c1b5b77073ec",
+      "bytes": 12816,
+      "textSha256": "747036adac33115ad29d8cb6508694fce1f1af6717b3e1bb3fa267e2c3efa588",
+      "durationSeconds": 2.136,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_14": {
+      "src": "med_emotions_14.mp3",
+      "sha256": "1dfd1b1e7b8276dd5633261bdc70012e73fd6be323b791566a8f5eb2ca941edb",
+      "bytes": 26928,
+      "textSha256": "fffc1aa01d378b56b5ae66fe7eefbe936ca1543d4265efce968533e9ba38f97e",
+      "durationSeconds": 4.488,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_15": {
+      "src": "med_emotions_15.mp3",
+      "sha256": "37e0bc39422b4f94cb83f6a162e584c258fea688a2c6d7db4a4200a463f27eb3",
+      "bytes": 27360,
+      "textSha256": "89191119c5a61aefcaa40db0536f7d9a2ff72124a66251a67cb1c1062f971891",
+      "durationSeconds": 4.56,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_16": {
+      "src": "med_emotions_16.mp3",
+      "sha256": "a257e8b35d933abf3f730dcb9d3f709fcadc618e85b5165ab917b957d2a7e128",
+      "bytes": 16128,
+      "textSha256": "39183ea207cfb1e3327927c2e4e3f5ea9aa8c3c63432904215ea09cf05c61054",
+      "durationSeconds": 2.688,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_17": {
+      "src": "med_emotions_17.mp3",
+      "sha256": "5c38fcba679c7cfac5e99ee13cd54f55692e248da493b51be9f343879e502e2b",
+      "bytes": 16416,
+      "textSha256": "3c3e6b409520f0f84104ac7f0351b6c418780bd4009f9189e1648acf27bb3252",
+      "durationSeconds": 2.736,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_18": {
+      "src": "med_emotions_18.mp3",
+      "sha256": "eb47a91f205d10fc9cf6c495d0ff7036809d623c497b2d30f20139b5ed581671",
+      "bytes": 16416,
+      "textSha256": "6076c24d068336383759653afcb48ad4d3a6617b5975a5096328b4394cf141ad",
+      "durationSeconds": 2.736,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_19": {
+      "src": "med_emotions_19.mp3",
+      "sha256": "f5f86c74007e354705db80badec360fdf37e0a0188c9c403ba4677594b078c66",
+      "bytes": 19008,
+      "textSha256": "a3fa0f1f18594f407c9985da26ac4f33355a5e0e7fb264c14f805dc6df50fe45",
+      "durationSeconds": 3.168,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_20": {
+      "src": "med_emotions_20.mp3",
+      "sha256": "50f9dda22b42737440cb642d069f6a56dcb273e4de7aba1826a8d6e19d44a7c9",
+      "bytes": 20592,
+      "textSha256": "5b97d708f895653f4bb15299da0d5ec66cc9e06e63b4f795ce340a8b45213299",
+      "durationSeconds": 3.432,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_21": {
+      "src": "med_emotions_21.mp3",
+      "sha256": "943c0b734e011146ec6252f120b03a24fe2c170f3f52813f149b8b4aed30eab2",
+      "bytes": 18144,
+      "textSha256": "78d5ed53797d81a7e2899cc898494dfcbb671fca07f37bae9fd284bfdf0d4305",
+      "durationSeconds": 3.024,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_22": {
+      "src": "med_emotions_22.mp3",
+      "sha256": "258ec6df27e9d620718db71228b6f61a9bfd655cc01d00a18d90e832e8964165",
+      "bytes": 17280,
+      "textSha256": "2ac927ee56db22bc78a4a5fc085bb976ba63e7a871e3ebbfc1a34fc4bf5a66f0",
+      "durationSeconds": 2.88,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_emotions_23": {
+      "src": "med_emotions_23.mp3",
+      "sha256": "6b86c48f64f4d4179fa5845f0e67f970d9634e9ea130beada602c70dc72456db",
+      "bytes": 21312,
+      "textSha256": "9d112c1c4f2da46fdfdb88941e2b419bd0892fc199d01dc4b9d3c94e7ca72086",
+      "durationSeconds": 3.552,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_gratitude_00": {
+      "src": "med_gratitude_00.mp3",
+      "sha256": "a5f9567b0bf00549181989c684ba38853b7e6141234a2b5d36b2527a6a882df1",
+      "bytes": 27360,
+      "textSha256": "1f55d814394e398fc189171f73898960106d229ae89783e8c44c2fca30d954c8",
+      "durationSeconds": 4.56,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_gratitude_01": {
+      "src": "med_gratitude_01.mp3",
+      "sha256": "8ccffc4176e26c8042262eb8822ce27e4fbe6db7645841bdd59b64752f87cd7a",
+      "bytes": 19440,
+      "textSha256": "ca2f4e9401f9f5671c7fc771e3dff05ab12e097f45408be814ae6aaeb2e06d50",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_gratitude_02": {
+      "src": "med_gratitude_02.mp3",
+      "sha256": "132690acfa642354395b9528495804c3e76b519c7ad2a1210321a182def84409",
+      "bytes": 22320,
+      "textSha256": "31f5ca1f9ca4f2a47be00784d3120c22759f030a88df3d18f78ac625b479cdd9",
+      "durationSeconds": 3.72,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_gratitude_03": {
+      "src": "med_gratitude_03.mp3",
+      "sha256": "6db9362cb323bfbacd42d0bf1a3d4663a61f8c31851d65bee97a6234ac7cfe86",
+      "bytes": 16416,
+      "textSha256": "8153684927ec06429a3328f29fbb688b388018c6283ad08b7cf0c8ac0fa1366b",
+      "durationSeconds": 2.736,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_gratitude_04": {
+      "src": "med_gratitude_04.mp3",
+      "sha256": "c66d909bec616b7c2abdfa6c242b4857f84fc4821f86a381d87c69144d96d519",
+      "bytes": 25632,
+      "textSha256": "c272e25cc1160d4cf6eed48dcf886ebdee9a1da9db165be54dedc39489242805",
+      "durationSeconds": 4.272,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_gratitude_05": {
+      "src": "med_gratitude_05.mp3",
+      "sha256": "7cd804ab758f4149939ccbedb05c9b14888fd932a9762c6d88aa3fe0d4877452",
+      "bytes": 16992,
+      "textSha256": "433fb46f8802c93d7203f9f300a26d9e11967cfde22ef51148ea8938f7cde947",
+      "durationSeconds": 2.832,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_gratitude_06": {
+      "src": "med_gratitude_06.mp3",
+      "sha256": "58340c67a2db8983fb5722ac16e2ef2ac9f7d120932f3bccdffd738a286638ef",
+      "bytes": 18720,
+      "textSha256": "feebab067a2904066f39d01c76cb2221c4ab4892f3a0e72950602119a7b54427",
+      "durationSeconds": 3.12,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_gratitude_07": {
+      "src": "med_gratitude_07.mp3",
+      "sha256": "f287a1170af358709fef38c64d9840ff37d8c18d5080d7d6ccca934c514e8612",
+      "bytes": 17136,
+      "textSha256": "e28da8bb5568b13913ac718b9af9777f23e06d97c30ce2495c30cb351558e13d",
+      "durationSeconds": 2.856,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_gratitude_08": {
+      "src": "med_gratitude_08.mp3",
+      "sha256": "949e0e66020754e0247a59f1222543edcbbadb653c6b4eb8a8207699c6344a9d",
+      "bytes": 19440,
+      "textSha256": "d1898b8657b616af2aca126744e24cb6a8e132411ff6f6e7a4633b95ca26663d",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_gratitude_09": {
+      "src": "med_gratitude_09.mp3",
+      "sha256": "8945acec7e67eecda03ddeb477295771e0102f4a035d2ee024f0408b4d3c94de",
+      "bytes": 18576,
+      "textSha256": "bb8b0c73cf047dadf13b2283c1b4223e8d88075372ef8a305b577c5e06e910c4",
+      "durationSeconds": 3.096,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_gratitude_10": {
+      "src": "med_gratitude_10.mp3",
+      "sha256": "0f39b0b9099023f6d749212f15ca33de75d1ca32baccfc99a07504214ea5b414",
+      "bytes": 19440,
+      "textSha256": "64280ea34503a9eaae2d4ce169e19920773425c7f60565a5afe2ba8754bcfcb1",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_gratitude_11": {
+      "src": "med_gratitude_11.mp3",
+      "sha256": "afd71c8c5d0a734f8374425a8aad64de5bdb4fad03cfd25545aae8c4101c362b",
+      "bytes": 18432,
+      "textSha256": "9b1a152fb8740957a487481559dc9ccba54e5a702106a19bc56f59693891b136",
+      "durationSeconds": 3.072,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_gratitude_12": {
+      "src": "med_gratitude_12.mp3",
+      "sha256": "7b8f05e7b394837716494bc7d083feeaf0e97ed8305a547d237d4327682a5ffc",
+      "bytes": 18288,
+      "textSha256": "d5a0a3bec79e0269adf9e3f3db73d1cf2e5b4b0ac7107806ac73da9f71b784ea",
+      "durationSeconds": 3.048,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_gratitude_13": {
+      "src": "med_gratitude_13.mp3",
+      "sha256": "bce976e3e440d4badf60a1b4bc2fe5367f611800286c16700c46a8c3c5c4ee68",
+      "bytes": 17280,
+      "textSha256": "9740d67c30fc522d35ca74a6d85b5b508a76774c4deda4e09e2a0a0c68f45200",
+      "durationSeconds": 2.88,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_gratitude_14": {
+      "src": "med_gratitude_14.mp3",
+      "sha256": "5123f8697b39af10bd4b0d0e7c65610fcc250ea79c962285eec4e3ccbafb6386",
+      "bytes": 26928,
+      "textSha256": "fffc1aa01d378b56b5ae66fe7eefbe936ca1543d4265efce968533e9ba38f97e",
+      "durationSeconds": 4.488,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_gratitude_15": {
+      "src": "med_gratitude_15.mp3",
+      "sha256": "42584d89ff550294e916f32261c6dbe4ac1f5b64c38cd69722e9d07b98ff3377",
+      "bytes": 19152,
+      "textSha256": "1e675cf5c4e799fde276b87167b0fac95be73c96c0a7b2be6b14391a579db15f",
+      "durationSeconds": 3.192,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_gratitude_16": {
+      "src": "med_gratitude_16.mp3",
+      "sha256": "ecb75c8dc27ab2cb73573e5c01d778ef42bc485db49682d0168ca9616ea4fbf8",
+      "bytes": 16128,
+      "textSha256": "39183ea207cfb1e3327927c2e4e3f5ea9aa8c3c63432904215ea09cf05c61054",
+      "durationSeconds": 2.688,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_gratitude_17": {
+      "src": "med_gratitude_17.mp3",
+      "sha256": "fecdd6a4b64ab5c7739966b9d0de9b4df81864947e09d19c307cc0b02414207b",
+      "bytes": 20448,
+      "textSha256": "d0bcaae275393aedaf3bcd0af6552380b978d585e308aa0d8c73c0fbadeb83c1",
+      "durationSeconds": 3.408,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_gratitude_18": {
+      "src": "med_gratitude_18.mp3",
+      "sha256": "9116a3429c2a57087367a69603d98c48b34f6a64045ef2bea921be86b331109f",
+      "bytes": 16416,
+      "textSha256": "6076c24d068336383759653afcb48ad4d3a6617b5975a5096328b4394cf141ad",
+      "durationSeconds": 2.736,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_gratitude_19": {
+      "src": "med_gratitude_19.mp3",
+      "sha256": "00ef9f0f59019f7222fb3cfb9188cadba348374547ec08d719c86ee6a50f7be4",
+      "bytes": 15984,
+      "textSha256": "5ee675f071dc7bdfd5a8a1ef480d768f4f94ef04829066a64dee827b0c5813af",
+      "durationSeconds": 2.664,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_gratitude_20": {
+      "src": "med_gratitude_20.mp3",
+      "sha256": "7fcb8718f83883d5e7b56da3ef3dd49173829e48593d91a482f72d770da59d9f",
+      "bytes": 21312,
+      "textSha256": "9d112c1c4f2da46fdfdb88941e2b419bd0892fc199d01dc4b9d3c94e7ca72086",
+      "durationSeconds": 3.552,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_00": {
+      "src": "med_lacher-prise_00.mp3",
+      "sha256": "2d4f7d3142d0f2503401450106003ec4e10af667715212cdc0d6b60cce849369",
+      "bytes": 27360,
+      "textSha256": "1f55d814394e398fc189171f73898960106d229ae89783e8c44c2fca30d954c8",
+      "durationSeconds": 4.56,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_01": {
+      "src": "med_lacher-prise_01.mp3",
+      "sha256": "7bc7f1514f20c686885e78c70d269005578c4efe963a0ee0b77375e72e76bfe8",
+      "bytes": 19440,
+      "textSha256": "a57153046ab53f48cc43c748f67b51b0471695792119385062ed697005eb367b",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_02": {
+      "src": "med_lacher-prise_02.mp3",
+      "sha256": "52197b4b924e0e03c3529e85cf315996bb23051dee0af52f68cbdfa7d782683b",
+      "bytes": 22320,
+      "textSha256": "31f5ca1f9ca4f2a47be00784d3120c22759f030a88df3d18f78ac625b479cdd9",
+      "durationSeconds": 3.72,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_03": {
+      "src": "med_lacher-prise_03.mp3",
+      "sha256": "4d63a3e0e1b4fbd0f46bed6f5a53ec4b7d7e2e4e0fb57ede2373396f71a632b2",
+      "bytes": 19008,
+      "textSha256": "0d13287bb1f2cba6801a6ecfc9dd93c4c2fbbd4e2598fb639987db1f7a644a0c",
+      "durationSeconds": 3.168,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_04": {
+      "src": "med_lacher-prise_04.mp3",
+      "sha256": "aa1341f74e9b51b5308c57733e3247303b39330dad305d27d48c7dd1750aade4",
+      "bytes": 25632,
+      "textSha256": "c272e25cc1160d4cf6eed48dcf886ebdee9a1da9db165be54dedc39489242805",
+      "durationSeconds": 4.272,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_05": {
+      "src": "med_lacher-prise_05.mp3",
+      "sha256": "a2cafdc7ca6cbc3a0f51d8f022f103385fea33efdb0bdc2f704139861463f08d",
+      "bytes": 19872,
+      "textSha256": "95a5d6ef6a192cfb019259e62571b809b27f888afee2e621504d00aeecb4854d",
+      "durationSeconds": 3.312,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_06": {
+      "src": "med_lacher-prise_06.mp3",
+      "sha256": "2bebecc0e848a3a0e99b07193f6bdeaa3c324b90ff6d8ae778006545b289741c",
+      "bytes": 18720,
+      "textSha256": "feebab067a2904066f39d01c76cb2221c4ab4892f3a0e72950602119a7b54427",
+      "durationSeconds": 3.12,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_07": {
+      "src": "med_lacher-prise_07.mp3",
+      "sha256": "3b384b8f6264e219b121378921ee3e28c465e1a7d14e029ffc7b2fc244a08484",
+      "bytes": 20016,
+      "textSha256": "56c4773a2de7a8cd37c0f0bb1fa69572e65077bafe0351afa7a62b3227ed3e54",
+      "durationSeconds": 3.336,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_08": {
+      "src": "med_lacher-prise_08.mp3",
+      "sha256": "0db43e2159465697d3e8201efcda89547c825616c9d21d7bdf82cc1908f0f6b7",
+      "bytes": 19440,
+      "textSha256": "d1898b8657b616af2aca126744e24cb6a8e132411ff6f6e7a4633b95ca26663d",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_09": {
+      "src": "med_lacher-prise_09.mp3",
+      "sha256": "2d620b2ee6880b8cea33f6440ef7a11236b5795b722f1dcfa7c18fba7f1cb3a7",
+      "bytes": 18864,
+      "textSha256": "e3d1b0378188c76a29f61cc74e886aaac8cc943e2913440e67b0bba134e0d073",
+      "durationSeconds": 3.144,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_10": {
+      "src": "med_lacher-prise_10.mp3",
+      "sha256": "79fd428c7770e12dd5456a8fd0186a56d199efd1a915591f4f0c550f47264524",
+      "bytes": 19152,
+      "textSha256": "64280ea34503a9eaae2d4ce169e19920773425c7f60565a5afe2ba8754bcfcb1",
+      "durationSeconds": 3.192,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_11": {
+      "src": "med_lacher-prise_11.mp3",
+      "sha256": "a8919b63a00001449db218acde15096746e7499e7d1d1a5aa81a73808ef95d7e",
+      "bytes": 16848,
+      "textSha256": "549766d66e10d26da6f21ac6bfc87af58cfd514df42b8bafe06973829aa39f3c",
+      "durationSeconds": 2.808,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_12": {
+      "src": "med_lacher-prise_12.mp3",
+      "sha256": "47b6f215bb83316f34440649493b86cb15ae9f8f5d104c324b38d0b4537047d1",
+      "bytes": 18288,
+      "textSha256": "d5a0a3bec79e0269adf9e3f3db73d1cf2e5b4b0ac7107806ac73da9f71b784ea",
+      "durationSeconds": 3.048,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_13": {
+      "src": "med_lacher-prise_13.mp3",
+      "sha256": "4fe33a8e4c828c9535a9791e1d0d8be95987e6691918accbc9fe756ff2141ce7",
+      "bytes": 16128,
+      "textSha256": "a21a62de08f43fc534097c13e09293ae7415ccb794b73f432b52b1d9f2ba703d",
+      "durationSeconds": 2.688,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_14": {
+      "src": "med_lacher-prise_14.mp3",
+      "sha256": "0a0fd41f076ca4d8d60c88533c837247e62beec0d12ec2b03a012e88af663206",
+      "bytes": 26928,
+      "textSha256": "fffc1aa01d378b56b5ae66fe7eefbe936ca1543d4265efce968533e9ba38f97e",
+      "durationSeconds": 4.488,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_15": {
+      "src": "med_lacher-prise_15.mp3",
+      "sha256": "68d49b70c67f2d9cbfae14b2e35b1cd3e31f4d804fb74a235b4a9a25f1d5be36",
+      "bytes": 24336,
+      "textSha256": "7e4ad278b86b50e2285c101799fd51d63eefe55ca102aa85813587ccd292e3e8",
+      "durationSeconds": 4.056,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_16": {
+      "src": "med_lacher-prise_16.mp3",
+      "sha256": "cbb047e03ea397c9c73bc8e03508937026422c95be9c8b81ddefb9239bca81c7",
+      "bytes": 16128,
+      "textSha256": "39183ea207cfb1e3327927c2e4e3f5ea9aa8c3c63432904215ea09cf05c61054",
+      "durationSeconds": 2.688,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_17": {
+      "src": "med_lacher-prise_17.mp3",
+      "sha256": "02cd374b928aea441ea7307920450b498948a9c264bca7df91d4ea1962bf6bef",
+      "bytes": 16272,
+      "textSha256": "bb8eac50681815da3c89a402569ce8c5e3909acc884a4efc1d386737f34c32ec",
+      "durationSeconds": 2.712,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_18": {
+      "src": "med_lacher-prise_18.mp3",
+      "sha256": "51c60f7f5dd54756954ae964fd9b11bf5c0f7eabb4260d209c703cf2fd30594c",
+      "bytes": 16416,
+      "textSha256": "6076c24d068336383759653afcb48ad4d3a6617b5975a5096328b4394cf141ad",
+      "durationSeconds": 2.736,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_19": {
+      "src": "med_lacher-prise_19.mp3",
+      "sha256": "6e3cb318ab64487d849fa2e184f870582903f35fb3f91104517af3d4e2d3da7e",
+      "bytes": 18144,
+      "textSha256": "3c0c5468a47f5ab833791d601274325db6fb0b6c09e894c497ab74617ddc7a6e",
+      "durationSeconds": 3.024,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_20": {
+      "src": "med_lacher-prise_20.mp3",
+      "sha256": "83e1f295fd38a1bf04650b07af021538c3799990116599d244e3a7d12255c73b",
+      "bytes": 20592,
+      "textSha256": "5b97d708f895653f4bb15299da0d5ec66cc9e06e63b4f795ce340a8b45213299",
+      "durationSeconds": 3.432,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_21": {
+      "src": "med_lacher-prise_21.mp3",
+      "sha256": "38346477e4d7fdff4e3c802d71bec4af52709545130d5e7bf74c45b8706e8d10",
+      "bytes": 16848,
+      "textSha256": "99d1158adfbeec7c7ab570e438a8ad9b5fbc224d89d13db73ac5fc2bbc263ded",
+      "durationSeconds": 2.808,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_22": {
+      "src": "med_lacher-prise_22.mp3",
+      "sha256": "71dbc390bfa56ed09917ed85691fbfbd649377d2c2a3bfb4e76d6c5b61089208",
+      "bytes": 17280,
+      "textSha256": "2ac927ee56db22bc78a4a5fc085bb976ba63e7a871e3ebbfc1a34fc4bf5a66f0",
+      "durationSeconds": 2.88,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_23": {
+      "src": "med_lacher-prise_23.mp3",
+      "sha256": "e5fd1c9930de091f52fd3b256dfd1d4b3eae93a6b452347ec2304d3ecef00d94",
+      "bytes": 23472,
+      "textSha256": "20b35a748337e493bf6ef8fa69a3541591b3b30549fe777144976e8b0b5291ad",
+      "durationSeconds": 3.912,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_24": {
+      "src": "med_lacher-prise_24.mp3",
+      "sha256": "1593d325fe7223ab9059c0147e1e7680dacd082a30b8db4b854eb2146c45c921",
+      "bytes": 19008,
+      "textSha256": "a5531f595ded703cf1caff2e3c863884794e0d9b85f63049409e86dabdb20837",
+      "durationSeconds": 3.168,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_25": {
+      "src": "med_lacher-prise_25.mp3",
+      "sha256": "fec42eb003816083ae7e3fcb7b49e0d8ed81d5959a39409cd97e309b1741a192",
+      "bytes": 26208,
+      "textSha256": "11ad1a0ab9be57b63c2ace79f17ab79ec2636ae2ffe682ffc18feecad3b6e9ae",
+      "durationSeconds": 4.368,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_26": {
+      "src": "med_lacher-prise_26.mp3",
+      "sha256": "e295bd38c58da91fc2d79ca8946e3172bb261403e9458b30a8a74eaacec0e8a7",
+      "bytes": 16272,
+      "textSha256": "0c812a72be6d68c4863aa3e3fd685153b4b8a4e9859ed4d70a3aa30255163678",
+      "durationSeconds": 2.712,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_27": {
+      "src": "med_lacher-prise_27.mp3",
+      "sha256": "448d24240881c7ef79866a6803ea4e80534863ac08243b0f3a429e700cf00d08",
+      "bytes": 20592,
+      "textSha256": "7e6e889621b00757ae4d0dd19d34c7b567fe7e0d40f36bc34e972a0b33768f2e",
+      "durationSeconds": 3.432,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_28": {
+      "src": "med_lacher-prise_28.mp3",
+      "sha256": "3175783f5c479094bffcce424bc6d9f52e933152e3f2c7f84b4726e7fd078ee6",
+      "bytes": 21024,
+      "textSha256": "789e0934cb15cca42d57b2867e1481364a223019bda3a8f7a0edd8c70138d4d9",
+      "durationSeconds": 3.504,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_lacher-prise_29": {
+      "src": "med_lacher-prise_29.mp3",
+      "sha256": "4c541e0b72dfc23b1871aa0aabc7d0849dd5f70f37866fe770af3f1a883171ba",
+      "bytes": 21312,
+      "textSha256": "9d112c1c4f2da46fdfdb88941e2b419bd0892fc199d01dc4b9d3c94e7ca72086",
+      "durationSeconds": 3.552,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pause-minute_00": {
+      "src": "med_pause-minute_00.mp3",
+      "sha256": "93a732aaa5882d7cda88b3e34775c743c4c6bdd6b06b1147273f65552f9664e7",
+      "bytes": 27360,
+      "textSha256": "1f55d814394e398fc189171f73898960106d229ae89783e8c44c2fca30d954c8",
+      "durationSeconds": 4.56,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pause-minute_01": {
+      "src": "med_pause-minute_01.mp3",
+      "sha256": "bab09ba8833ed220e660d82a328e789e24340fa0e9943027ac20d3756cd0321b",
+      "bytes": 20448,
+      "textSha256": "138bd0e0d8e4f8fbd93e5727a4c4285b75e17fc5db70b81dfde2a1715cda4421",
+      "durationSeconds": 3.408,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pause-minute_02": {
+      "src": "med_pause-minute_02.mp3",
+      "sha256": "7517c028daeaa0da46e867101efe184f6655da76935de34e47b8263313d2ea8e",
+      "bytes": 22320,
+      "textSha256": "31f5ca1f9ca4f2a47be00784d3120c22759f030a88df3d18f78ac625b479cdd9",
+      "durationSeconds": 3.72,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pause-minute_03": {
+      "src": "med_pause-minute_03.mp3",
+      "sha256": "17a37f910bcd0e4c3681e49d8ff67cc2704676c565f635799c9fa0e102d7fe2f",
+      "bytes": 14256,
+      "textSha256": "cc5963a54d1eba522ce792271ac34fff8394c998d479d095275e1fbd05024497",
+      "durationSeconds": 2.376,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pause-minute_04": {
+      "src": "med_pause-minute_04.mp3",
+      "sha256": "a52920b02dcb521f0aa439953c6c15f247c1562d203b5b3b7ee35ffdb1ebb1c5",
+      "bytes": 25632,
+      "textSha256": "c272e25cc1160d4cf6eed48dcf886ebdee9a1da9db165be54dedc39489242805",
+      "durationSeconds": 4.272,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pause-minute_05": {
+      "src": "med_pause-minute_05.mp3",
+      "sha256": "05bf49cc3e70245fc1d2fc1f8c24f5d08d6b7243b751910c4bcee36be0fa2a63",
+      "bytes": 17568,
+      "textSha256": "f9a297c27250fd032c045d0ed233cc1709f3b34792a19dc1e745331fca7cd5da",
+      "durationSeconds": 2.928,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pause-minute_06": {
+      "src": "med_pause-minute_06.mp3",
+      "sha256": "551b21c3c7f8478b223179f64e7f075ea7db2680f29871581c34a0cc699a0e09",
+      "bytes": 18720,
+      "textSha256": "feebab067a2904066f39d01c76cb2221c4ab4892f3a0e72950602119a7b54427",
+      "durationSeconds": 3.12,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pause-minute_07": {
+      "src": "med_pause-minute_07.mp3",
+      "sha256": "6e39ceaed9bd595a07c36a7c278ab0e9ee9b3947ff7efb9feccccd96d0b698fc",
+      "bytes": 16416,
+      "textSha256": "0f13375b132893db697bf06037396d4c4d268c4a8397b06fb4b691b99fa0371c",
+      "durationSeconds": 2.736,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pause-minute_08": {
+      "src": "med_pause-minute_08.mp3",
+      "sha256": "382f852914b0db8e6671150b8faaacc525929890e9f4a78bf7e3adab85185fc0",
+      "bytes": 21312,
+      "textSha256": "9d112c1c4f2da46fdfdb88941e2b419bd0892fc199d01dc4b9d3c94e7ca72086",
+      "durationSeconds": 3.552,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pression_00": {
+      "src": "med_pression_00.mp3",
+      "sha256": "3f9930f8a704db91e55cc7719180803ca331eeb7cb5d6a1ea4c9be3ee215d2ed",
+      "bytes": 27360,
+      "textSha256": "1f55d814394e398fc189171f73898960106d229ae89783e8c44c2fca30d954c8",
+      "durationSeconds": 4.56,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pression_01": {
+      "src": "med_pression_01.mp3",
+      "sha256": "aaea5d3aceb0ee86fefb538a64c58309841b7b56bec45528970d5555b55b055f",
+      "bytes": 18144,
+      "textSha256": "6bf886badd011fadef18c8a28da7794b193025f3a74cdc942ca6fc32e3111c67",
+      "durationSeconds": 3.024,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pression_02": {
+      "src": "med_pression_02.mp3",
+      "sha256": "39354cbce09880c9c21a72f4edfd5246fc1e2dda95e192b44052dfd4e5ea2ba4",
+      "bytes": 22320,
+      "textSha256": "31f5ca1f9ca4f2a47be00784d3120c22759f030a88df3d18f78ac625b479cdd9",
+      "durationSeconds": 3.72,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pression_03": {
+      "src": "med_pression_03.mp3",
+      "sha256": "3e49b69d1232132dd914633f895a5bd0296ca0ef5704b4a5898a3f8b90a0f64c",
+      "bytes": 18144,
+      "textSha256": "6ea2ad9d2727ee69f41e5e3edfcff17224ad4fac773f113659e470bb036875ab",
+      "durationSeconds": 3.024,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pression_04": {
+      "src": "med_pression_04.mp3",
+      "sha256": "a461739e7ccbfad25a2d066c93e5eeda39056b67841ea40c489457794188d7c7",
+      "bytes": 25632,
+      "textSha256": "c272e25cc1160d4cf6eed48dcf886ebdee9a1da9db165be54dedc39489242805",
+      "durationSeconds": 4.272,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pression_05": {
+      "src": "med_pression_05.mp3",
+      "sha256": "2b194d7d307ee3e3d58a946dae3e12203b3065a4db7b0c2e64d762f3af65d42e",
+      "bytes": 20016,
+      "textSha256": "ac8761f22b39499324910ed3d3dbc534eab48720cd7356c302adf4936770833b",
+      "durationSeconds": 3.336,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pression_06": {
+      "src": "med_pression_06.mp3",
+      "sha256": "dba8a9e963d970b6a3c7799c95291b0a4ff6ba699ef5926758069a040463b606",
+      "bytes": 18720,
+      "textSha256": "feebab067a2904066f39d01c76cb2221c4ab4892f3a0e72950602119a7b54427",
+      "durationSeconds": 3.12,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pression_07": {
+      "src": "med_pression_07.mp3",
+      "sha256": "91157d7644fed68587095530fb29165d89f3f529ffa23b26cf7ca73c9cbf4937",
+      "bytes": 14976,
+      "textSha256": "c63e082896cc9a9f895fc91d60ee88551a2e3fbef2534b4185d6180183883bf4",
+      "durationSeconds": 2.496,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pression_08": {
+      "src": "med_pression_08.mp3",
+      "sha256": "5bfd331b156354b30729ed77865e669d824530658c14dde7ef62af16d40ce061",
+      "bytes": 19440,
+      "textSha256": "d1898b8657b616af2aca126744e24cb6a8e132411ff6f6e7a4633b95ca26663d",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pression_09": {
+      "src": "med_pression_09.mp3",
+      "sha256": "f9f51f2eda8d123fc7f0346048c7f08de5beb7593f73e4fe2635a3a2598054c3",
+      "bytes": 15264,
+      "textSha256": "33c209d725cc523a57ec28a52133ba81319fd0f57edc1ce62d6cc9cf15c1e390",
+      "durationSeconds": 2.544,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pression_10": {
+      "src": "med_pression_10.mp3",
+      "sha256": "436e098fe0374a4ce15d0f8330c7048924a91429eeaeb7d6a5d11fc19c50135b",
+      "bytes": 19440,
+      "textSha256": "64280ea34503a9eaae2d4ce169e19920773425c7f60565a5afe2ba8754bcfcb1",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pression_11": {
+      "src": "med_pression_11.mp3",
+      "sha256": "5a0adbc933c4f6dfabbe4b3c00c188d1004cdbb0a128ceab839615c72901e024",
+      "bytes": 21888,
+      "textSha256": "3d0c9e5c06aa2eb51ee63400bb18c643aebf8f729bde20b55ed5b1dc48f00a40",
+      "durationSeconds": 3.648,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pression_12": {
+      "src": "med_pression_12.mp3",
+      "sha256": "7f12e6d6832580071c31ea561dfedf444a416d2b34db9a7fb795f058983b6bcd",
+      "bytes": 18288,
+      "textSha256": "d5a0a3bec79e0269adf9e3f3db73d1cf2e5b4b0ac7107806ac73da9f71b784ea",
+      "durationSeconds": 3.048,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pression_13": {
+      "src": "med_pression_13.mp3",
+      "sha256": "921bb8924880d8bf7409103708864e6f7d9174ca1ab37d475e0d6e758500c592",
+      "bytes": 17280,
+      "textSha256": "6d7ae96e80193eca8cc2bb9380fa99ab1c88d8035f898e23a74035e63f6a551d",
+      "durationSeconds": 2.88,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pression_14": {
+      "src": "med_pression_14.mp3",
+      "sha256": "330e2df462cbbfb181e89a5864a8c210322c7ba5dae26cf7e9fcd3d0ff6e1d18",
+      "bytes": 26928,
+      "textSha256": "fffc1aa01d378b56b5ae66fe7eefbe936ca1543d4265efce968533e9ba38f97e",
+      "durationSeconds": 4.488,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pression_15": {
+      "src": "med_pression_15.mp3",
+      "sha256": "a3593ed1c688102d19be95e65cdd4ce4a9e8bd15478942d9e0f921993492ee67",
+      "bytes": 16848,
+      "textSha256": "a9bbc15ec564725d9e3e4215a11c445531b8d5b0e597964c36db5fe9181e4a97",
+      "durationSeconds": 2.808,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pression_16": {
+      "src": "med_pression_16.mp3",
+      "sha256": "eead7d9a53755597739fff7a0347e36a3224e393e5a4c931ad4c2ff82fa2c94d",
+      "bytes": 16128,
+      "textSha256": "39183ea207cfb1e3327927c2e4e3f5ea9aa8c3c63432904215ea09cf05c61054",
+      "durationSeconds": 2.688,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_pression_17": {
+      "src": "med_pression_17.mp3",
+      "sha256": "9ac6254ef8c3f546020285e77b12852129b520295a3cdfda7478d6a4335cd21b",
+      "bytes": 21312,
+      "textSha256": "9d112c1c4f2da46fdfdb88941e2b419bd0892fc199d01dc4b9d3c94e7ca72086",
+      "durationSeconds": 3.552,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_respirer_00": {
+      "src": "med_respirer_00.mp3",
+      "sha256": "a94ebb93a1a33ba0148bd98cad4adc9c96dab7cb2b523db3a7ec84a876bb5b7e",
+      "bytes": 26928,
+      "textSha256": "1f55d814394e398fc189171f73898960106d229ae89783e8c44c2fca30d954c8",
+      "durationSeconds": 4.488,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_respirer_01": {
+      "src": "med_respirer_01.mp3",
+      "sha256": "6fc84e9dc94b0af6948fb0c31dd6cb6c570397191bc89e58c6714d76bf033c99",
+      "bytes": 16272,
+      "textSha256": "dc21415b77775f5198b1fe5231618951d40bd0592835201cfa7844b92ae1a216",
+      "durationSeconds": 2.712,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_respirer_02": {
+      "src": "med_respirer_02.mp3",
+      "sha256": "b9da39d94da77d35e66f456e0742160ff7606c208342487e3dff29c14d1eca84",
+      "bytes": 22464,
+      "textSha256": "31f5ca1f9ca4f2a47be00784d3120c22759f030a88df3d18f78ac625b479cdd9",
+      "durationSeconds": 3.744,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_respirer_03": {
+      "src": "med_respirer_03.mp3",
+      "sha256": "68b3881d2f62130067c020394cb6fac8c82e18e11f0687b9b110be3d4e664d0b",
+      "bytes": 17280,
+      "textSha256": "4ec7a4888d251727bb436cb97fa357fae16de30586254dbe19700c5b02f8cb6f",
+      "durationSeconds": 2.88,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_respirer_04": {
+      "src": "med_respirer_04.mp3",
+      "sha256": "308419b76720edef2ea70dd7826e140cb9adae62f160ee355aa4e8e56ad8dea9",
+      "bytes": 25632,
+      "textSha256": "c272e25cc1160d4cf6eed48dcf886ebdee9a1da9db165be54dedc39489242805",
+      "durationSeconds": 4.272,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_respirer_05": {
+      "src": "med_respirer_05.mp3",
+      "sha256": "6dd6ef84d33827bd017b1a22fcd83fee4cd6d05e33c3dc4edc4ac029bba48088",
+      "bytes": 15984,
+      "textSha256": "02a4f3cf13ef71ababe39e2135da9bfe327fbc1b394079e8d824885faae74814",
+      "durationSeconds": 2.664,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_respirer_06": {
+      "src": "med_respirer_06.mp3",
+      "sha256": "33844abcd1f2f45404b5015308a546b4cf9bac66577b061f19cbdf8634e15617",
+      "bytes": 18720,
+      "textSha256": "feebab067a2904066f39d01c76cb2221c4ab4892f3a0e72950602119a7b54427",
+      "durationSeconds": 3.12,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_respirer_07": {
+      "src": "med_respirer_07.mp3",
+      "sha256": "80497d1c6ba3f5b01a843a8c50fa76df0ce41b4d27f1bc931a2ec9900e34c843",
+      "bytes": 17136,
+      "textSha256": "9af89121201080f5b46ea6a6df3d1f00c5531f366e5a1752438a20c17d7c64bb",
+      "durationSeconds": 2.856,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_respirer_08": {
+      "src": "med_respirer_08.mp3",
+      "sha256": "9ee3cfe813813b3aa14ad160d666891e40ebc1aa5913bc1da208b30cffbcca19",
+      "bytes": 19440,
+      "textSha256": "d1898b8657b616af2aca126744e24cb6a8e132411ff6f6e7a4633b95ca26663d",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_respirer_09": {
+      "src": "med_respirer_09.mp3",
+      "sha256": "e073d4b72b25b25b79ded421c81bea122f3e1911587bcf82292d027e7d2929b2",
+      "bytes": 16416,
+      "textSha256": "c796d8f4af2f5a6541e77e48fdc32bc6e17bf83087d9a7760789fbde7d723969",
+      "durationSeconds": 2.736,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_respirer_10": {
+      "src": "med_respirer_10.mp3",
+      "sha256": "d27eb48de4f739554e524adf2ef6268d35bfa9f1abdd2da9825d2449036f2eaa",
+      "bytes": 19440,
+      "textSha256": "64280ea34503a9eaae2d4ce169e19920773425c7f60565a5afe2ba8754bcfcb1",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_respirer_11": {
+      "src": "med_respirer_11.mp3",
+      "sha256": "ac8e2104807b941ab152fc97c0aac133588daa96dce8e52ddfced9567e2e927c",
+      "bytes": 18864,
+      "textSha256": "a4602454ff400675bd97918b1cad851d28a6b819ace5113ec1a42a7a0eb8f56b",
+      "durationSeconds": 3.144,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_respirer_12": {
+      "src": "med_respirer_12.mp3",
+      "sha256": "d8a908783b5dc6acbcd15a88eb64b2be45aca0a7cd1a2d40c91014f60bb6adc3",
+      "bytes": 18576,
+      "textSha256": "d5a0a3bec79e0269adf9e3f3db73d1cf2e5b4b0ac7107806ac73da9f71b784ea",
+      "durationSeconds": 3.096,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_respirer_13": {
+      "src": "med_respirer_13.mp3",
+      "sha256": "bda629502c7cdbca8c6bdb033486cb0a429ca823058acadd929a2a5698e71053",
+      "bytes": 16560,
+      "textSha256": "682cd70c721c357dacb08f321f526b31d43d813f154642e2a662223a0e1bd3ab",
+      "durationSeconds": 2.76,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_respirer_14": {
+      "src": "med_respirer_14.mp3",
+      "sha256": "f6501e1d1d22f13664d385079a40e3dd968ba8805f1645bad42ccd9ca15661cb",
+      "bytes": 21312,
+      "textSha256": "9d112c1c4f2da46fdfdb88941e2b419bd0892fc199d01dc4b9d3c94e7ca72086",
+      "durationSeconds": 3.552,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_00": {
+      "src": "med_sommeil_00.mp3",
+      "sha256": "b24789443d5e5af78e591a2d569ecbf6483c0ca90ba24d92dac45b04b8c49dd0",
+      "bytes": 27360,
+      "textSha256": "1f55d814394e398fc189171f73898960106d229ae89783e8c44c2fca30d954c8",
+      "durationSeconds": 4.56,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_01": {
+      "src": "med_sommeil_01.mp3",
+      "sha256": "4e29c6b08df0badb982a06875e10e6d45c380f0bcb827d2c768305f1e89790ea",
+      "bytes": 20016,
+      "textSha256": "8ddd57ef1bba7e1fef40283e4080b98b51b2121ce82741299f487fc3039b61a7",
+      "durationSeconds": 3.336,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_02": {
+      "src": "med_sommeil_02.mp3",
+      "sha256": "dc71873e7f6ca4df36da1f59d9ce69388cf399bac0c58e8051b0681014aeeec5",
+      "bytes": 22464,
+      "textSha256": "31f5ca1f9ca4f2a47be00784d3120c22759f030a88df3d18f78ac625b479cdd9",
+      "durationSeconds": 3.744,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_03": {
+      "src": "med_sommeil_03.mp3",
+      "sha256": "348a9edbdb93c00c18eebf5ecdc45cbc6c140b89500687c5cebc4620af46c299",
+      "bytes": 19440,
+      "textSha256": "7220e6b6c2875091f6c339287651d51b92d7d0a46009b98b69f2a51a75062cc0",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_04": {
+      "src": "med_sommeil_04.mp3",
+      "sha256": "4e9332a35be143989e5167b8b3eea85ce2952f301ef809b19b75f2f2387d737b",
+      "bytes": 25632,
+      "textSha256": "c272e25cc1160d4cf6eed48dcf886ebdee9a1da9db165be54dedc39489242805",
+      "durationSeconds": 4.272,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_05": {
+      "src": "med_sommeil_05.mp3",
+      "sha256": "787861235d4875de8392a078e60e48568f9a750aec07819118099789a3f68231",
+      "bytes": 14256,
+      "textSha256": "ae9ebbe7c77d2626b7598bc32d42cd8f1e02e49ef844e7a11dda36bd086185d5",
+      "durationSeconds": 2.376,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_06": {
+      "src": "med_sommeil_06.mp3",
+      "sha256": "8d3e2eb1881224683ad791a930e860027bad45857c89e255387a3bf725f758ae",
+      "bytes": 18720,
+      "textSha256": "feebab067a2904066f39d01c76cb2221c4ab4892f3a0e72950602119a7b54427",
+      "durationSeconds": 3.12,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_07": {
+      "src": "med_sommeil_07.mp3",
+      "sha256": "9a7299b7f234202ac495bd6b7e28af4ae304100bf8ded1c526a8e8acfe6c8221",
+      "bytes": 16848,
+      "textSha256": "c62eff6ca9916beb8f61cf79376d5d24e25b068695b6cd61ddac0745c9217f0a",
+      "durationSeconds": 2.808,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_08": {
+      "src": "med_sommeil_08.mp3",
+      "sha256": "0029561dd3d7ffeea648bf67f949ee3c1e0b68a345fac9a6a4749ebd8df559d5",
+      "bytes": 19440,
+      "textSha256": "d1898b8657b616af2aca126744e24cb6a8e132411ff6f6e7a4633b95ca26663d",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_09": {
+      "src": "med_sommeil_09.mp3",
+      "sha256": "43960263b83119ab764a564574c3f8e0ec2847346d67869fa09d589d43411315",
+      "bytes": 17424,
+      "textSha256": "9922983686a458f14ac37f909cb546d58263eec8a1bdf4705338f7d8ef407bb0",
+      "durationSeconds": 2.904,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_10": {
+      "src": "med_sommeil_10.mp3",
+      "sha256": "b6ba2a3a421fe9d2f0c18b81fb72522db52cc545f6832039e67ad3467295b5be",
+      "bytes": 19440,
+      "textSha256": "64280ea34503a9eaae2d4ce169e19920773425c7f60565a5afe2ba8754bcfcb1",
+      "durationSeconds": 3.24,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_11": {
+      "src": "med_sommeil_11.mp3",
+      "sha256": "a1ed07ccfda3c61164ae0589ad80a1939798d3ea027190033f1a8f71bd6b4372",
+      "bytes": 18576,
+      "textSha256": "b1202b5b7b60e5bcbf80184115008dfe49fe69cb4eb9c0cc7b4352b3a302cc24",
+      "durationSeconds": 3.096,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_12": {
+      "src": "med_sommeil_12.mp3",
+      "sha256": "8dc5bf72183e93f9a021c9e8d9ae1fd645b190278eb46a87d4d232213f07984e",
+      "bytes": 18288,
+      "textSha256": "d5a0a3bec79e0269adf9e3f3db73d1cf2e5b4b0ac7107806ac73da9f71b784ea",
+      "durationSeconds": 3.048,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_13": {
+      "src": "med_sommeil_13.mp3",
+      "sha256": "6a0da00a712aaf5ecad2f795c93d19d27f0d0758b46edc8b011c4d582e211826",
+      "bytes": 15552,
+      "textSha256": "5cc0f73c6dbe05ab74b5f2c465742131c73bed1ab60f4d1f51a7860077b753e1",
+      "durationSeconds": 2.592,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_14": {
+      "src": "med_sommeil_14.mp3",
+      "sha256": "742ddbb9d7eba7d96e3db4745fa8476b7cd4458da8ba40a416b90f49f8ff456a",
+      "bytes": 26928,
+      "textSha256": "fffc1aa01d378b56b5ae66fe7eefbe936ca1543d4265efce968533e9ba38f97e",
+      "durationSeconds": 4.488,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_15": {
+      "src": "med_sommeil_15.mp3",
+      "sha256": "5e0a1234a0df26c61d96543d8a90dd6fb28f5c5cfeb033637499da90dd8e0e9e",
+      "bytes": 12960,
+      "textSha256": "5fd36785b574bf2122fcdf7d4852d2ec95ea4ea2e185c48af6a40e7e4b3232a4",
+      "durationSeconds": 2.16,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_16": {
+      "src": "med_sommeil_16.mp3",
+      "sha256": "433440b9d6849096d8074919159f7f882651b2e99fa60809cae1aa64e5a9e48a",
+      "bytes": 16128,
+      "textSha256": "39183ea207cfb1e3327927c2e4e3f5ea9aa8c3c63432904215ea09cf05c61054",
+      "durationSeconds": 2.688,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_17": {
+      "src": "med_sommeil_17.mp3",
+      "sha256": "fe871806fc770b0f7214b221ca78d21ce07ce27804b4fe6f490f5e50bbe01faa",
+      "bytes": 19728,
+      "textSha256": "69e5ccf5f02088c0c591b378a8a740362309c024ed032f249e0ada64027639e3",
+      "durationSeconds": 3.288,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_18": {
+      "src": "med_sommeil_18.mp3",
+      "sha256": "c1509fc454c2c54d3608fff985572e7e0b6b62c65f884687b5827c1a6d78c41f",
+      "bytes": 16416,
+      "textSha256": "6076c24d068336383759653afcb48ad4d3a6617b5975a5096328b4394cf141ad",
+      "durationSeconds": 2.736,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_19": {
+      "src": "med_sommeil_19.mp3",
+      "sha256": "1eadc670a51c1c3b474836b6c83aad3ccf7dee38c938553ea90de50286c8e651",
+      "bytes": 19152,
+      "textSha256": "c28f1c3186c8876f8f8e6f5fc7240c006f760f5e831f0fbebc05baefde7c6244",
+      "durationSeconds": 3.192,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_20": {
+      "src": "med_sommeil_20.mp3",
+      "sha256": "bae9d77334efb4c4bb25536c7fa72a000ae1ddc078a7ec9ffbf5aeec637f8bb8",
+      "bytes": 20592,
+      "textSha256": "5b97d708f895653f4bb15299da0d5ec66cc9e06e63b4f795ce340a8b45213299",
+      "durationSeconds": 3.432,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_21": {
+      "src": "med_sommeil_21.mp3",
+      "sha256": "a49fa5b4284faa19266572f7d50460fcac11f1f0c285903b76bd3b3de9aa1e21",
+      "bytes": 18432,
+      "textSha256": "c9acbdd2c13896a7b0cc1f8c8602067c002d4e962586ce4f48e1b0d69c0b1f41",
+      "durationSeconds": 3.072,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_22": {
+      "src": "med_sommeil_22.mp3",
+      "sha256": "f04211f382abb2baa2613651f3ab87974201743d308ab0fdf056e4dc4f548b79",
+      "bytes": 17280,
+      "textSha256": "2ac927ee56db22bc78a4a5fc085bb976ba63e7a871e3ebbfc1a34fc4bf5a66f0",
+      "durationSeconds": 2.88,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_23": {
+      "src": "med_sommeil_23.mp3",
+      "sha256": "2b67170c97a13f18c1490e6587986386ab7eb0d6d63384b517a232d14a69382c",
+      "bytes": 24480,
+      "textSha256": "237f9080a4963a84a6de65d161156d28fb0ac1d8a2bb6e3d440eb7bcdec3f2d7",
+      "durationSeconds": 4.08,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_24": {
+      "src": "med_sommeil_24.mp3",
+      "sha256": "a2bb0628bde19458fab9389cb2672a10b76d561926f5d8faaea72622c033212d",
+      "bytes": 19008,
+      "textSha256": "a5531f595ded703cf1caff2e3c863884794e0d9b85f63049409e86dabdb20837",
+      "durationSeconds": 3.168,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_25": {
+      "src": "med_sommeil_25.mp3",
+      "sha256": "f2c676867da4ba99ae84943839293bcd8cc6ada5a7424632ce8558a74067d4dc",
+      "bytes": 26208,
+      "textSha256": "11ad1a0ab9be57b63c2ace79f17ab79ec2636ae2ffe682ffc18feecad3b6e9ae",
+      "durationSeconds": 4.368,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_26": {
+      "src": "med_sommeil_26.mp3",
+      "sha256": "f52242abc7c2d7238aee3ca3185b3e50d78e4270b97aed633f3c6952aee9a043",
+      "bytes": 16272,
+      "textSha256": "0c812a72be6d68c4863aa3e3fd685153b4b8a4e9859ed4d70a3aa30255163678",
+      "durationSeconds": 2.712,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_27": {
+      "src": "med_sommeil_27.mp3",
+      "sha256": "0a12c4db25fbe2406a9faf7793f05d6497caeaa4c5f414e69e62b11fae31a8ba",
+      "bytes": 20592,
+      "textSha256": "7e6e889621b00757ae4d0dd19d34c7b567fe7e0d40f36bc34e972a0b33768f2e",
+      "durationSeconds": 3.432,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_28": {
+      "src": "med_sommeil_28.mp3",
+      "sha256": "85bae08561c4b2b7e8b882727e5d2c6c8dc249ef328628e80127cd41a110ea59",
+      "bytes": 21024,
+      "textSha256": "789e0934cb15cca42d57b2867e1481364a223019bda3a8f7a0edd8c70138d4d9",
+      "durationSeconds": 3.504,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_29": {
+      "src": "med_sommeil_29.mp3",
+      "sha256": "7e9f44aeec89ad55db9d401ebc1699d5fed7f7ae5c3fdc1b321ddbeed52ec349",
+      "bytes": 23184,
+      "textSha256": "47ea12c0c42b89a10bf3edf1469f4561f8cba4244a5a6a852b20093be69f6f79",
+      "durationSeconds": 3.864,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_30": {
+      "src": "med_sommeil_30.mp3",
+      "sha256": "c572ac169b453bf01b5e268f2e8022b797652adc0bc913c4e0e1855ac80c7ebf",
+      "bytes": 22320,
+      "textSha256": "4556d2573ca5c1ad1c3b536dd67b6d55bdf28edb80daab731fd60460f0c695b8",
+      "durationSeconds": 3.72,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_31": {
+      "src": "med_sommeil_31.mp3",
+      "sha256": "944039dc7b0ce27e64962afd634444413c7fc99d301e9e583a002950deed21e0",
+      "bytes": 14400,
+      "textSha256": "8f9035870978c2a3c0a5464eaf8f41f440ef1d26684b2d54f13e117b77013a91",
+      "durationSeconds": 2.4,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_32": {
+      "src": "med_sommeil_32.mp3",
+      "sha256": "59c2113d13e99a22f05a244432e077196b94762eb8f749d76aaf8387e974d204",
+      "bytes": 18432,
+      "textSha256": "c7b15f9b72a6107acdb0a2dc48ae35c479ed5b1f843fc265d2ca83469068b186",
+      "durationSeconds": 3.072,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_33": {
+      "src": "med_sommeil_33.mp3",
+      "sha256": "32f5b688e0fba8a0c16e190f91f49879c86e7e98fc145bf42ccfb2516c506fb8",
+      "bytes": 19296,
+      "textSha256": "80bc98f4aba7a115c35040dd8d87b2feaf78fdd13382945cc4c9f7c595db300a",
+      "durationSeconds": 3.216,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_34": {
+      "src": "med_sommeil_34.mp3",
+      "sha256": "72c87d230da1b895235d8f455eb87f512c377670759903b02786df9137ff4281",
+      "bytes": 23760,
+      "textSha256": "30b9ef8d7897c215be573896919631d3d86fcc80cc81f67c416d1e4fb87425f7",
+      "durationSeconds": 3.96,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "med_sommeil_35": {
+      "src": "med_sommeil_35.mp3",
+      "sha256": "dad76bd6d209e8fb3e447454bd0a47390fcc52277e2cc769292ed3b1e9048747",
+      "bytes": 22608,
+      "textSha256": "d6f826c503350e2f9b7a0c713340a790afb72ca01630757c59ff05280c7a9714",
+      "durationSeconds": 3.768,
+      "kind": "meditation",
+      "rate": "-22%"
+    },
+    "pose_adho-mukha": {
+      "src": "pose_adho-mukha.mp3",
+      "sha256": "60b71d2c6f953538c61f4b9069aef3bda0f04459d12fe25269a9add1fb2df2b2",
+      "bytes": 125856,
+      "textSha256": "f95ae4b651fd5142836f2224b56469299fa3d0cd91fae746e6f2075506483715",
+      "durationSeconds": 20.976,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_anjaneyasana": {
+      "src": "pose_anjaneyasana.mp3",
+      "sha256": "7f533262b729bfd9a3b8a440e52cc016b845a0a1db053359c80b821d50f2546f",
+      "bytes": 85824,
+      "textSha256": "33c5388c83a809a817983297aeaddd3772713143da95ab66a6cc5d55750080e8",
+      "durationSeconds": 14.304,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_ardha-chandra-lateral": {
+      "src": "pose_ardha-chandra-lateral.mp3",
+      "sha256": "d4da6e5c5abbfc889ad48b55ce76fae3747d07cccf0aaf9a2a60e8306090d02d",
+      "bytes": 139680,
+      "textSha256": "5183f1edcf915d801e13a03431bd5b090ccc9feb4584bee0abc8bbf7981c2a29",
+      "durationSeconds": 23.28,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_ardha-uttanasana": {
+      "src": "pose_ardha-uttanasana.mp3",
+      "sha256": "a95146d3a6a8900bbfd91720a1438925827b30357b12fac322be3238fca831e7",
+      "bytes": 121392,
+      "textSha256": "c3052770c8b35e944dc730b0987a2267e63d9674cbb8d9d0b396c314674b59c1",
+      "durationSeconds": 20.232,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_baddha-konasana": {
+      "src": "pose_baddha-konasana.mp3",
+      "sha256": "3d69f3f25546053df2f2834ad2e060aee53c6835a65bddab231696620aa298a9",
+      "bytes": 79632,
+      "textSha256": "328e383c94e35a1d3a6df759af122a167124bcac6ffe16d0b9da51825b292b5a",
+      "durationSeconds": 13.272,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_balasana": {
+      "src": "pose_balasana.mp3",
+      "sha256": "0a5ca83f510e83eefe82169f18c6b1ea2304954876d168ad3c40c4fa5ff19cc7",
+      "bytes": 90576,
+      "textSha256": "6cd0cb0eca98a3d210a1e6e6617fb00014fbaf42442c742e8f8ac3b2e562c108",
+      "durationSeconds": 15.096,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_bhujangasana": {
+      "src": "pose_bhujangasana.mp3",
+      "sha256": "0a4305e90f647eb6bbdb53aeb9c0e18cd2e42e64f0787d0910d419c24287c395",
+      "bytes": 94464,
+      "textSha256": "88bdf5dcb8af494475c3ac4dc7a511eb26854245fa83c53071a7316e3c560bc9",
+      "durationSeconds": 15.744,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_chaturanga": {
+      "src": "pose_chaturanga.mp3",
+      "sha256": "f7886c18b27252f76b42de172314f12d557ba5c049bb525ab420ed25107c2d9c",
+      "bytes": 118368,
+      "textSha256": "c2933d408695b9f88916e6d19c408c063b05c00e5306819813a53dfb64a820df",
+      "durationSeconds": 19.728,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_marjaryasana": {
+      "src": "pose_marjaryasana.mp3",
+      "sha256": "02b306766101e63d45f728584b07773f423ba80ed2eefb3c8630c48d8212be17",
+      "bytes": 89280,
+      "textSha256": "ed7d3a6382cefcc5d0a72fe11613e625a3b6043f343bd1e9afbe06bac728a465",
+      "durationSeconds": 14.88,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_parsvottanasana": {
+      "src": "pose_parsvottanasana.mp3",
+      "sha256": "d505b653d252e1027193aeab9691351bb66ceebbb77a138aeb91614bcf5b7f68",
+      "bytes": 117360,
+      "textSha256": "8b8b808468adb6d259294a6ef2e9ee085de88d9a3bbcc7c474272e703d772261",
+      "durationSeconds": 19.56,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_paschimottanasana": {
+      "src": "pose_paschimottanasana.mp3",
+      "sha256": "fd0ce59a36c3ca1b98c4c5e9d88997a8079d4fec3db758bfe4ed863a21a4dcd6",
+      "bytes": 96336,
+      "textSha256": "5133b0a8ad908556f07125ee1d90bb0217df64f5f14a1bc9b05f72ea43050223",
+      "durationSeconds": 16.056,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_phalakasana": {
+      "src": "pose_phalakasana.mp3",
+      "sha256": "614cdef2e94255957f067edc654016e270398f67d30a8ae491e0b11c0c2c8a93",
+      "bytes": 115056,
+      "textSha256": "1509bc41ba8c345013aa15f1817e475674e1e14b1a4a9476335dcb5b9b22cf5a",
+      "durationSeconds": 19.176,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_savasana": {
+      "src": "pose_savasana.mp3",
+      "sha256": "c0dd5ade392a43a7f2990bd299853b91a7c8d02b62574a295e33c1b530f24fbb",
+      "bytes": 87552,
+      "textSha256": "8d5344a78e8111e900255c023de027c73d543fe3f931c49edf23f43e66d5750b",
+      "durationSeconds": 14.592,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_setu-bandha": {
+      "src": "pose_setu-bandha.mp3",
+      "sha256": "32dde135da6f7796e11281c44c57602164087d4df7e4d8999518d6f1553c8e37",
+      "bytes": 80352,
+      "textSha256": "0553c36e6997b350c95580fc8e5ab2df50c538fc12bd06e4fe6e62a74c416a5f",
+      "durationSeconds": 13.392,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_skandasana": {
+      "src": "pose_skandasana.mp3",
+      "sha256": "63eae6e2386ce350cf04340db8fd77ae1713059d808c8bdf2ef64211abe159b9",
+      "bytes": 116640,
+      "textSha256": "f358bdfc248bc5c3965cfa7e2ff094bdd7f0cfd380564a542da41f58400313df",
+      "durationSeconds": 19.44,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_supta-matsyendrasana": {
+      "src": "pose_supta-matsyendrasana.mp3",
+      "sha256": "b37ed7c32993b0359e74b90c339d7600cf3af6340d09c73a3ca37e4d4757343e",
+      "bytes": 88848,
+      "textSha256": "35a77f98576086add13d0d0551d8bf802c7d3317ed89ec46d6e1afc2b149a245",
+      "durationSeconds": 14.808,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_tadasana": {
+      "src": "pose_tadasana.mp3",
+      "sha256": "1f04d1c9581932a9550c8d96acaa7a149f9f0a28784a442f1b0d855ccdbcf90d",
+      "bytes": 72864,
+      "textSha256": "f5ca24093ce01779c7951a7f36a0e3e5196b3528382847d1b3858b2b0cdd245a",
+      "durationSeconds": 12.144,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_trikonasana": {
+      "src": "pose_trikonasana.mp3",
+      "sha256": "60e42ec9808634205bf9e3f2e9b69c303816599d771c39587df8c505681470af",
+      "bytes": 117648,
+      "textSha256": "25ab7518cd4ef9e25605c175b87614387763ad2fb1a58b7c782c295d04ec7a1e",
+      "durationSeconds": 19.608,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_urdhva-hastasana": {
+      "src": "pose_urdhva-hastasana.mp3",
+      "sha256": "ee5c2de2408ff7ec4bdec0d2755d67106fce36426048a3104f0b3a2dc9435122",
+      "bytes": 114624,
+      "textSha256": "022ec8bb7e92d47ef106b742a911a67d156f76dde98075c04ff87bddf4417f98",
+      "durationSeconds": 19.104,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_urdhva-mukha": {
+      "src": "pose_urdhva-mukha.mp3",
+      "sha256": "cde9d836f90529d99185f8662da379cfc453eabc29c53e1dc6ab2470a83e558a",
+      "bytes": 132480,
+      "textSha256": "740672f63f2f423f558cdea64e4ba123effa9b541282b2418fae606e4ee42a4e",
+      "durationSeconds": 22.08,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_utkata-konasana": {
+      "src": "pose_utkata-konasana.mp3",
+      "sha256": "df8ab2a4f122d04a2941b9da15060d53e6d0c8b12f0093e14780ec6bf086f65e",
+      "bytes": 119376,
+      "textSha256": "41807a973485bef022e124dda047d74398832bacf6699c2087758e6f2220b772",
+      "durationSeconds": 19.896,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_uttanasana": {
+      "src": "pose_uttanasana.mp3",
+      "sha256": "c056e7b784db4232a2292125c4c0d473a861bca290e040ce6d7271ab0cd4cc6b",
+      "bytes": 116784,
+      "textSha256": "62242830168d933fefc7cb15dc9ae9bdb90a4503dd8f83403107727ae3ddf27c",
+      "durationSeconds": 19.464,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_utthita-tadasana": {
+      "src": "pose_utthita-tadasana.mp3",
+      "sha256": "f341e28ed79f39f9b3b1d9dd70d6cb9893066de0a05c3774758e4bedb74b6753",
+      "bytes": 112032,
+      "textSha256": "32e8fa584379423ba9b9f85b4030edce64b8513126bd1a67a52ad78ec09782dc",
+      "durationSeconds": 18.672,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_virabhadrasana2": {
+      "src": "pose_virabhadrasana2.mp3",
+      "sha256": "64733eb228fcb5419c7d7722d0b1c064660f3bfd577cb97e812ea0c401b12dec",
+      "bytes": 82368,
+      "textSha256": "4fd006f9bfa0132de93bc408ed733cfdd53cc88b13a313b18cf1fd1711c48352",
+      "durationSeconds": 13.728,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "pose_vrksasana": {
+      "src": "pose_vrksasana.mp3",
+      "sha256": "87def61dfcbff69f9f926512366d8569ea5ec70b5510b71dea62d9054744ae44",
+      "bytes": 76320,
+      "textSha256": "208c0d2765679dd6469aaa2a87c1418b372734ec10fd4f3aac6c1030d6eef2f4",
+      "durationSeconds": 12.72,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "prepare_adho-mukha": {
+      "src": "prepare_adho-mukha.mp3",
+      "sha256": "eb467c08f9c8835e5a2a09c6f5ea67680272da0f9bd708abd5e3ecc684ed1d49",
+      "bytes": 80784,
+      "textSha256": "1b0b5ab516f9e6e28d9a000887a3b607b12cc7519d99dc9637546d1c60236b66",
+      "durationSeconds": 13.464,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "prepare_anjaneyasana": {
+      "src": "prepare_anjaneyasana.mp3",
+      "sha256": "cd57596138559a2867e10cc46bfaf0ee3ddba80350f918d84e9c23e4172724d0",
+      "bytes": 68544,
+      "textSha256": "a6201e6baa6ccc82daf71ddba01315ff26186167bf2cb70ef0aabf9ebb7db3d3",
+      "durationSeconds": 11.424,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "prepare_baddha-konasana": {
+      "src": "prepare_baddha-konasana.mp3",
+      "sha256": "7b7db83db189b9733524bdce80ba300323eb33965baa67fc809536938c04f01d",
+      "bytes": 63792,
+      "textSha256": "afe614905e52db9bb5b78244fc60be4140fce985efc225fe5dc2e8e59ea90e93",
+      "durationSeconds": 10.632,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "prepare_balasana": {
+      "src": "prepare_balasana.mp3",
+      "sha256": "036fac3c9d6112ac58b899d12e30326fe3ddfa113f16e2aaf4d08ae24f33e511",
+      "bytes": 64656,
+      "textSha256": "c10b5e5e02d6bfc80ef00b3b6d75f1e521c527788116b4e25f40d53c306f7d49",
+      "durationSeconds": 10.776,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "prepare_bhujangasana": {
+      "src": "prepare_bhujangasana.mp3",
+      "sha256": "c0b28a9d8966d76ef44972cd262d3b20275c5a6d43f2287cbacb581b060a24b6",
+      "bytes": 68832,
+      "textSha256": "3ac2920fb6bb553f6a33e02d2c1cd238e04d0ada3e35ee9366c7ee7952f321a7",
+      "durationSeconds": 11.472,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "prepare_marjaryasana": {
+      "src": "prepare_marjaryasana.mp3",
+      "sha256": "17623c811bea714e8693875b015532806ca152660849b334642126af76d648f5",
+      "bytes": 78048,
+      "textSha256": "6f9647acf84117a9989a9bbc2e3245045b32984640d3851fca280549cda84c33",
+      "durationSeconds": 13.008,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "prepare_paschimottanasana": {
+      "src": "prepare_paschimottanasana.mp3",
+      "sha256": "45b68300c756a3c047ebf4ba759a825235eb6b43cbed986947ae15af8a6ffc1f",
+      "bytes": 71712,
+      "textSha256": "d90d26ee53eae9e178e8a4a37a02b849b7ca549421629931904c123b2279abcc",
+      "durationSeconds": 11.952,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "prepare_savasana": {
+      "src": "prepare_savasana.mp3",
+      "sha256": "8146e179da776e37fde930ec78524e3ba8ed8e74b7ee31ebdb041e7139aeebae",
+      "bytes": 71856,
+      "textSha256": "1118e530b29a9cff7be408d3f47ac36336174d4d66f5d1fc696d998850d7e84a",
+      "durationSeconds": 11.976,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "prepare_setu-bandha": {
+      "src": "prepare_setu-bandha.mp3",
+      "sha256": "01c456016530f7f04cc40b37ede81cca81d6c7015c3c92eac8675b60b545449e",
+      "bytes": 74160,
+      "textSha256": "42bcdfe2cb02f40ebe542a47f0375b5fb2e258c5e23ad3826f84b04ca36c1b74",
+      "durationSeconds": 12.36,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "prepare_supta-matsyendrasana": {
+      "src": "prepare_supta-matsyendrasana.mp3",
+      "sha256": "3bc8db02cf69cdada837ffb9aa27c1a3e6dec612ec7c24392c03601bc03263a1",
+      "bytes": 78480,
+      "textSha256": "616d15ef24f361ac240d1704d63858a71c9520d75a862d95f9c226a35a1059a1",
+      "durationSeconds": 13.08,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "prepare_tadasana": {
+      "src": "prepare_tadasana.mp3",
+      "sha256": "d111ae1ed47ca35678abd1b01da009c00f2d4bb90fb222682fff61f557878aaf",
+      "bytes": 66960,
+      "textSha256": "db6cfd0534030f7651f23969f8ea13e6d1a94eb2da88e2849c3ed5a21291785c",
+      "durationSeconds": 11.16,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "prepare_virabhadrasana2": {
+      "src": "prepare_virabhadrasana2.mp3",
+      "sha256": "e0a711634561c815c67952e887eb289eaa8c81873cbec12f4c60ccc2a88202ae",
+      "bytes": 67392,
+      "textSha256": "bf3f2fc61415054b604027a0e6e713af6c4e4efa9fd9c58587a2aa6c169c192c",
+      "durationSeconds": 11.232,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "prepare_vrksasana": {
+      "src": "prepare_vrksasana.mp3",
+      "sha256": "ebaf4181e99643ef6b0070f20282ceefc04d3acdbddc812390aa521700814de9",
+      "bytes": 59904,
+      "textSha256": "7327bea1d0c063958e299ef5329afdef5ccf3a3454426e16d2f72e3449f114aa",
+      "durationSeconds": 9.984,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_00_easy": {
+      "src": "salutation_salutation-lune_00_easy.mp3",
+      "sha256": "c68c3f0c870a00a6863ff3ec2037a982a77d489744c6cb388368fc9f25e746d7",
+      "bytes": 60480,
+      "textSha256": "7c75685ae74a1e09fb9a6142524f006892b98400fae6cbf8f640e87e8f64d33e",
+      "durationSeconds": 10.08,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_00_full": {
+      "src": "salutation_salutation-lune_00_full.mp3",
+      "sha256": "320526417320bee3de7555a7786921488c6394df420064c00b7da69776f31076",
+      "bytes": 60480,
+      "textSha256": "7c75685ae74a1e09fb9a6142524f006892b98400fae6cbf8f640e87e8f64d33e",
+      "durationSeconds": 10.08,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_01_easy": {
+      "src": "salutation_salutation-lune_01_easy.mp3",
+      "sha256": "65f07718ef38a7d150b2173c0809791b441a41d887b2a6f8b06e24de7bacc172",
+      "bytes": 61920,
+      "textSha256": "7da51723484ff0a86d9f5e57fb3b1186dcc3119ab8d31114ee55fe3fa4a13fd7",
+      "durationSeconds": 10.32,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_01_full": {
+      "src": "salutation_salutation-lune_01_full.mp3",
+      "sha256": "6485d525334921e6a0b23fdd5faed4651f8fc92d84c61c533d925ca5816f7ae1",
+      "bytes": 61920,
+      "textSha256": "7da51723484ff0a86d9f5e57fb3b1186dcc3119ab8d31114ee55fe3fa4a13fd7",
+      "durationSeconds": 10.32,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_02_easy": {
+      "src": "salutation_salutation-lune_02_easy.mp3",
+      "sha256": "28b182e6e0db9852d36b4d0b69a944303f636c0fd10298fdf1cd42a1087c35fc",
+      "bytes": 59040,
+      "textSha256": "15f804d5acadafe12f81c29c8eaf4537ea3fd47edac6a24b4b687de6ddf1824d",
+      "durationSeconds": 9.84,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_02_full": {
+      "src": "salutation_salutation-lune_02_full.mp3",
+      "sha256": "bd9ff6d28e2d5d2b7260ea2f4a9ec723479696530d9fcf390062e0499d4e4352",
+      "bytes": 59040,
+      "textSha256": "15f804d5acadafe12f81c29c8eaf4537ea3fd47edac6a24b4b687de6ddf1824d",
+      "durationSeconds": 9.84,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_03_easy": {
+      "src": "salutation_salutation-lune_03_easy.mp3",
+      "sha256": "ea62570de75bae37c062e33171824d119aa0db869e26d6547916b5d74a9d829f",
+      "bytes": 52704,
+      "textSha256": "bb37527bc27e378baa4a90eca37eea6077bf5575d34a4b9d4403d2b7a2983905",
+      "durationSeconds": 8.784,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_03_full": {
+      "src": "salutation_salutation-lune_03_full.mp3",
+      "sha256": "5755e3bac9c08b20e5efb41b20f08c0a6aa081a888802f67a0799f04ccb82de3",
+      "bytes": 52704,
+      "textSha256": "bb37527bc27e378baa4a90eca37eea6077bf5575d34a4b9d4403d2b7a2983905",
+      "durationSeconds": 8.784,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_04_easy": {
+      "src": "salutation_salutation-lune_04_easy.mp3",
+      "sha256": "0e0f90f6865d4d7ce6c6238ba98d0d5ba08f5b7a86cb46c3115ecea65ffbee8f",
+      "bytes": 57456,
+      "textSha256": "75c09b09066058db907406a58e381e6ed8ddf22fa7fd1e8b94568c13d22657fb",
+      "durationSeconds": 9.576,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_04_full": {
+      "src": "salutation_salutation-lune_04_full.mp3",
+      "sha256": "80651ec364a05ee0f58b0056b431f970f369e2a3209405e39664f5b796064c8d",
+      "bytes": 57456,
+      "textSha256": "75c09b09066058db907406a58e381e6ed8ddf22fa7fd1e8b94568c13d22657fb",
+      "durationSeconds": 9.576,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_05_easy": {
+      "src": "salutation_salutation-lune_05_easy.mp3",
+      "sha256": "6a0123c84d4a79120a3f47230cad399bea7f8e151991b7f48fc81419de8e9401",
+      "bytes": 54432,
+      "textSha256": "08f32e5bfcb6de6fd08554dffbda4f467bf9455116ba3d01d5c8de3def258532",
+      "durationSeconds": 9.072,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_05_full": {
+      "src": "salutation_salutation-lune_05_full.mp3",
+      "sha256": "5bf5cfb220e307e64854014caf4accb0c1ad7d03d7f66c9560bab701c013d4a7",
+      "bytes": 54432,
+      "textSha256": "08f32e5bfcb6de6fd08554dffbda4f467bf9455116ba3d01d5c8de3def258532",
+      "durationSeconds": 9.072,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_06_easy": {
+      "src": "salutation_salutation-lune_06_easy.mp3",
+      "sha256": "d4a1a8fb7ddf1e1b37fc3b150a3a4fdd83931941264dbd96ead85a6115e4cd39",
+      "bytes": 51696,
+      "textSha256": "f30e6f3132750e27e115479048ae010c94644aa9053c648f0b08f5f5daf9394b",
+      "durationSeconds": 8.616,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_06_full": {
+      "src": "salutation_salutation-lune_06_full.mp3",
+      "sha256": "e938782bfa64ead266d3ac5f43cd2055f4a1edf7a9751478dd0b68e1884f2734",
+      "bytes": 51696,
+      "textSha256": "f30e6f3132750e27e115479048ae010c94644aa9053c648f0b08f5f5daf9394b",
+      "durationSeconds": 8.616,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_07_easy": {
+      "src": "salutation_salutation-lune_07_easy.mp3",
+      "sha256": "16d702cbe6c8c5c27bba4c08914a7e8df053593adab94a5ba5755466855a8c63",
+      "bytes": 63504,
+      "textSha256": "e3636ae55df9d8f201bcd937d7780f365e4b2e7ee580afef2d56b95b9e4de6dc",
+      "durationSeconds": 10.584,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_07_full": {
+      "src": "salutation_salutation-lune_07_full.mp3",
+      "sha256": "27d4abb6255af97511241c4abe4457874ce5de4141efb11cbf0641eeb9a59795",
+      "bytes": 63504,
+      "textSha256": "e3636ae55df9d8f201bcd937d7780f365e4b2e7ee580afef2d56b95b9e4de6dc",
+      "durationSeconds": 10.584,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_08_easy": {
+      "src": "salutation_salutation-lune_08_easy.mp3",
+      "sha256": "6b0ca077837546b76f6a06bd8f03eb398f6eb9322585ba9966f2ad1f0df32a1e",
+      "bytes": 58896,
+      "textSha256": "07c39d59a1d66e5945f064c857b2367545d58dcec8b1c9b8a5c36aa3df884c10",
+      "durationSeconds": 9.816,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_08_full": {
+      "src": "salutation_salutation-lune_08_full.mp3",
+      "sha256": "f39f5dee2d3f15cf57084affb447f454eb9d30338e62a3b2d67a24bb1dbe17cf",
+      "bytes": 58896,
+      "textSha256": "07c39d59a1d66e5945f064c857b2367545d58dcec8b1c9b8a5c36aa3df884c10",
+      "durationSeconds": 9.816,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_09_easy": {
+      "src": "salutation_salutation-lune_09_easy.mp3",
+      "sha256": "381e4ea268849d702aad659afbb9c080a83fbe7ebe5f14436c8b8df8bb6f1724",
+      "bytes": 55728,
+      "textSha256": "357881a1c3c5f42037ceb1e5fad4f38d15bdfa4141cdcb4508b7382fedd00e66",
+      "durationSeconds": 9.288,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_09_full": {
+      "src": "salutation_salutation-lune_09_full.mp3",
+      "sha256": "ee8212056407ec34c149a668139648391a0c1929fabb2c303d7464c4884b9eb9",
+      "bytes": 55728,
+      "textSha256": "357881a1c3c5f42037ceb1e5fad4f38d15bdfa4141cdcb4508b7382fedd00e66",
+      "durationSeconds": 9.288,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_10_easy": {
+      "src": "salutation_salutation-lune_10_easy.mp3",
+      "sha256": "61b4c7ccd8d9a361c51fb13e65f37262d81d4a4fd9c946c2783f439c7c99a726",
+      "bytes": 47808,
+      "textSha256": "6c91a7b1565bbb4d8554eeba590302af054d366eae075f7338c23861309008da",
+      "durationSeconds": 7.968,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_10_full": {
+      "src": "salutation_salutation-lune_10_full.mp3",
+      "sha256": "6e90489807540dd1dbcd11aad1a74daf89d0d4bffb972bde6e28165bb87a4ed5",
+      "bytes": 47808,
+      "textSha256": "6c91a7b1565bbb4d8554eeba590302af054d366eae075f7338c23861309008da",
+      "durationSeconds": 7.968,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_11_easy": {
+      "src": "salutation_salutation-lune_11_easy.mp3",
+      "sha256": "e04e6adec0aeabbc81391190548e6a81b105edd7d7e727531a77b7c32d715dc2",
+      "bytes": 47808,
+      "textSha256": "0e01b92148be140e18270cde6829b98eea97972a338b01f06937eee3b35a97ea",
+      "durationSeconds": 7.968,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_11_full": {
+      "src": "salutation_salutation-lune_11_full.mp3",
+      "sha256": "a1df6f2fbba02ac8a6ad3ae9cac1ba1b85cbc8b70583b29b9e478fbb3d28104d",
+      "bytes": 47808,
+      "textSha256": "0e01b92148be140e18270cde6829b98eea97972a338b01f06937eee3b35a97ea",
+      "durationSeconds": 7.968,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_12_easy": {
+      "src": "salutation_salutation-lune_12_easy.mp3",
+      "sha256": "40178891ac460ee5e00289b38a47a1ccb628fe83cf011f8cdf25ab05e03ce9e4",
+      "bytes": 43056,
+      "textSha256": "8a1ab8be8ec690205858680dc4124c05e8704ae9e3e220168f8591d0fdef28a9",
+      "durationSeconds": 7.176,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_12_full": {
+      "src": "salutation_salutation-lune_12_full.mp3",
+      "sha256": "08e693b0f50819781d92098827c7da9c8eba47a2f871d24cf03be99ef2f4a789",
+      "bytes": 43056,
+      "textSha256": "8a1ab8be8ec690205858680dc4124c05e8704ae9e3e220168f8591d0fdef28a9",
+      "durationSeconds": 7.176,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_13_easy": {
+      "src": "salutation_salutation-lune_13_easy.mp3",
+      "sha256": "ec70273562ba181d4eb810d083800f096d530895ed6adff415f3303caba95b73",
+      "bytes": 58320,
+      "textSha256": "4d77145edf9741aeb596abd2b635d72724b2977616340cb8d7e226f37bd797e6",
+      "durationSeconds": 9.72,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_13_full": {
+      "src": "salutation_salutation-lune_13_full.mp3",
+      "sha256": "3d37a2341fc707aea5ab35fe5d90b8704bd41f31438b207ad7b4e08501ae736f",
+      "bytes": 58320,
+      "textSha256": "4d77145edf9741aeb596abd2b635d72724b2977616340cb8d7e226f37bd797e6",
+      "durationSeconds": 9.72,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_14_easy": {
+      "src": "salutation_salutation-lune_14_easy.mp3",
+      "sha256": "9419f79e28587cd1288050df38f4eb0b187985395fd5d4936d01764a167ad1b8",
+      "bytes": 50112,
+      "textSha256": "114e309b360c9f7527b395a393dfc44b58fad1ba82fc57ad7901a3eb09b401c7",
+      "durationSeconds": 8.352,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_14_full": {
+      "src": "salutation_salutation-lune_14_full.mp3",
+      "sha256": "6c20dbc383f3c9e2b70ab724b86de6b6b3cc19d661bfcaaf1b1c7e2df7e827cb",
+      "bytes": 50112,
+      "textSha256": "114e309b360c9f7527b395a393dfc44b58fad1ba82fc57ad7901a3eb09b401c7",
+      "durationSeconds": 8.352,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_15_easy": {
+      "src": "salutation_salutation-lune_15_easy.mp3",
+      "sha256": "e09931470af1330091b75104e0131069d1bf5705b662b5956f7b3d781047cd59",
+      "bytes": 65808,
+      "textSha256": "2ef34ad00c4c894a169f26e1000dda1daf6aa9b399f00f45dce6089aa275f160",
+      "durationSeconds": 10.968,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_15_full": {
+      "src": "salutation_salutation-lune_15_full.mp3",
+      "sha256": "68553b0f171b30ece8bddacf5dbd7907869cf16d541cefd69e09a4cdaf1741fe",
+      "bytes": 65952,
+      "textSha256": "2ef34ad00c4c894a169f26e1000dda1daf6aa9b399f00f45dce6089aa275f160",
+      "durationSeconds": 10.992,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_16_easy": {
+      "src": "salutation_salutation-lune_16_easy.mp3",
+      "sha256": "bb8d6a252a2a866203693508df84c34f26ddbf02dc255e099e5e751175f899b9",
+      "bytes": 66096,
+      "textSha256": "af9ed33a2d87e1f0225af6be6c09af5dc69551f4fd6d9c8dc7da7cbfb7377312",
+      "durationSeconds": 11.016,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_16_full": {
+      "src": "salutation_salutation-lune_16_full.mp3",
+      "sha256": "38abc8287e095d8da755755fa3e866a602219ffabec5a2e7dffc6d72911913c8",
+      "bytes": 66096,
+      "textSha256": "af9ed33a2d87e1f0225af6be6c09af5dc69551f4fd6d9c8dc7da7cbfb7377312",
+      "durationSeconds": 11.016,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_17_easy": {
+      "src": "salutation_salutation-lune_17_easy.mp3",
+      "sha256": "f17dfcb3ac3d3aab663d810da12f71814166211fe4d40d7a98e4626e9f9720c9",
+      "bytes": 55728,
+      "textSha256": "c894e0e2877f0dc15e5685c10e32bc7742ea293ae8cf6269890d8cb2e5fc9141",
+      "durationSeconds": 9.288,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-lune_17_full": {
+      "src": "salutation_salutation-lune_17_full.mp3",
+      "sha256": "c1b09f47775720e280533c6d9d7a2a195e6630ceec9c14b563df6aa3f4b40ba6",
+      "bytes": 55728,
+      "textSha256": "c894e0e2877f0dc15e5685c10e32bc7742ea293ae8cf6269890d8cb2e5fc9141",
+      "durationSeconds": 9.288,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_00_easy": {
+      "src": "salutation_salutation-soleil_00_easy.mp3",
+      "sha256": "f95f178849d3676c3d14267a93ee6fe39af1d99b667e133462f1f3df7f5403ae",
+      "bytes": 61776,
+      "textSha256": "0754a48a3ee9f2f9031d1e12d80fe05defe90bcb349bc9d73ca9e2a06df9f768",
+      "durationSeconds": 10.296,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_00_full": {
+      "src": "salutation_salutation-soleil_00_full.mp3",
+      "sha256": "d034bacd37870e5aed2b302e3aa11e2b627c433c5c4c0237ede29e99d170cab8",
+      "bytes": 61776,
+      "textSha256": "0754a48a3ee9f2f9031d1e12d80fe05defe90bcb349bc9d73ca9e2a06df9f768",
+      "durationSeconds": 10.296,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_01_easy": {
+      "src": "salutation_salutation-soleil_01_easy.mp3",
+      "sha256": "93b5f478b604a007062ff83e08934506a39a7bbb6d1e4924c47ef6822a7e8ac0",
+      "bytes": 55152,
+      "textSha256": "3d145bdefc3cc29af24ba94781145cba40dc44cd70912a4942c601f4225700c0",
+      "durationSeconds": 9.192,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_01_full": {
+      "src": "salutation_salutation-soleil_01_full.mp3",
+      "sha256": "a9019d468963d29193f0174ee9ddc8a50e025e50a1ebda8c543c0e02dab0d7d6",
+      "bytes": 55152,
+      "textSha256": "3d145bdefc3cc29af24ba94781145cba40dc44cd70912a4942c601f4225700c0",
+      "durationSeconds": 9.192,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_02_easy": {
+      "src": "salutation_salutation-soleil_02_easy.mp3",
+      "sha256": "eed20b2de3dd7f131977674563a6a6c3e120a4adf770c2f3075ebfb8f69ae666",
+      "bytes": 56304,
+      "textSha256": "db4ef8cffabb84edfce857294536bf4a1753f8aff6d68e97bb89eb2bab6f694a",
+      "durationSeconds": 9.384,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_02_full": {
+      "src": "salutation_salutation-soleil_02_full.mp3",
+      "sha256": "f291dd42f3bd2718a6d3ad85ab7b45ad8555e94552c145492734fbd77fb9c75c",
+      "bytes": 56304,
+      "textSha256": "db4ef8cffabb84edfce857294536bf4a1753f8aff6d68e97bb89eb2bab6f694a",
+      "durationSeconds": 9.384,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_03_easy": {
+      "src": "salutation_salutation-soleil_03_easy.mp3",
+      "sha256": "38032e965305b41dd7d4e4c70cb8fee0b237083c83a2953e4094235fceeb7b02",
+      "bytes": 65808,
+      "textSha256": "5a3149b8a8ab14d90ac28254710057981471fffb665e97c092d87455ece7cc2c",
+      "durationSeconds": 10.968,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_03_full": {
+      "src": "salutation_salutation-soleil_03_full.mp3",
+      "sha256": "04d2014eba5723e5ee8f35d70569dd414e2521e7d34865d51d53b7d8d48ec2ef",
+      "bytes": 65808,
+      "textSha256": "5a3149b8a8ab14d90ac28254710057981471fffb665e97c092d87455ece7cc2c",
+      "durationSeconds": 10.968,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_04_easy": {
+      "src": "salutation_salutation-soleil_04_easy.mp3",
+      "sha256": "773ddc3630981ca0d321a5cac21bf5f9c15863722d365462a87f2fabb183573a",
+      "bytes": 50256,
+      "textSha256": "6abc4d0fe25382948cbda392b6f1014ae1945e46eb3e88c0aac8d84ba6770c6f",
+      "durationSeconds": 8.376,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_04_full": {
+      "src": "salutation_salutation-soleil_04_full.mp3",
+      "sha256": "d2dfd7537d72ebc415ea55c7fd79de64e9fddf933bbf7ba33df0575fdbdfbe3c",
+      "bytes": 50256,
+      "textSha256": "6abc4d0fe25382948cbda392b6f1014ae1945e46eb3e88c0aac8d84ba6770c6f",
+      "durationSeconds": 8.376,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_05_easy": {
+      "src": "salutation_salutation-soleil_05_easy.mp3",
+      "sha256": "9724c24d72ab3799e4c31c4f4e50c0f7c10183da8e2d9dc75a442dc41d72469c",
+      "bytes": 68112,
+      "textSha256": "5012770e92553272ee9b4db4b2eab19b181cc3c0f2cfefecfd3fc2732fe4d504",
+      "durationSeconds": 11.352,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_05_full": {
+      "src": "salutation_salutation-soleil_05_full.mp3",
+      "sha256": "6227216d713ea700149b455f27f11d93b07c05cd4e161b23596e1eea140ed9cf",
+      "bytes": 66672,
+      "textSha256": "5bc2e18cf4cb9dd27b40120937a542fcfffcc287f9ed1f6b2cbcc3d305afa2aa",
+      "durationSeconds": 11.112,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_06_easy": {
+      "src": "salutation_salutation-soleil_06_easy.mp3",
+      "sha256": "65855cadeefb4c0359be914809bb091e3848f97e65d26abc84e05436908848cd",
+      "bytes": 70128,
+      "textSha256": "847b49d7045b482d62cff71644b7a473a9399c250dbdba74538049bd33ea5cf5",
+      "durationSeconds": 11.688,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_06_full": {
+      "src": "salutation_salutation-soleil_06_full.mp3",
+      "sha256": "044709e1baf8c59438945d90a9c9d7e46b832c791d888e4472a280554bbc8ffa",
+      "bytes": 68688,
+      "textSha256": "cbe181756ab0daca8bdd350777b96d8546d30db1e5c9da5d72b10d395fe9162d",
+      "durationSeconds": 11.448,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_07_easy": {
+      "src": "salutation_salutation-soleil_07_easy.mp3",
+      "sha256": "d90777689a5a2137215448cb8c8dc187d4accf3cac98c4c0bae12fcc9d22170b",
+      "bytes": 71424,
+      "textSha256": "42e82738421ad71e887deb3c14aa4e9ce6fdbb0bcd5e300b6dbf082dfe1a6eaa",
+      "durationSeconds": 11.904,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_07_full": {
+      "src": "salutation_salutation-soleil_07_full.mp3",
+      "sha256": "41675127292377bc29ece002478eb6079462f148b6c320a2f9cca97eb81447a0",
+      "bytes": 71424,
+      "textSha256": "42e82738421ad71e887deb3c14aa4e9ce6fdbb0bcd5e300b6dbf082dfe1a6eaa",
+      "durationSeconds": 11.904,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_08_easy": {
+      "src": "salutation_salutation-soleil_08_easy.mp3",
+      "sha256": "c3c8bdd5e1cf6934d95c466acb098627d67f83726e9fa3d3f0b86d52770fb8ed",
+      "bytes": 55440,
+      "textSha256": "1e9bebeb97ba22345450d7a8a71abc61aa6990475399c6b54bf1d35cdff6b7eb",
+      "durationSeconds": 9.24,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_08_full": {
+      "src": "salutation_salutation-soleil_08_full.mp3",
+      "sha256": "9b51181105a06038761cffec12cf8dc92eec476ed2e9ce453e79366cf851cd92",
+      "bytes": 55440,
+      "textSha256": "1e9bebeb97ba22345450d7a8a71abc61aa6990475399c6b54bf1d35cdff6b7eb",
+      "durationSeconds": 9.24,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_09_easy": {
+      "src": "salutation_salutation-soleil_09_easy.mp3",
+      "sha256": "4c51979937c93384819fcf0e9607969658a4fa31abeb59a2ea68d2c6c7087d69",
+      "bytes": 56016,
+      "textSha256": "c69e781b6c4b1abbe1f432edf87992da9824375cc588d81c26e336eda6869b69",
+      "durationSeconds": 9.336,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_09_full": {
+      "src": "salutation_salutation-soleil_09_full.mp3",
+      "sha256": "950116744cd7560dfb9aefb1605ba3a735f7d2c3104be6b872640f16b6188ac2",
+      "bytes": 56016,
+      "textSha256": "c69e781b6c4b1abbe1f432edf87992da9824375cc588d81c26e336eda6869b69",
+      "durationSeconds": 9.336,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_10_easy": {
+      "src": "salutation_salutation-soleil_10_easy.mp3",
+      "sha256": "3f9c985bd29e7a183ef7c9c8dd93d8837288733eb0a708c69183704732f5dbef",
+      "bytes": 56880,
+      "textSha256": "275b6ae9ca232263f99a10934b540fbf66cf18bfa6fdd716fa8be73af2411867",
+      "durationSeconds": 9.48,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_10_full": {
+      "src": "salutation_salutation-soleil_10_full.mp3",
+      "sha256": "a023db2fadbaf24fbabd709c13b87f44d260b3ef135b97585cc29904e3a30560",
+      "bytes": 56880,
+      "textSha256": "275b6ae9ca232263f99a10934b540fbf66cf18bfa6fdd716fa8be73af2411867",
+      "durationSeconds": 9.48,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_11_easy": {
+      "src": "salutation_salutation-soleil_11_easy.mp3",
+      "sha256": "64b772c9b4e04993684684ac4d63d97c8ad0a4ee6656ab962175c73c9d690b22",
+      "bytes": 52128,
+      "textSha256": "0467891ad2795aa3543ea65f541d09b2d838c1130f820a2b3237625ff087722a",
+      "durationSeconds": 8.688,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_salutation-soleil_11_full": {
+      "src": "salutation_salutation-soleil_11_full.mp3",
+      "sha256": "9f4dfb9572039b4cb5d73c1ae5b6b67fdb1ed1fc2103d75740eac347d23f11d4",
+      "bytes": 52128,
+      "textSha256": "0467891ad2795aa3543ea65f541d09b2d838c1130f820a2b3237625ff087722a",
+      "durationSeconds": 8.688,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_adho-mukha_anjaneyasana_easy": {
+      "src": "transition_adho-mukha_anjaneyasana_easy.mp3",
+      "sha256": "14cf2a59fda8171088d2e2f92d5898e4c681f9f50e616e20d69af074824fdc81",
+      "bytes": 105696,
+      "textSha256": "6db713254ce75b4f60565eb912893dfe61b4af7c49f14c3b6c329cec9834a086",
+      "durationSeconds": 17.616,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_adho-mukha_anjaneyasana_full": {
+      "src": "transition_adho-mukha_anjaneyasana_full.mp3",
+      "sha256": "c831fb13458eed9c5e2b5da515224df83a7373fdfc670d9df8aee65f42f0fcf6",
+      "bytes": 95472,
+      "textSha256": "f3c0884be091e1eed85a530f1d36d365b6d4659d4a2072333c93613f62c88e77",
+      "durationSeconds": 15.912,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_anjaneyasana_balasana_easy": {
+      "src": "transition_anjaneyasana_balasana_easy.mp3",
+      "sha256": "a3e50927fdd608b22d33e6e35c75a6c7a20599d54d8d0e29be2e25b764846b30",
+      "bytes": 60624,
+      "textSha256": "5400e0962b9aabdf6aecf039cfb27c3ea62c1106d6df16ba2b2d211f82d9952a",
+      "durationSeconds": 10.104,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_anjaneyasana_balasana_full": {
+      "src": "transition_anjaneyasana_balasana_full.mp3",
+      "sha256": "780266f5fdcebb51bb2a6cfe1215acdd950f82e3996ee79f02c6cfdb3177ed2c",
+      "bytes": 52848,
+      "textSha256": "c421041f1b2c9df16d5cd0e3c26ec95774fcacfd813546125b3b199b9d7d60e4",
+      "durationSeconds": 8.808,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_anjaneyasana_virabhadrasana2_easy": {
+      "src": "transition_anjaneyasana_virabhadrasana2_easy.mp3",
+      "sha256": "205d62e9a4c1c2c2e9cad75bc6eda70897705afc092b3bba6ecb08faec902c4d",
+      "bytes": 81792,
+      "textSha256": "0056f16163e817565770e7afa76f83683e8a409bcac6a1545d0645172906ff32",
+      "durationSeconds": 13.632,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_anjaneyasana_virabhadrasana2_full": {
+      "src": "transition_anjaneyasana_virabhadrasana2_full.mp3",
+      "sha256": "144a863d042187648652d7c90e5ca2532e4baccca4bc59462fd53f563f0fb313",
+      "bytes": 62064,
+      "textSha256": "d7562d8f0c46436765413806b1e21b0584b3719df61b5cea13a049a73269e951",
+      "durationSeconds": 10.344,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_baddha-konasana_paschimottanasana_easy": {
+      "src": "transition_baddha-konasana_paschimottanasana_easy.mp3",
+      "sha256": "a280de2ad75077266a3b3faebfd0cc9b1544f7f915bd01da2578077a8a94e5d7",
+      "bytes": 70848,
+      "textSha256": "e43c7a7289f5c178e5b2f71162b710af3ebfa30d84f4a6bbd378009efb6b49b9",
+      "durationSeconds": 11.808,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_baddha-konasana_paschimottanasana_full": {
+      "src": "transition_baddha-konasana_paschimottanasana_full.mp3",
+      "sha256": "82dc34b72a30cd750c2deb37e03ec193a8887b37ea68ca824f11f6f04fb1724f",
+      "bytes": 59040,
+      "textSha256": "230f453337194eb0690db87e99d612c4190625840966bf8a75cc53af9f273e8d",
+      "durationSeconds": 9.84,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_baddha-konasana_supta-matsyendrasana_easy": {
+      "src": "transition_baddha-konasana_supta-matsyendrasana_easy.mp3",
+      "sha256": "8f41192cdb93a2be3bb52e873a167ac7fe2a1534a708aa70185434f04c7c07a3",
+      "bytes": 86400,
+      "textSha256": "36ff07ec875b08a9d28b877a0c2890a724aedd8ed09858199592c86fba47b0d9",
+      "durationSeconds": 14.4,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_baddha-konasana_supta-matsyendrasana_full": {
+      "src": "transition_baddha-konasana_supta-matsyendrasana_full.mp3",
+      "sha256": "896a5b410e34e0644d9f24fa1324a03b030687e89ea1144db7446a5467f11097",
+      "bytes": 71856,
+      "textSha256": "7f99609b078150cda3d397467d4f879687d805ab3e912cd3f49c5804812c5fa1",
+      "durationSeconds": 11.976,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_balasana_baddha-konasana_easy": {
+      "src": "transition_balasana_baddha-konasana_easy.mp3",
+      "sha256": "09ad50651acd37c3a35c4ae8b2345470b51d4722be15c05f4c6169a0c1316b46",
+      "bytes": 75456,
+      "textSha256": "5a63f953245ad0221b517c7ce03b8dc6593261ff1a3050cdd8c3c9ba38124dfa",
+      "durationSeconds": 12.576,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_balasana_baddha-konasana_full": {
+      "src": "transition_balasana_baddha-konasana_full.mp3",
+      "sha256": "5a34cfe27e0b673aaa8c76dc3e76d0fee538565fdce9c156bc709ddd0dedcd3d",
+      "bytes": 50688,
+      "textSha256": "57cfcbb6cb9c216e8552b1485577c7edff6f62ac86b5f8668fc8f9bd83d2eb17",
+      "durationSeconds": 8.448,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_balasana_savasana_easy": {
+      "src": "transition_balasana_savasana_easy.mp3",
+      "sha256": "0cd086b8cb26caa0f4db38d67c9a0f4c430b45d3127705fc49ab4199c9d11f4b",
+      "bytes": 75312,
+      "textSha256": "3f7b81dc7dadafe3687adfa392b9952ac74a36758449316c1f04d3afa694e805",
+      "durationSeconds": 12.552,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_balasana_savasana_full": {
+      "src": "transition_balasana_savasana_full.mp3",
+      "sha256": "436ef93d5bbcc0f29be9f7805a9e696c029aff5383302f87a9a1b0e0400b5fb5",
+      "bytes": 53712,
+      "textSha256": "f4a67775d19bc2ce244f0d12d1e9783111ce3e936bb39e336288af88c7b9847b",
+      "durationSeconds": 8.952,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_bhujangasana_balasana_easy": {
+      "src": "transition_bhujangasana_balasana_easy.mp3",
+      "sha256": "74068f435afd1c0c0659168c4f6a1fa157183cdea40c3f14f7cb759b31e6605f",
+      "bytes": 63504,
+      "textSha256": "15cb1e6841e5689eaf2a387a71ac91a798a7f0c311d08f1987b5097bfc28dee1",
+      "durationSeconds": 10.584,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_bhujangasana_balasana_full": {
+      "src": "transition_bhujangasana_balasana_full.mp3",
+      "sha256": "c4b6e62ee0370ba01704d37e20577bb3534643a5b5349cb5b6547aa7fd8fe1c3",
+      "bytes": 51408,
+      "textSha256": "c7a330b135eff9c65736afdf81bb08ff77401182128b82a737d698418423c676",
+      "durationSeconds": 8.568,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_marjaryasana_anjaneyasana_easy": {
+      "src": "transition_marjaryasana_anjaneyasana_easy.mp3",
+      "sha256": "91d77e7fb80136a83924625e355b8274766a19a1c7f9b73474d07ac9146cd215",
+      "bytes": 68256,
+      "textSha256": "fd117105869d16f2e8524bc9686b48c4c1a2fe809aa80267f70adba6987d0ff4",
+      "durationSeconds": 11.376,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_marjaryasana_anjaneyasana_full": {
+      "src": "transition_marjaryasana_anjaneyasana_full.mp3",
+      "sha256": "297838db8a2960aa09f7b37379396dd3f4ada5cf497022b4402dbff62e6ed5c2",
+      "bytes": 57312,
+      "textSha256": "889246a9ce922a8059ee61492721ad08bfbb807702d8aed4f718b00fed144f11",
+      "durationSeconds": 9.552,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_marjaryasana_baddha-konasana_easy": {
+      "src": "transition_marjaryasana_baddha-konasana_easy.mp3",
+      "sha256": "28e891cdb7891b925e142facf2354103b09732b182c534efd4733a9e7d390a0c",
+      "bytes": 75888,
+      "textSha256": "c5b6ad57a3e973e457e5d9724238024800ac3b7d417d7813593a44be81e106de",
+      "durationSeconds": 12.648,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_marjaryasana_baddha-konasana_full": {
+      "src": "transition_marjaryasana_baddha-konasana_full.mp3",
+      "sha256": "3abc8688fc14e06868f4a43bca12ff1bd37101c199411d5ed1bde487fbf024e1",
+      "bytes": 54720,
+      "textSha256": "0445fda2cfb537f9253ad9755e922a0110490e8c5919e0b16e2620aa688b430e",
+      "durationSeconds": 9.12,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_marjaryasana_balasana_easy": {
+      "src": "transition_marjaryasana_balasana_easy.mp3",
+      "sha256": "aa31c8177e81e1d7e13bfa263d5508029ae9543a008854d16ec2b007349afe48",
+      "bytes": 58320,
+      "textSha256": "6aa5ad6f9b4f457762a9f215fb10ae49c1287d6d501a8ee91d1e7b31caeadc9e",
+      "durationSeconds": 9.72,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_marjaryasana_balasana_full": {
+      "src": "transition_marjaryasana_balasana_full.mp3",
+      "sha256": "13116c300472354c6a6dc1f89f8c2993a5c142e1d3872a2b38b1a72e6d033691",
+      "bytes": 49536,
+      "textSha256": "644680f2d1b09fc70d6b4bd25e739f1290cf52dedfcf1cb60baaa6b6e8090011",
+      "durationSeconds": 8.256,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_paschimottanasana_supta-matsyendrasana_easy": {
+      "src": "transition_paschimottanasana_supta-matsyendrasana_easy.mp3",
+      "sha256": "82410ecf993f7ef51f41f1461181eddc35ceaa51d0540ba1615700b919321f75",
+      "bytes": 86688,
+      "textSha256": "7b5c187ff404507f853c969e43422f13d213bf726b02c6bcbb6fc1cf6c27a3b4",
+      "durationSeconds": 14.448,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_paschimottanasana_supta-matsyendrasana_full": {
+      "src": "transition_paschimottanasana_supta-matsyendrasana_full.mp3",
+      "sha256": "c766c7fb503cb3041e0077f9fef642d7a05fc2f5a295c7c2ee8ad79744802b35",
+      "bytes": 70704,
+      "textSha256": "d8aa3bc2d30673d1f3e1e5b3fb6864fd0859a89b530779494c0e1473ec94303e",
+      "durationSeconds": 11.784,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_supta-matsyendrasana_savasana_easy": {
+      "src": "transition_supta-matsyendrasana_savasana_easy.mp3",
+      "sha256": "b3ed5c8c80c4c8f16f1150d0afa02756433f21c41df6352c1fff423bd688a4eb",
+      "bytes": 76608,
+      "textSha256": "98f04a8f1ea2c3a3a480b7e3a7c3f7745b7b5745fd9dcd1587bfbe26e56816f1",
+      "durationSeconds": 12.768,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_supta-matsyendrasana_savasana_full": {
+      "src": "transition_supta-matsyendrasana_savasana_full.mp3",
+      "sha256": "998e62b38cbd6026442009912335e8ebcd58bf75d9932da202766b18e2369f86",
+      "bytes": 53568,
+      "textSha256": "2bf0cf476519ff38ef6bd586d6249f9892c4230d85167bc3b3f672b0edc44a65",
+      "durationSeconds": 8.928,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_tadasana_adho-mukha_easy": {
+      "src": "transition_tadasana_adho-mukha_easy.mp3",
+      "sha256": "480c346dfba7227b6e2991c95dc51808e8690d251af8bcf7cdb89c3b66e5ffdc",
+      "bytes": 92016,
+      "textSha256": "3691d109ed815e50326ffaa6b82a146086a5be85b17d22f3793098e3eeab2981",
+      "durationSeconds": 15.336,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_tadasana_adho-mukha_full": {
+      "src": "transition_tadasana_adho-mukha_full.mp3",
+      "sha256": "49348415a0849a2fc996f4461e378d1122c3297b246ab8d56eb403e6310af299",
+      "bytes": 73728,
+      "textSha256": "32db4a0d488b3d13e4503e1a24d673a537cc807a1892b0311250c88bc33946f5",
+      "durationSeconds": 12.288,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_tadasana_marjaryasana_easy": {
+      "src": "transition_tadasana_marjaryasana_easy.mp3",
+      "sha256": "a128f29386dab6003310674a392d43617ee4289db345b7ec78805c8df0de29ff",
+      "bytes": 69696,
+      "textSha256": "8c146dea71d504f0a060c69c6e44d843426440cf9a836e4af4689c2944c366e5",
+      "durationSeconds": 11.616,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_tadasana_marjaryasana_full": {
+      "src": "transition_tadasana_marjaryasana_full.mp3",
+      "sha256": "503fe20fb5ca35b98297e6c444453a4aa082ce03ca0c0d1ac1a6d2cdd770e804",
+      "bytes": 67824,
+      "textSha256": "e3834db3bd2b80d0458bd493c919e75b4d32dbc709b7ffde778b81ee24e668de",
+      "durationSeconds": 11.304,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_tadasana_vrksasana_easy": {
+      "src": "transition_tadasana_vrksasana_easy.mp3",
+      "sha256": "e6ca4f47166176db10ca25a1e73c21f285145eea6ec85b40ad65280bacc1d26c",
+      "bytes": 62928,
+      "textSha256": "e90fc4075de72d96de17cd5f7f5b432ccfe7acbb14f5410b11343425ff9e3a83",
+      "durationSeconds": 10.488,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_tadasana_vrksasana_full": {
+      "src": "transition_tadasana_vrksasana_full.mp3",
+      "sha256": "1d42ad1bddd19367c5a034c529be4cbbc6b9f597309371d2b3e7310f81d48eb1",
+      "bytes": 56304,
+      "textSha256": "3cc0170c1c40e747629954024444973362c02359c823dd964136925df5023b49",
+      "durationSeconds": 9.384,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_virabhadrasana2_balasana_easy": {
+      "src": "transition_virabhadrasana2_balasana_easy.mp3",
+      "sha256": "0689e2431f182f6a771a14aedd5f707fbfae96a3ab1814b40df5456de9641476",
+      "bytes": 67248,
+      "textSha256": "5ce949c7525f635cfb047abd7307695845ddcd24699ffb9201d4757dc50347db",
+      "durationSeconds": 11.208,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_virabhadrasana2_balasana_full": {
+      "src": "transition_virabhadrasana2_balasana_full.mp3",
+      "sha256": "8be68a79746387993701fc08f405ffae75e16035ed229b19e5d575f38b5792d1",
+      "bytes": 55872,
+      "textSha256": "5fcff00c7cdc49667b4f24aedfbb4644d404f744f49c554bc538ff7bbba55ed9",
+      "durationSeconds": 9.312,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_virabhadrasana2_bhujangasana_easy": {
+      "src": "transition_virabhadrasana2_bhujangasana_easy.mp3",
+      "sha256": "a193703509a9dcfd07fb7696adc56508085a34398b48b8884e860e660de98058",
+      "bytes": 62208,
+      "textSha256": "6c8dcc78da89d1143a66f31e1ab0abdb63178020812b84dadee9751392b5b609",
+      "durationSeconds": 10.368,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_virabhadrasana2_bhujangasana_full": {
+      "src": "transition_virabhadrasana2_bhujangasana_full.mp3",
+      "sha256": "495beafe9d86361d723f2610ec236be584d49ddab2da57531b880e798735182a",
+      "bytes": 57456,
+      "textSha256": "1f5915d24b9dd4a037573ec9cd4bdf8edf8501f19018dd4afc2fe07a418ed619",
+      "durationSeconds": 9.576,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_vrksasana_virabhadrasana2_easy": {
+      "src": "transition_vrksasana_virabhadrasana2_easy.mp3",
+      "sha256": "0b24423fc5d6d5b5a5e05568bf93b5981a31cfa1dba7e2d9ccdc160a9a8fd015",
+      "bytes": 74448,
+      "textSha256": "6a4833cd42a004d7a9fbbac30916de67213c27f058eec28be4e940dd1ac679ee",
+      "durationSeconds": 12.408,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "transition_vrksasana_virabhadrasana2_full": {
+      "src": "transition_vrksasana_virabhadrasana2_full.mp3",
+      "sha256": "eccf5994a709fa6fa8e99a5c6aefa32b81ac5c98b8e2a4f130cfbb7128cdd8ee",
+      "bytes": 60624,
+      "textSha256": "7c2aafa3326869a1a5549e47855b0a861168132865421f22f8d5f3a9454b71ce",
+      "durationSeconds": 10.104,
+      "kind": "yoga",
+      "rate": "-22%"
+    }
+  }
+}
