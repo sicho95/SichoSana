@@ -10,13 +10,13 @@ def verify():
     mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod)
     data=ROOT/'static/data'
     expected={k:(t,kind) for k,t,kind in mod.clips(*(load(data/f) for f in ('meditations.json','yoga.json','pose-guidance.json','salutations.json','transitions.json')))}
-    folder=ROOT/'static/voice/vivienne-fr-v10'
+    folder=ROOT/'static/voice/vivienne-fr-v11'
     m=load(folder/'manifest.json')
-    assert m['packId']=='vivienne-fr-v10' and m['voiceId']==mod.VOICE and m['locale']=='fr-FR'
+    assert m['packId']=='vivienne-fr-v11' and m['voiceId']==mod.VOICE and m['locale']=='fr-FR'
     assert m['rateYoga']==mod.RATE_YOGA and m['rateMeditation']==mod.RATE_MEDITATION
     assert set(expected)==set(m['files'])
     assert {p.stem for p in folder.glob('*.mp3')}==set(expected)
-    assert m['rateYoga']==m['rateMeditation']
+    assert int(m['rateMeditation'].rstrip('%')) < int(m['rateYoga'].rstrip('%'))
     for key,(text,kind) in expected.items():
         item=m['files'][key]
         assert item['src']==key+'.mp3' and item['kind']==kind and item['textSha256']==sha(text.encode()),key
@@ -29,7 +29,7 @@ def verify():
     prior=load(ROOT/'static/voice/vivienne-fr-v9/manifest.json')['files']
     for key,item in m['files'].items():
         old=prior.get(key)
-        if old and item['textSha256']==old['textSha256']:
+        if old and item['textSha256']==old['textSha256'] and item['rate']==old['rate']:
             assert item['sha256']==old['sha256'],key
         if key.startswith('kid_'):
             assert old and item['sha256']==old['sha256'],key
@@ -41,12 +41,12 @@ def verify():
     for s in catalog['sessions']:
         for level,items in s['scripts'].items():
             assert sum(i['seconds'] for i in items)==s['minutes']*60,(s['id'],level)
-            assert all(i['seconds']<=catalog['guideIntervals'][level] for i in items)
+            assert all(i['seconds']<=s.get('guideIntervals',catalog['guideIntervals'])[level] for i in items)
             assert all(m['files'][i['clip']]['durationSeconds']<=i['seconds']-1 for i in items),(s['id'],level)
     for p in catalog['kids']['poses']:
         assert m['files']['kid_'+p['id']]['durationSeconds']<20,p['id']
         assert m['files']['kid_hold_'+p['id']]['durationSeconds']<30,p['id']
     for route in catalog['kids']['routes']:
         assert m['files']['kid_transition_'+route.replace('>','_')]['durationSeconds']<20,route
-    print('VOICE_V10_OK',len(expected),'clips, identité, textes et empreintes')
+    print('VOICE_V11_OK',len(expected),'clips, identité, textes et empreintes')
 if __name__=='__main__':verify()

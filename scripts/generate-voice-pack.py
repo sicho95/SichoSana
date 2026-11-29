@@ -10,7 +10,7 @@ import subprocess
 from pathlib import Path
 
 VOICE = "fr-FR-VivienneMultilingualNeural"
-RATE_YOGA, RATE_MEDITATION, PITCH, VOLUME = "-22%", "-22%", "-1Hz", "+0%"
+RATE_YOGA, RATE_MEDITATION, PITCH, VOLUME = "-22%", "-32%", "-1Hz", "+0%"
 
 def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
@@ -102,7 +102,7 @@ def clips(catalog, yoga, guidance, salutations, transitions):
 async def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--catalog", type=Path, default=Path("static/data/meditations.json"))
-    parser.add_argument("--out", type=Path, default=Path("static/voice/vivienne-fr-v10"))
+    parser.add_argument("--out", type=Path, default=Path("static/voice/vivienne-fr-v11"))
     parser.add_argument("--yoga", type=Path, default=Path("static/data/yoga.json"))
     parser.add_argument("--guidance", type=Path, default=Path("static/data/pose-guidance.json"))
     parser.add_argument("--salutations", type=Path, default=Path("static/data/salutations.json"))

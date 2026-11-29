@@ -3,7 +3,7 @@
 'use strict';
 import * as Accounts from './auth.js';
 const $ = (s) => document.querySelector(s);
-const APP_VERSION='2.3.2', UI_BUILD='20261129-r5';
+const APP_VERSION='2.3.2', UI_BUILD='20261129-r6';
 let serverVersion=null, serverBuild=null, versionChecked=false;
 function versionPanel(){return '<section class="card version-panel"><h2>À propos de SichoSana</h2><p id="ui-version">Application : '+APP_VERSION+' · '+UI_BUILD+'</p><p id="server-version">Serveur : '+escapeHTML((serverVersion?(serverVersion+(serverBuild?' · '+serverBuild:'')):(versionChecked?'indisponible':'vérification…')))+'</p>'+(serverVersion&&(serverVersion!==APP_VERSION||(serverBuild&&serverBuild!==UI_BUILD))?'<p class="attention">Versions différentes. Actualise l’application avant de poursuivre.</p>':'')+'<button class="secondary" data-action="check-version">Vérifier la version</button></section>';}
 async function checkVersion(){try{const r=await fetch('/api/health',{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();serverVersion=typeof d.version==='string'?d.version:null;serverBuild=typeof d.build==='string'?d.build:null;}catch(_){serverVersion=null;}versionChecked=true;if(!session&&(page==='profile'||page==='admin')&&Accounts.loggedIn()&&!Accounts.mustChangePassword())render();}
@@ -87,6 +87,7 @@ function compatibleImage(src,alt='',classes='',attributes=''){
  return '<img class="'+escapeHTML(classes)+'" src="'+escapeHTML(src)+'" alt="'+escapeHTML(alt)+'"'+(match?' data-fallback="'+escapeHTML(standard)+'"':'')+' data-compatible-image="1" '+attributes+'>';
 }
 function coverMarkup(id,kind='yoga'){
+ if(kind==='med')id=meditations.sessions.find(m=>m.id===id)?.coverTheme||id;
  const r=kind==='yoga'&&(yoga.sequences||[]).find(x=>x.id===id);
  if(r){
   const photo=poseMedia.photos?.find(p=>p.id===r.coverPose);
@@ -270,7 +271,7 @@ function meditationPage(){
  return heading('Ralentir','Méditation','Silence, présence et paroles à la juste mesure.')+
  '<div class="card meditation-intro"><div><div class="eyebrow">Un accompagnement à ton rythme</div><h3>Une voix apaisante, et des silences pour respirer</h3><p>Prends le temps d’écouter, de ressentir ou de savourer les pauses. L’accompagnement reste disponible sans réseau après téléchargement.</p></div><button class="secondary" data-action="cache-voice">Rendre les séances disponibles hors ligne</button><small id="voice-status">'+escapeHTML(voiceStatus)+'</small></div>'+
  '<div class="section-heading"><h2>Intensité du guidage</h2></div>'+
- '<div class="segment meditation-levels sliding-segment" role="group" aria-label="Intensité du guidage" style="--count:3;--index:'+['discrete','equilibree','enveloppante'].indexOf(profile().meditationStyle)+'">'+[['discrete','Discrète'],['equilibree','Équilibrée'],['enveloppante','Enveloppante']].map(([id,t])=>'<button data-action="med-level" data-value="'+id+'" aria-pressed="'+(profile().meditationStyle===id)+'">'+t+'</button>').join('')+'</div><p class="muted">Discrète : un repère toutes les 50 s au plus · Équilibrée : toutes les 30 s · Enveloppante : toutes les 20 s. Même voix que le yoga.</p>'+
+ '<div class="segment meditation-levels sliding-segment" role="group" aria-label="Intensité du guidage" style="--count:3;--index:'+['discrete','equilibree','enveloppante'].indexOf(profile().meditationStyle)+'">'+[['discrete','Discrète'],['equilibree','Équilibrée'],['enveloppante','Enveloppante']].map(([id,t])=>'<button data-action="med-level" data-value="'+id+'" aria-pressed="'+(profile().meditationStyle===id)+'">'+t+'</button>').join('')+'</div><p class="muted">Discrète : davantage de silence · Équilibrée : une présence régulière · Enveloppante : un guidage plus présent. Les pauses s’adaptent à chaque séance. Même voix que le yoga, plus lente.</p>'+
  meditationCollections()+'<div class="section-heading"><h2>Choisir un moment</h2></div>'+pills(opts,meditationFilter,'med-filter')+
  '<div class="cards">'+subset.map(medCard).join('')+'</div>';
 }
@@ -517,7 +518,7 @@ function stopAudio(){
 }
 async function voiceManifest(){
  if(manifest)return manifest;
- for(const path of ['/voice/vivienne-fr-v10/manifest.json']){
+ for(const path of ['/voice/vivienne-fr-v11/manifest.json']){
   const res=await fetch(path,{cache:'no-store'});
   if(!res.ok)continue;
   const obj=await res.json();
@@ -561,7 +562,7 @@ function playVoice(clip){
  if(!session)return;
  // Safari iOS exige que play() soit appelé directement dans le geste de l'utilisateur.
  // La V2 produit un MP3 nommé exactement comme l'identifiant de la consigne.
- const pack=manifest?.files?.[clip]?manifest:{packId:'vivienne-fr-v10',files:{[clip]:{src:clip+'.mp3'}}};
+ const pack=manifest?.files?.[clip]?manifest:{packId:'vivienne-fr-v11',files:{[clip]:{src:clip+'.mp3'}}};
  try{playReadyClip(clip,pack);}
  catch(err){
   voiceStatus='Impossible de lancer la voix. Appuie sur « Écouter la consigne ».';
@@ -704,7 +705,7 @@ async function cacheVoicePack(){
   if(artIds.length!==58)throw Error('Bibliothèque incomplète');
   const variants=Object.keys(variantArt.files||{});if(variants.length!==14)throw Error('Variantes incomplètes');
   for(const id of variants){const url='/media/variants/'+encodeURIComponent(id)+'.png';if(!await cache.match(url)){const r=await fetch(url);if(!r.ok)throw Error('Variante absente : '+id);await cache.put(url,r.clone());}}
-  const experience=[...yoga.routines.filter(r=>!r.coverPose).map(r=>'yoga-'+r.id),...meditations.sessions.map(r=>'med-'+r.id),...(meditations.kids?.poses||[]).map(p=>'kid-'+p.id)];
+  const experience=[...yoga.routines.filter(r=>!r.coverPose).map(r=>'yoga-'+r.id),...new Set(meditations.sessions.map(r=>'med-'+(r.coverTheme||r.id))),...(meditations.kids?.poses||[]).map(p=>'kid-'+p.id)];
   for(const id of experience){const url='/media/experience/'+encodeURIComponent(id)+'.webp';if(!await cache.match(url)){const r=await fetch(url);if(!r.ok)throw Error('Illustration absente : '+id);await cache.put(url,r.clone());}}
   for(const r of yoga.sequences||[]){const photo=poseMedia.photos?.find(p=>p.id===r.coverPose);if(photo&&!await cache.match(photo.src)){const res=await fetch(photo.src);if(res.ok)await cache.put(photo.src,res.clone());}}
   const compatible=[...artIds.map(id=>'original/'+id),...variants.map(id=>'variants/'+id),...experience.map(id=>'experience/'+id)];

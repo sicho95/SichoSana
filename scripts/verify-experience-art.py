@@ -8,7 +8,7 @@ root=Path(__file__).resolve().parents[1]
 def load(p):return json.loads((root/'static/data'/p).read_text(encoding='utf-8'))
 def digest(b):return hashlib.sha256(b).hexdigest()
 data=load('meditations.json'); sources=load('experience-sources.json')
-ids={'yoga-'+r['id'] for r in load('yoga.json')['routines']+load('salutations.json')['routines']}|{'med-'+r['id'] for r in data['sessions']}|{'kid-'+p['id'] for p in data['kids']['poses']}
+ids={'yoga-'+r['id'] for r in load('yoga.json')['routines']+load('salutations.json')['routines']}|{'med-'+r.get('coverTheme',r['id']) for r in data['sessions']}|{'kid-'+p['id'] for p in data['kids']['poses']}
 kids=sources['kids']; photos=sources['photos']
 assert set(kids)|set(photos)==ids and not set(kids)&set(photos)
 assert len({p['source'] for p in photos.values()})==len(photos)

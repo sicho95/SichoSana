@@ -4,13 +4,13 @@ ROOT=Path(__file__).resolve().parents[1]
 class ExperienceTests(unittest.TestCase):
     def test_guidance_cadence(self):
         data=json.loads((ROOT/'static/data/meditations.json').read_text())
-        self.assertEqual(len(data['sessions']),12)
+        self.assertEqual(len(data['sessions']),41)
         for med in data['sessions']:
             counts=[]
             for level in ('discrete','equilibree','enveloppante'):
                 rows=med['scripts'][level]
                 self.assertEqual(sum(r['seconds'] for r in rows),med['minutes']*60)
-                self.assertTrue(all(0<r['seconds']<=data['guideIntervals'][level] for r in rows))
+                self.assertTrue(all(0<r['seconds']<=med.get('guideIntervals',data['guideIntervals'])[level] for r in rows))
                 self.assertEqual(len({r['text'] for r in rows}),len(rows))
                 counts.append(len(rows))
             self.assertLess(counts[0],counts[1])
@@ -32,3 +32,18 @@ class ExperienceTests(unittest.TestCase):
             self.assertTrue(set(r['steps'])<={p['id'] for p in data['poses']})
             expected.update(a+'>'+b for a,b in zip(r['steps'],r['steps'][1:]))
         self.assertEqual(set(data['routes']),expected)
+
+    def test_specialized_meditations(self):
+        data=json.loads((ROOT/'static/data/meditations.json').read_text())
+        sessions={m['id']:m for m in data['sessions']}
+        self.assertEqual(len(data['collections']),10)
+        self.assertEqual(max(m['minutes'] for m in sessions.values()),35)
+        self.assertTrue(all(3<=m['minutes']<=35 for m in sessions.values()))
+        for m in sessions.values():
+            if 'coverTheme' in m:
+                self.assertIn(m['coverTheme'],sessions)
+                self.assertNotIn('coverTheme',sessions[m['coverTheme']])
+        for c in data['collections']:
+            self.assertTrue(set(c['sessions'])<=set(sessions))
+        for mode,rows in sessions['sommeil-long']['scripts'].items():
+            self.assertGreater(rows[-1]['seconds'],rows[0]['seconds'])
