@@ -3177,6 +3177,3584 @@
           }
         ]
       }
+    },
+    {
+      "id": "recentrage",
+      "name": "Retrouver ton centre",
+      "minutes": 5,
+      "category": "Présence",
+      "description": "Une pause pour retrouver tes repères quand tout s’accélère.",
+      "coverTheme": "ancrage",
+      "scripts": {
+        "discrete": [
+          {
+            "text": "Bienvenue. Tu peux te donner quelques minutes pour revenir à toi, sans rien résoudre.",
+            "clip": "med_recentrage_00",
+            "seconds": 50
+          },
+          {
+            "text": "Peut-être remarques-tu aussi le poids de ton bassin sur son support.",
+            "clip": "med_recentrage_03",
+            "seconds": 50
+          },
+          {
+            "text": "Tu peux sentir le mouvement de ton corps à chaque souffle.",
+            "clip": "med_recentrage_06",
+            "seconds": 50
+          },
+          {
+            "text": "Et tu peux revenir à un seul repère, celui qui te paraît le plus simple.",
+            "clip": "med_recentrage_08",
+            "seconds": 50
+          },
+          {
+            "text": "À présent, tu peux remarquer ce dont tu as besoin dans l’immédiat.",
+            "clip": "med_recentrage_11",
+            "seconds": 50
+          },
+          {
+            "text": "Lorsque tu te sentiras prêt, tu pourras revenir à ta journée, en gardant ce repère.",
+            "clip": "med_recentrage_14",
+            "seconds": 50
+          }
+        ],
+        "equilibree": [
+          {
+            "text": "Bienvenue. Tu peux te donner quelques minutes pour revenir à toi, sans rien résoudre.",
+            "clip": "med_recentrage_00",
+            "seconds": 30
+          },
+          {
+            "text": "Et maintenant, tu peux sentir le contact de tes pieds avec le sol.",
+            "clip": "med_recentrage_02",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être remarques-tu aussi le poids de ton bassin sur son support.",
+            "clip": "med_recentrage_03",
+            "seconds": 30
+          },
+          {
+            "text": "Tout doucement, je t’invite à retrouver une respiration naturelle.",
+            "clip": "med_recentrage_05",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux sentir le mouvement de ton corps à chaque souffle.",
+            "clip": "med_recentrage_06",
+            "seconds": 30
+          },
+          {
+            "text": "Et tu peux revenir à un seul repère, celui qui te paraît le plus simple.",
+            "clip": "med_recentrage_08",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être ce sera le contact de tes mains, ou un son autour de toi.",
+            "clip": "med_recentrage_09",
+            "seconds": 30
+          },
+          {
+            "text": "À présent, tu peux remarquer ce dont tu as besoin dans l’immédiat.",
+            "clip": "med_recentrage_11",
+            "seconds": 30
+          },
+          {
+            "text": "Il peut s’agir d’un peu de temps, de repos, ou d’une prochaine action simple.",
+            "clip": "med_recentrage_12",
+            "seconds": 30
+          },
+          {
+            "text": "Lorsque tu te sentiras prêt, tu pourras revenir à ta journée, en gardant ce repère.",
+            "clip": "med_recentrage_14",
+            "seconds": 30
+          }
+        ],
+        "enveloppante": [
+          {
+            "text": "Bienvenue. Tu peux te donner quelques minutes pour revenir à toi, sans rien résoudre.",
+            "clip": "med_recentrage_00",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux choisir une position stable, les yeux ouverts si cela te convient.",
+            "clip": "med_recentrage_01",
+            "seconds": 20
+          },
+          {
+            "text": "Et maintenant, tu peux sentir le contact de tes pieds avec le sol.",
+            "clip": "med_recentrage_02",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être remarques-tu aussi le poids de ton bassin sur son support.",
+            "clip": "med_recentrage_03",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas besoin de modifier ce que tu ressens pour être ici.",
+            "clip": "med_recentrage_04",
+            "seconds": 20
+          },
+          {
+            "text": "Tout doucement, je t’invite à retrouver une respiration naturelle.",
+            "clip": "med_recentrage_05",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux sentir le mouvement de ton corps à chaque souffle.",
+            "clip": "med_recentrage_06",
+            "seconds": 20
+          },
+          {
+            "text": "Si tes pensées partent dans plusieurs directions, elles peuvent rester présentes.",
+            "clip": "med_recentrage_07",
+            "seconds": 20
+          },
+          {
+            "text": "Et tu peux revenir à un seul repère, celui qui te paraît le plus simple.",
+            "clip": "med_recentrage_08",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être ce sera le contact de tes mains, ou un son autour de toi.",
+            "clip": "med_recentrage_09",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux rester avec ce repère quelques instants, sans te presser.",
+            "clip": "med_recentrage_10",
+            "seconds": 20
+          },
+          {
+            "text": "À présent, tu peux remarquer ce dont tu as besoin dans l’immédiat.",
+            "clip": "med_recentrage_11",
+            "seconds": 20
+          },
+          {
+            "text": "Il peut s’agir d’un peu de temps, de repos, ou d’une prochaine action simple.",
+            "clip": "med_recentrage_12",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux choisir une seule chose, sans devoir organiser toute la suite.",
+            "clip": "med_recentrage_13",
+            "seconds": 20
+          },
+          {
+            "text": "Lorsque tu te sentiras prêt, tu pourras revenir à ta journée, en gardant ce repère.",
+            "clip": "med_recentrage_14",
+            "seconds": 20
+          }
+        ]
+      }
+    },
+    {
+      "id": "reconcentration",
+      "name": "Retrouver ta concentration",
+      "minutes": 5,
+      "category": "Concentration",
+      "description": "Revenir à une tâche après une interruption ou une dispersion.",
+      "coverTheme": "clarte",
+      "scripts": {
+        "discrete": [
+          {
+            "text": "Bienvenue dans cette petite parenthèse. Tu peux laisser ton activité de côté, juste un instant.",
+            "clip": "med_reconcentration_00",
+            "seconds": 50
+          },
+          {
+            "text": "Je t’invite d’abord à retrouver le contact de ton corps avec son support.",
+            "clip": "med_reconcentration_03",
+            "seconds": 50
+          },
+          {
+            "text": "Puis tu peux revenir vers ton souffle, sans te reprocher d’avoir été distrait.",
+            "clip": "med_reconcentration_06",
+            "seconds": 50
+          },
+          {
+            "text": "Maintenant, tu peux penser à la tâche que tu souhaites reprendre.",
+            "clip": "med_reconcentration_08",
+            "seconds": 50
+          },
+          {
+            "text": "Et les autres sujets peuvent attendre, ou être notés plus tard.",
+            "clip": "med_reconcentration_11",
+            "seconds": 50
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras reprendre cette seule action, à ton rythme.",
+            "clip": "med_reconcentration_14",
+            "seconds": 50
+          }
+        ],
+        "equilibree": [
+          {
+            "text": "Bienvenue dans cette petite parenthèse. Tu peux laisser ton activité de côté, juste un instant.",
+            "clip": "med_reconcentration_00",
+            "seconds": 30
+          },
+          {
+            "text": "Tu n’as pas à rattraper le temps perdu pendant ces quelques minutes.",
+            "clip": "med_reconcentration_02",
+            "seconds": 30
+          },
+          {
+            "text": "Je t’invite d’abord à retrouver le contact de ton corps avec son support.",
+            "clip": "med_reconcentration_03",
+            "seconds": 30
+          },
+          {
+            "text": "Lorsque ton esprit s’éloigne, tu peux simplement remarquer ce déplacement.",
+            "clip": "med_reconcentration_05",
+            "seconds": 30
+          },
+          {
+            "text": "Puis tu peux revenir vers ton souffle, sans te reprocher d’avoir été distrait.",
+            "clip": "med_reconcentration_06",
+            "seconds": 30
+          },
+          {
+            "text": "Maintenant, tu peux penser à la tâche que tu souhaites reprendre.",
+            "clip": "med_reconcentration_08",
+            "seconds": 30
+          },
+          {
+            "text": "Tu n’as pas besoin d’en imaginer toutes les étapes.",
+            "clip": "med_reconcentration_09",
+            "seconds": 30
+          },
+          {
+            "text": "Et les autres sujets peuvent attendre, ou être notés plus tard.",
+            "clip": "med_reconcentration_11",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux laisser cette prochaine action se préciser, sans te mettre de pression.",
+            "clip": "med_reconcentration_12",
+            "seconds": 30
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras reprendre cette seule action, à ton rythme.",
+            "clip": "med_reconcentration_14",
+            "seconds": 30
+          }
+        ],
+        "enveloppante": [
+          {
+            "text": "Bienvenue dans cette petite parenthèse. Tu peux laisser ton activité de côté, juste un instant.",
+            "clip": "med_reconcentration_00",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être ton attention a-t-elle été sollicitée dans plusieurs directions.",
+            "clip": "med_reconcentration_01",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas à rattraper le temps perdu pendant ces quelques minutes.",
+            "clip": "med_reconcentration_02",
+            "seconds": 20
+          },
+          {
+            "text": "Je t’invite d’abord à retrouver le contact de ton corps avec son support.",
+            "clip": "med_reconcentration_03",
+            "seconds": 20
+          },
+          {
+            "text": "Et si cela te convient, tu peux suivre une respiration, de son début à sa fin.",
+            "clip": "med_reconcentration_04",
+            "seconds": 20
+          },
+          {
+            "text": "Lorsque ton esprit s’éloigne, tu peux simplement remarquer ce déplacement.",
+            "clip": "med_reconcentration_05",
+            "seconds": 20
+          },
+          {
+            "text": "Puis tu peux revenir vers ton souffle, sans te reprocher d’avoir été distrait.",
+            "clip": "med_reconcentration_06",
+            "seconds": 20
+          },
+          {
+            "text": "Chaque retour est une occasion de retrouver ton attention.",
+            "clip": "med_reconcentration_07",
+            "seconds": 20
+          },
+          {
+            "text": "Maintenant, tu peux penser à la tâche que tu souhaites reprendre.",
+            "clip": "med_reconcentration_08",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas besoin d’en imaginer toutes les étapes.",
+            "clip": "med_reconcentration_09",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être peux-tu identifier la toute première action à accomplir.",
+            "clip": "med_reconcentration_10",
+            "seconds": 20
+          },
+          {
+            "text": "Et les autres sujets peuvent attendre, ou être notés plus tard.",
+            "clip": "med_reconcentration_11",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux laisser cette prochaine action se préciser, sans te mettre de pression.",
+            "clip": "med_reconcentration_12",
+            "seconds": 20
+          },
+          {
+            "text": "À présent, je t’invite à retrouver doucement les sons et la lumière autour de toi.",
+            "clip": "med_reconcentration_13",
+            "seconds": 20
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras reprendre cette seule action, à ton rythme.",
+            "clip": "med_reconcentration_14",
+            "seconds": 20
+          }
+        ]
+      }
+    },
+    {
+      "id": "coucher",
+      "name": "Déposer ta journée",
+      "minutes": 8,
+      "category": "Sommeil",
+      "description": "Un rituel du coucher pour laisser les préoccupations de côté.",
+      "coverTheme": "sommeil",
+      "scripts": {
+        "discrete": [
+          {
+            "text": "Bonsoir. Tu peux t’installer dans ton lit et t’accorder le droit de ne plus rien faire.",
+            "clip": "med_coucher_00",
+            "seconds": 48
+          },
+          {
+            "text": "Et maintenant, je t’invite à sentir le support sous ton corps.",
+            "clip": "med_coucher_03",
+            "seconds": 48
+          },
+          {
+            "text": "Peut-être remarques-tu la température de la chambre ou la douceur du drap.",
+            "clip": "med_coucher_05",
+            "seconds": 48
+          },
+          {
+            "text": "Tu n’as pas besoin de refaire chaque conversation ni de résoudre chaque difficulté.",
+            "clip": "med_coucher_08",
+            "seconds": 48
+          },
+          {
+            "text": "Tu peux garder près de toi ce qui compte, sans le porter pendant toute la nuit.",
+            "clip": "med_coucher_10",
+            "seconds": 48
+          },
+          {
+            "text": "Tu peux laisser un peu d’espace entre tes dents, si cela te convient.",
+            "clip": "med_coucher_13",
+            "seconds": 48
+          },
+          {
+            "text": "Tu peux sentir les jambes soutenues, sans avoir à les détendre de force.",
+            "clip": "med_coucher_15",
+            "seconds": 48
+          },
+          {
+            "text": "Tu peux le laisser passer doucement, sans chercher à retenir cette image.",
+            "clip": "med_coucher_18",
+            "seconds": 48
+          },
+          {
+            "text": "Que le sommeil arrive ou non, tu n’as rien à réussir.",
+            "clip": "med_coucher_20",
+            "seconds": 48
+          },
+          {
+            "text": "Je te laisse à présent te reposer. Bonne nuit.",
+            "clip": "med_coucher_23",
+            "seconds": 48
+          }
+        ],
+        "equilibree": [
+          {
+            "text": "Bonsoir. Tu peux t’installer dans ton lit et t’accorder le droit de ne plus rien faire.",
+            "clip": "med_coucher_00",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux prendre ce temps, sans chercher à t’endormir tout de suite.",
+            "clip": "med_coucher_02",
+            "seconds": 30
+          },
+          {
+            "text": "Et maintenant, je t’invite à sentir le support sous ton corps.",
+            "clip": "med_coucher_03",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être remarques-tu la température de la chambre ou la douceur du drap.",
+            "clip": "med_coucher_05",
+            "seconds": 30
+          },
+          {
+            "text": "Ton souffle peut aller et venir naturellement, sans avoir à suivre un rythme particulier.",
+            "clip": "med_coucher_06",
+            "seconds": 30
+          },
+          {
+            "text": "Tu n’as pas besoin de refaire chaque conversation ni de résoudre chaque difficulté.",
+            "clip": "med_coucher_08",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être peux-tu imaginer déposer ces pensées sur une table, pour demain.",
+            "clip": "med_coucher_09",
+            "seconds": 30
+          },
+          {
+            "text": "Et si une préoccupation revient, tu peux retrouver le contact de ton oreiller.",
+            "clip": "med_coucher_11",
+            "seconds": 30
+          },
+          {
+            "text": "Tout doucement, ton attention peut se poser sur ton visage.",
+            "clip": "med_coucher_12",
+            "seconds": 30
+          },
+          {
+            "text": "Puis tes mains peuvent se reposer, comme elles le souhaitent.",
+            "clip": "med_coucher_14",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux sentir les jambes soutenues, sans avoir à les détendre de force.",
+            "clip": "med_coucher_15",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être as-tu envie de te rappeler un instant agréable, même très simple.",
+            "clip": "med_coucher_17",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux le laisser passer doucement, sans chercher à retenir cette image.",
+            "clip": "med_coucher_18",
+            "seconds": 30
+          },
+          {
+            "text": "Que le sommeil arrive ou non, tu n’as rien à réussir.",
+            "clip": "med_coucher_20",
+            "seconds": 30
+          },
+          {
+            "text": "Mes paroles vont devenir plus discrètes, pour te laisser davantage de silence.",
+            "clip": "med_coucher_21",
+            "seconds": 30
+          },
+          {
+            "text": "Je te laisse à présent te reposer. Bonne nuit.",
+            "clip": "med_coucher_23",
+            "seconds": 30
+          }
+        ],
+        "enveloppante": [
+          {
+            "text": "Bonsoir. Tu peux t’installer dans ton lit et t’accorder le droit de ne plus rien faire.",
+            "clip": "med_coucher_00",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être as-tu besoin d’ajuster ton oreiller ou de changer de position.",
+            "clip": "med_coucher_01",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux prendre ce temps, sans chercher à t’endormir tout de suite.",
+            "clip": "med_coucher_02",
+            "seconds": 20
+          },
+          {
+            "text": "Et maintenant, je t’invite à sentir le support sous ton corps.",
+            "clip": "med_coucher_03",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux laisser le matelas accueillir le poids de tes épaules.",
+            "clip": "med_coucher_04",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être remarques-tu la température de la chambre ou la douceur du drap.",
+            "clip": "med_coucher_05",
+            "seconds": 20
+          },
+          {
+            "text": "Ton souffle peut aller et venir naturellement, sans avoir à suivre un rythme particulier.",
+            "clip": "med_coucher_06",
+            "seconds": 20
+          },
+          {
+            "text": "Et si des pensées liées à ta journée arrivent, elles peuvent simplement être là.",
+            "clip": "med_coucher_07",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas besoin de refaire chaque conversation ni de résoudre chaque difficulté.",
+            "clip": "med_coucher_08",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être peux-tu imaginer déposer ces pensées sur une table, pour demain.",
+            "clip": "med_coucher_09",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux garder près de toi ce qui compte, sans le porter pendant toute la nuit.",
+            "clip": "med_coucher_10",
+            "seconds": 20
+          },
+          {
+            "text": "Et si une préoccupation revient, tu peux retrouver le contact de ton oreiller.",
+            "clip": "med_coucher_11",
+            "seconds": 20
+          },
+          {
+            "text": "Tout doucement, ton attention peut se poser sur ton visage.",
+            "clip": "med_coucher_12",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux laisser un peu d’espace entre tes dents, si cela te convient.",
+            "clip": "med_coucher_13",
+            "seconds": 20
+          },
+          {
+            "text": "Puis tes mains peuvent se reposer, comme elles le souhaitent.",
+            "clip": "med_coucher_14",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux sentir les jambes soutenues, sans avoir à les détendre de force.",
+            "clip": "med_coucher_15",
+            "seconds": 20
+          },
+          {
+            "text": "Il n’y a pas de bonne façon de ressentir cette fin de journée.",
+            "clip": "med_coucher_16",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être as-tu envie de te rappeler un instant agréable, même très simple.",
+            "clip": "med_coucher_17",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux le laisser passer doucement, sans chercher à retenir cette image.",
+            "clip": "med_coucher_18",
+            "seconds": 20
+          },
+          {
+            "text": "Et maintenant, tu peux simplement être là, au repos.",
+            "clip": "med_coucher_19",
+            "seconds": 20
+          },
+          {
+            "text": "Que le sommeil arrive ou non, tu n’as rien à réussir.",
+            "clip": "med_coucher_20",
+            "seconds": 20
+          },
+          {
+            "text": "Mes paroles vont devenir plus discrètes, pour te laisser davantage de silence.",
+            "clip": "med_coucher_21",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux continuer à respirer naturellement, sans attendre la prochaine consigne.",
+            "clip": "med_coucher_22",
+            "seconds": 20
+          },
+          {
+            "text": "Je te laisse à présent te reposer. Bonne nuit.",
+            "clip": "med_coucher_23",
+            "seconds": 20
+          }
+        ]
+      }
+    },
+    {
+      "id": "habitude",
+      "name": "Traverser une envie",
+      "minutes": 7,
+      "category": "Habitudes",
+      "description": "Observer une envie automatique, puis choisir un petit geste différent.",
+      "coverTheme": "lacher-prise",
+      "scripts": {
+        "discrete": [
+          {
+            "text": "Bienvenue. Tu peux prendre ce moment pour observer une habitude que tu souhaites faire évoluer.",
+            "clip": "med_habitude_00",
+            "seconds": 46
+          },
+          {
+            "text": "Et maintenant, je t’invite à remarquer ton souffle, sans le modifier.",
+            "clip": "med_habitude_03",
+            "seconds": 47
+          },
+          {
+            "text": "Tu n’as pas besoin de revivre cette situation en détail.",
+            "clip": "med_habitude_05",
+            "seconds": 47
+          },
+          {
+            "text": "Si elle devient trop forte, tu peux revenir à tes appuis ou regarder autour de toi.",
+            "clip": "med_habitude_08",
+            "seconds": 46
+          },
+          {
+            "text": "Tu n’as pas à attendre qu’elle disparaisse pour décider de la suite.",
+            "clip": "med_habitude_10",
+            "seconds": 47
+          },
+          {
+            "text": "Ce peut être une pause, du réconfort, ou un changement d’activité.",
+            "clip": "med_habitude_13",
+            "seconds": 47
+          },
+          {
+            "text": "Elle n’a pas besoin d’être parfaite pour t’aider à faire un choix.",
+            "clip": "med_habitude_15",
+            "seconds": 46
+          },
+          {
+            "text": "À présent, retrouve doucement ce qui t’entoure et le contact de tes pieds.",
+            "clip": "med_habitude_18",
+            "seconds": 47
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras poursuivre ta journée, un choix après l’autre.",
+            "clip": "med_habitude_20",
+            "seconds": 47
+          }
+        ],
+        "equilibree": [
+          {
+            "text": "Bienvenue. Tu peux prendre ce moment pour observer une habitude que tu souhaites faire évoluer.",
+            "clip": "med_habitude_00",
+            "seconds": 30
+          },
+          {
+            "text": "Avant de commencer, tu peux retrouver une position confortable et un appui stable.",
+            "clip": "med_habitude_02",
+            "seconds": 30
+          },
+          {
+            "text": "Et maintenant, je t’invite à remarquer ton souffle, sans le modifier.",
+            "clip": "med_habitude_03",
+            "seconds": 30
+          },
+          {
+            "text": "Tu n’as pas besoin de revivre cette situation en détail.",
+            "clip": "med_habitude_05",
+            "seconds": 30
+          },
+          {
+            "text": "Il se peut qu’une envie se manifeste dans ton corps, ou simplement dans tes pensées.",
+            "clip": "med_habitude_06",
+            "seconds": 30
+          },
+          {
+            "text": "Si elle devient trop forte, tu peux revenir à tes appuis ou regarder autour de toi.",
+            "clip": "med_habitude_08",
+            "seconds": 30
+          },
+          {
+            "text": "Et si cela te convient, tu peux imaginer cette envie comme une vague qui change.",
+            "clip": "med_habitude_09",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux te donner un petit intervalle entre l’envie et l’action.",
+            "clip": "med_habitude_11",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être peux-tu identifier ce que tu recherches vraiment à cet instant.",
+            "clip": "med_habitude_12",
+            "seconds": 30
+          },
+          {
+            "text": "Maintenant, tu peux imaginer une autre action, simple et réaliste.",
+            "clip": "med_habitude_14",
+            "seconds": 30
+          },
+          {
+            "text": "Elle n’a pas besoin d’être parfaite pour t’aider à faire un choix.",
+            "clip": "med_habitude_15",
+            "seconds": 30
+          },
+          {
+            "text": "Et si tu reprends parfois ton ancienne habitude, tu peux recommencer sans te punir.",
+            "clip": "med_habitude_17",
+            "seconds": 30
+          },
+          {
+            "text": "À présent, retrouve doucement ce qui t’entoure et le contact de tes pieds.",
+            "clip": "med_habitude_18",
+            "seconds": 30
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras poursuivre ta journée, un choix après l’autre.",
+            "clip": "med_habitude_20",
+            "seconds": 30
+          }
+        ],
+        "enveloppante": [
+          {
+            "text": "Bienvenue. Tu peux prendre ce moment pour observer une habitude que tu souhaites faire évoluer.",
+            "clip": "med_habitude_00",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas besoin de te juger pour les fois où elle s’est répétée.",
+            "clip": "med_habitude_01",
+            "seconds": 20
+          },
+          {
+            "text": "Avant de commencer, tu peux retrouver une position confortable et un appui stable.",
+            "clip": "med_habitude_02",
+            "seconds": 20
+          },
+          {
+            "text": "Et maintenant, je t’invite à remarquer ton souffle, sans le modifier.",
+            "clip": "med_habitude_03",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être peux-tu penser à une situation où cette habitude apparaît.",
+            "clip": "med_habitude_04",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas besoin de revivre cette situation en détail.",
+            "clip": "med_habitude_05",
+            "seconds": 20
+          },
+          {
+            "text": "Il se peut qu’une envie se manifeste dans ton corps, ou simplement dans tes pensées.",
+            "clip": "med_habitude_06",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux remarquer cette envie sans devoir y répondre tout de suite.",
+            "clip": "med_habitude_07",
+            "seconds": 20
+          },
+          {
+            "text": "Si elle devient trop forte, tu peux revenir à tes appuis ou regarder autour de toi.",
+            "clip": "med_habitude_08",
+            "seconds": 20
+          },
+          {
+            "text": "Et si cela te convient, tu peux imaginer cette envie comme une vague qui change.",
+            "clip": "med_habitude_09",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas à attendre qu’elle disparaisse pour décider de la suite.",
+            "clip": "med_habitude_10",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux te donner un petit intervalle entre l’envie et l’action.",
+            "clip": "med_habitude_11",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être peux-tu identifier ce que tu recherches vraiment à cet instant.",
+            "clip": "med_habitude_12",
+            "seconds": 20
+          },
+          {
+            "text": "Ce peut être une pause, du réconfort, ou un changement d’activité.",
+            "clip": "med_habitude_13",
+            "seconds": 20
+          },
+          {
+            "text": "Maintenant, tu peux imaginer une autre action, simple et réaliste.",
+            "clip": "med_habitude_14",
+            "seconds": 20
+          },
+          {
+            "text": "Elle n’a pas besoin d’être parfaite pour t’aider à faire un choix.",
+            "clip": "med_habitude_15",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux te préparer à essayer ce geste lors de la prochaine occasion.",
+            "clip": "med_habitude_16",
+            "seconds": 20
+          },
+          {
+            "text": "Et si tu reprends parfois ton ancienne habitude, tu peux recommencer sans te punir.",
+            "clip": "med_habitude_17",
+            "seconds": 20
+          },
+          {
+            "text": "À présent, retrouve doucement ce qui t’entoure et le contact de tes pieds.",
+            "clip": "med_habitude_18",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux garder une intention concrète, qui respecte ton rythme et tes besoins.",
+            "clip": "med_habitude_19",
+            "seconds": 20
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras poursuivre ta journée, un choix après l’autre.",
+            "clip": "med_habitude_20",
+            "seconds": 20
+          }
+        ]
+      }
+    },
+    {
+      "id": "gratitude-profonde",
+      "name": "Ce qui compte pour toi",
+      "minutes": 6,
+      "category": "Gratitude",
+      "description": "Reconnaître les personnes, les gestes et les choses qui comptent.",
+      "coverTheme": "gratitude",
+      "scripts": {
+        "discrete": [
+          {
+            "text": "Bienvenue. Tu peux t’accorder quelques instants pour remarquer ce qui a de la valeur pour toi.",
+            "clip": "med_gratitude-profonde_00",
+            "seconds": 45
+          },
+          {
+            "text": "Et lorsque tu le souhaites, pense à une personne dont la présence t’a fait du bien.",
+            "clip": "med_gratitude-profonde_02",
+            "seconds": 45
+          },
+          {
+            "text": "Tu peux simplement lui laisser une petite place dans ton attention.",
+            "clip": "med_gratitude-profonde_05",
+            "seconds": 45
+          },
+          {
+            "text": "Ce peut être un lieu, un objet, une habitude, ou un instant de tranquillité.",
+            "clip": "med_gratitude-profonde_07",
+            "seconds": 45
+          },
+          {
+            "text": "Tu peux accueillir ensemble les difficultés et les petites choses appréciables.",
+            "clip": "med_gratitude-profonde_10",
+            "seconds": 45
+          },
+          {
+            "text": "Tu n’as pas à minimiser cet effort parce qu’il te semble ordinaire.",
+            "clip": "med_gratitude-profonde_12",
+            "seconds": 45
+          },
+          {
+            "text": "Il peut s’agir d’un merci intérieur, sans avoir besoin de l’exprimer à quelqu’un.",
+            "clip": "med_gratitude-profonde_15",
+            "seconds": 45
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras poursuivre ta journée, avec ce qui compte pour toi.",
+            "clip": "med_gratitude-profonde_17",
+            "seconds": 45
+          }
+        ],
+        "equilibree": [
+          {
+            "text": "Bienvenue. Tu peux t’accorder quelques instants pour remarquer ce qui a de la valeur pour toi.",
+            "clip": "med_gratitude-profonde_00",
+            "seconds": 30
+          },
+          {
+            "text": "Et lorsque tu le souhaites, pense à une personne dont la présence t’a fait du bien.",
+            "clip": "med_gratitude-profonde_02",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être peux-tu retrouver un geste, une parole, ou un simple moment partagé.",
+            "clip": "med_gratitude-profonde_03",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux simplement lui laisser une petite place dans ton attention.",
+            "clip": "med_gratitude-profonde_05",
+            "seconds": 30
+          },
+          {
+            "text": "Maintenant, je t’invite à penser à quelque chose qui t’aide dans ta vie quotidienne.",
+            "clip": "med_gratitude-profonde_06",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être remarques-tu que certaines choses ordinaires ont une valeur discrète.",
+            "clip": "med_gratitude-profonde_08",
+            "seconds": 30
+          },
+          {
+            "text": "Et si ta journée a été difficile, tu n’as pas besoin de l’oublier.",
+            "clip": "med_gratitude-profonde_09",
+            "seconds": 30
+          },
+          {
+            "text": "Tout doucement, je t’invite à reconnaître un effort que tu as fourni récemment.",
+            "clip": "med_gratitude-profonde_11",
+            "seconds": 30
+          },
+          {
+            "text": "Tu n’as pas à minimiser cet effort parce qu’il te semble ordinaire.",
+            "clip": "med_gratitude-profonde_12",
+            "seconds": 30
+          },
+          {
+            "text": "À présent, tu peux choisir une pensée que tu aimerais garder pour la suite.",
+            "clip": "med_gratitude-profonde_14",
+            "seconds": 30
+          },
+          {
+            "text": "Il peut s’agir d’un merci intérieur, sans avoir besoin de l’exprimer à quelqu’un.",
+            "clip": "med_gratitude-profonde_15",
+            "seconds": 30
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras poursuivre ta journée, avec ce qui compte pour toi.",
+            "clip": "med_gratitude-profonde_17",
+            "seconds": 30
+          }
+        ],
+        "enveloppante": [
+          {
+            "text": "Bienvenue. Tu peux t’accorder quelques instants pour remarquer ce qui a de la valeur pour toi.",
+            "clip": "med_gratitude-profonde_00",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux laisser ton souffle reprendre son rythme, sans chercher une émotion particulière.",
+            "clip": "med_gratitude-profonde_01",
+            "seconds": 20
+          },
+          {
+            "text": "Et lorsque tu le souhaites, pense à une personne dont la présence t’a fait du bien.",
+            "clip": "med_gratitude-profonde_02",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être peux-tu retrouver un geste, une parole, ou un simple moment partagé.",
+            "clip": "med_gratitude-profonde_03",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas besoin de ressentir une grande gratitude pour reconnaître ce souvenir.",
+            "clip": "med_gratitude-profonde_04",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux simplement lui laisser une petite place dans ton attention.",
+            "clip": "med_gratitude-profonde_05",
+            "seconds": 20
+          },
+          {
+            "text": "Maintenant, je t’invite à penser à quelque chose qui t’aide dans ta vie quotidienne.",
+            "clip": "med_gratitude-profonde_06",
+            "seconds": 20
+          },
+          {
+            "text": "Ce peut être un lieu, un objet, une habitude, ou un instant de tranquillité.",
+            "clip": "med_gratitude-profonde_07",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être remarques-tu que certaines choses ordinaires ont une valeur discrète.",
+            "clip": "med_gratitude-profonde_08",
+            "seconds": 20
+          },
+          {
+            "text": "Et si ta journée a été difficile, tu n’as pas besoin de l’oublier.",
+            "clip": "med_gratitude-profonde_09",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux accueillir ensemble les difficultés et les petites choses appréciables.",
+            "clip": "med_gratitude-profonde_10",
+            "seconds": 20
+          },
+          {
+            "text": "Tout doucement, je t’invite à reconnaître un effort que tu as fourni récemment.",
+            "clip": "med_gratitude-profonde_11",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas à minimiser cet effort parce qu’il te semble ordinaire.",
+            "clip": "med_gratitude-profonde_12",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être peux-tu t’accorder un peu de reconnaissance pour avoir essayé.",
+            "clip": "med_gratitude-profonde_13",
+            "seconds": 20
+          },
+          {
+            "text": "À présent, tu peux choisir une pensée que tu aimerais garder pour la suite.",
+            "clip": "med_gratitude-profonde_14",
+            "seconds": 20
+          },
+          {
+            "text": "Il peut s’agir d’un merci intérieur, sans avoir besoin de l’exprimer à quelqu’un.",
+            "clip": "med_gratitude-profonde_15",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux revenir au contact de ton corps et à la lumière qui t’entoure.",
+            "clip": "med_gratitude-profonde_16",
+            "seconds": 20
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras poursuivre ta journée, avec ce qui compte pour toi.",
+            "clip": "med_gratitude-profonde_17",
+            "seconds": 20
+          }
+        ]
+      }
+    },
+    {
+      "id": "amour-de-soi",
+      "name": "Apprendre à t’aimer",
+      "minutes": 8,
+      "category": "Bienveillance",
+      "description": "Cultiver une relation plus chaleureuse avec toi-même, sans condition de performance.",
+      "coverTheme": "bienveillance",
+      "scripts": {
+        "discrete": [
+          {
+            "text": "Bienvenue. Tu peux prendre ce moment pour toi, sans avoir à le mériter.",
+            "clip": "med_amour-de-soi_00",
+            "seconds": 48
+          },
+          {
+            "text": "Et maintenant, tu peux remarquer ta respiration, telle qu’elle est.",
+            "clip": "med_amour-de-soi_03",
+            "seconds": 48
+          },
+          {
+            "text": "Tu n’as pas à te reprocher cette manière de faire.",
+            "clip": "med_amour-de-soi_05",
+            "seconds": 48
+          },
+          {
+            "text": "Peut-être aurais-tu envie de l’écouter avant de lui proposer une solution.",
+            "clip": "med_amour-de-soi_08",
+            "seconds": 48
+          },
+          {
+            "text": "Et tu peux essayer de t’accorder cette même attention.",
+            "clip": "med_amour-de-soi_10",
+            "seconds": 48
+          },
+          {
+            "text": "Peut-être une phrase comme celle-ci te ressemble : je mérite d’être traité avec respect.",
+            "clip": "med_amour-de-soi_13",
+            "seconds": 48
+          },
+          {
+            "text": "Et si ces mots sont difficiles à accueillir, tu peux simplement les laisser passer.",
+            "clip": "med_amour-de-soi_15",
+            "seconds": 48
+          },
+          {
+            "text": "Maintenant, je t’invite à penser à un besoin que tu pourrais respecter aujourd’hui.",
+            "clip": "med_amour-de-soi_18",
+            "seconds": 48
+          },
+          {
+            "text": "Tu peux envisager un petit geste pour prendre soin de toi, sans obligation.",
+            "clip": "med_amour-de-soi_20",
+            "seconds": 48
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras revenir à ta journée, en te parlant avec douceur.",
+            "clip": "med_amour-de-soi_23",
+            "seconds": 48
+          }
+        ],
+        "equilibree": [
+          {
+            "text": "Bienvenue. Tu peux prendre ce moment pour toi, sans avoir à le mériter.",
+            "clip": "med_amour-de-soi_00",
+            "seconds": 30
+          },
+          {
+            "text": "Je t’invite simplement à trouver une position où tu te sens suffisamment à l’aise.",
+            "clip": "med_amour-de-soi_02",
+            "seconds": 30
+          },
+          {
+            "text": "Et maintenant, tu peux remarquer ta respiration, telle qu’elle est.",
+            "clip": "med_amour-de-soi_03",
+            "seconds": 30
+          },
+          {
+            "text": "Tu n’as pas à te reprocher cette manière de faire.",
+            "clip": "med_amour-de-soi_05",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux reconnaître qu’elle existe, sans lui donner toute la place.",
+            "clip": "med_amour-de-soi_06",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être aurais-tu envie de l’écouter avant de lui proposer une solution.",
+            "clip": "med_amour-de-soi_08",
+            "seconds": 30
+          },
+          {
+            "text": "Tu pourrais lui laisser le droit de prendre son temps.",
+            "clip": "med_amour-de-soi_09",
+            "seconds": 30
+          },
+          {
+            "text": "Il ne s’agit pas de te convaincre que tout va bien.",
+            "clip": "med_amour-de-soi_11",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux reconnaître tes difficultés sans te réduire à elles.",
+            "clip": "med_amour-de-soi_12",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux choisir d’autres mots s’ils te paraissent plus naturels.",
+            "clip": "med_amour-de-soi_14",
+            "seconds": 30
+          },
+          {
+            "text": "Et si ces mots sont difficiles à accueillir, tu peux simplement les laisser passer.",
+            "clip": "med_amour-de-soi_15",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux commencer par une attitude un peu moins dure envers toi.",
+            "clip": "med_amour-de-soi_17",
+            "seconds": 30
+          },
+          {
+            "text": "Maintenant, je t’invite à penser à un besoin que tu pourrais respecter aujourd’hui.",
+            "clip": "med_amour-de-soi_18",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux envisager un petit geste pour prendre soin de toi, sans obligation.",
+            "clip": "med_amour-de-soi_20",
+            "seconds": 30
+          },
+          {
+            "text": "À présent, retrouve le contact de ton corps avec le support.",
+            "clip": "med_amour-de-soi_21",
+            "seconds": 30
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras revenir à ta journée, en te parlant avec douceur.",
+            "clip": "med_amour-de-soi_23",
+            "seconds": 30
+          }
+        ],
+        "enveloppante": [
+          {
+            "text": "Bienvenue. Tu peux prendre ce moment pour toi, sans avoir à le mériter.",
+            "clip": "med_amour-de-soi_00",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas besoin de te sentir bien avec toi-même pour commencer.",
+            "clip": "med_amour-de-soi_01",
+            "seconds": 20
+          },
+          {
+            "text": "Je t’invite simplement à trouver une position où tu te sens suffisamment à l’aise.",
+            "clip": "med_amour-de-soi_02",
+            "seconds": 20
+          },
+          {
+            "text": "Et maintenant, tu peux remarquer ta respiration, telle qu’elle est.",
+            "clip": "med_amour-de-soi_03",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être connais-tu des moments où tu te parles avec beaucoup de sévérité.",
+            "clip": "med_amour-de-soi_04",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas à te reprocher cette manière de faire.",
+            "clip": "med_amour-de-soi_05",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux reconnaître qu’elle existe, sans lui donner toute la place.",
+            "clip": "med_amour-de-soi_06",
+            "seconds": 20
+          },
+          {
+            "text": "Et si cela te convient, imagine une personne que tu apprécies traversant la même difficulté.",
+            "clip": "med_amour-de-soi_07",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être aurais-tu envie de l’écouter avant de lui proposer une solution.",
+            "clip": "med_amour-de-soi_08",
+            "seconds": 20
+          },
+          {
+            "text": "Tu pourrais lui laisser le droit de prendre son temps.",
+            "clip": "med_amour-de-soi_09",
+            "seconds": 20
+          },
+          {
+            "text": "Et tu peux essayer de t’accorder cette même attention.",
+            "clip": "med_amour-de-soi_10",
+            "seconds": 20
+          },
+          {
+            "text": "Il ne s’agit pas de te convaincre que tout va bien.",
+            "clip": "med_amour-de-soi_11",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux reconnaître tes difficultés sans te réduire à elles.",
+            "clip": "med_amour-de-soi_12",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être une phrase comme celle-ci te ressemble : je mérite d’être traité avec respect.",
+            "clip": "med_amour-de-soi_13",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux choisir d’autres mots s’ils te paraissent plus naturels.",
+            "clip": "med_amour-de-soi_14",
+            "seconds": 20
+          },
+          {
+            "text": "Et si ces mots sont difficiles à accueillir, tu peux simplement les laisser passer.",
+            "clip": "med_amour-de-soi_15",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas besoin de ressentir de l’amour pour pratiquer la bienveillance.",
+            "clip": "med_amour-de-soi_16",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux commencer par une attitude un peu moins dure envers toi.",
+            "clip": "med_amour-de-soi_17",
+            "seconds": 20
+          },
+          {
+            "text": "Maintenant, je t’invite à penser à un besoin que tu pourrais respecter aujourd’hui.",
+            "clip": "med_amour-de-soi_18",
+            "seconds": 20
+          },
+          {
+            "text": "Ce peut être du repos, un peu de temps, ou le soutien d’une personne.",
+            "clip": "med_amour-de-soi_19",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux envisager un petit geste pour prendre soin de toi, sans obligation.",
+            "clip": "med_amour-de-soi_20",
+            "seconds": 20
+          },
+          {
+            "text": "À présent, retrouve le contact de ton corps avec le support.",
+            "clip": "med_amour-de-soi_21",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être peux-tu garder cette idée que ta valeur ne dépend pas de ta performance.",
+            "clip": "med_amour-de-soi_22",
+            "seconds": 20
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras revenir à ta journée, en te parlant avec douceur.",
+            "clip": "med_amour-de-soi_23",
+            "seconds": 20
+          }
+        ]
+      }
+    },
+    {
+      "id": "corps-esprit",
+      "name": "Habiter ton corps avec douceur",
+      "minutes": 8,
+      "category": "Corps et esprit",
+      "description": "Se sentir présent dans son corps sans jugement sur son apparence.",
+      "coverTheme": "detente",
+      "scripts": {
+        "discrete": [
+          {
+            "text": "Bienvenue. Tu peux prendre ces quelques minutes pour retrouver ton corps, tel qu’il est aujourd’hui.",
+            "clip": "med_corps-esprit_00",
+            "seconds": 48
+          },
+          {
+            "text": "Et maintenant, je t’invite à sentir un appui, celui du sol ou du siège.",
+            "clip": "med_corps-esprit_03",
+            "seconds": 48
+          },
+          {
+            "text": "Tu n’as rien à mesurer, ni à comparer.",
+            "clip": "med_corps-esprit_05",
+            "seconds": 48
+          },
+          {
+            "text": "Si une pensée critique sur ton apparence se présente, tu peux simplement la reconnaître.",
+            "clip": "med_corps-esprit_08",
+            "seconds": 48
+          },
+          {
+            "text": "Et si cela t’aide, tu peux revenir à une sensation neutre, comme le contact de tes mains.",
+            "clip": "med_corps-esprit_10",
+            "seconds": 48
+          },
+          {
+            "text": "Tu n’as pas à ignorer les douleurs ou les limites que tu rencontres.",
+            "clip": "med_corps-esprit_13",
+            "seconds": 48
+          },
+          {
+            "text": "Et pendant quelques instants, tu peux laisser ton corps exister sans l’évaluer.",
+            "clip": "med_corps-esprit_15",
+            "seconds": 48
+          },
+          {
+            "text": "Peut-être peux-tu retrouver un appui qui t’aide à être ici.",
+            "clip": "med_corps-esprit_18",
+            "seconds": 48
+          },
+          {
+            "text": "Et tu peux prendre soin de toi de la manière qui te convient aujourd’hui.",
+            "clip": "med_corps-esprit_20",
+            "seconds": 48
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras bouger tranquillement et emporter cette attention avec toi.",
+            "clip": "med_corps-esprit_23",
+            "seconds": 48
+          }
+        ],
+        "equilibree": [
+          {
+            "text": "Bienvenue. Tu peux prendre ces quelques minutes pour retrouver ton corps, tel qu’il est aujourd’hui.",
+            "clip": "med_corps-esprit_00",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux choisir une position qui t’apporte suffisamment de confort.",
+            "clip": "med_corps-esprit_02",
+            "seconds": 30
+          },
+          {
+            "text": "Et maintenant, je t’invite à sentir un appui, celui du sol ou du siège.",
+            "clip": "med_corps-esprit_03",
+            "seconds": 30
+          },
+          {
+            "text": "Tu n’as rien à mesurer, ni à comparer.",
+            "clip": "med_corps-esprit_05",
+            "seconds": 30
+          },
+          {
+            "text": "Tout doucement, ton attention peut retrouver le mouvement de ta respiration.",
+            "clip": "med_corps-esprit_06",
+            "seconds": 30
+          },
+          {
+            "text": "Si une pensée critique sur ton apparence se présente, tu peux simplement la reconnaître.",
+            "clip": "med_corps-esprit_08",
+            "seconds": 30
+          },
+          {
+            "text": "Cette pensée n’a pas besoin de définir ce que tu vaux.",
+            "clip": "med_corps-esprit_09",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être peux-tu remarquer une chose que ton corps te permet de faire aujourd’hui.",
+            "clip": "med_corps-esprit_11",
+            "seconds": 30
+          },
+          {
+            "text": "Ce peut être un geste ordinaire, une respiration, ou un moment de repos.",
+            "clip": "med_corps-esprit_12",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux adapter ta position, ou choisir de porter ton attention ailleurs.",
+            "clip": "med_corps-esprit_14",
+            "seconds": 30
+          },
+          {
+            "text": "Et pendant quelques instants, tu peux laisser ton corps exister sans l’évaluer.",
+            "clip": "med_corps-esprit_15",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux la laisser être présente, sans devoir la suivre ni la combattre.",
+            "clip": "med_corps-esprit_17",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être peux-tu retrouver un appui qui t’aide à être ici.",
+            "clip": "med_corps-esprit_18",
+            "seconds": 30
+          },
+          {
+            "text": "Et tu peux prendre soin de toi de la manière qui te convient aujourd’hui.",
+            "clip": "med_corps-esprit_20",
+            "seconds": 30
+          },
+          {
+            "text": "À présent, ton attention peut retrouver les sons et l’espace autour de toi.",
+            "clip": "med_corps-esprit_21",
+            "seconds": 30
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras bouger tranquillement et emporter cette attention avec toi.",
+            "clip": "med_corps-esprit_23",
+            "seconds": 30
+          }
+        ],
+        "enveloppante": [
+          {
+            "text": "Bienvenue. Tu peux prendre ces quelques minutes pour retrouver ton corps, tel qu’il est aujourd’hui.",
+            "clip": "med_corps-esprit_00",
+            "seconds": 20
+          },
+          {
+            "text": "Il n’est pas nécessaire d’aimer toutes tes sensations pour participer à ce moment.",
+            "clip": "med_corps-esprit_01",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux choisir une position qui t’apporte suffisamment de confort.",
+            "clip": "med_corps-esprit_02",
+            "seconds": 20
+          },
+          {
+            "text": "Et maintenant, je t’invite à sentir un appui, celui du sol ou du siège.",
+            "clip": "med_corps-esprit_03",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être peux-tu remarquer la température de l’air sur ta peau.",
+            "clip": "med_corps-esprit_04",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as rien à mesurer, ni à comparer.",
+            "clip": "med_corps-esprit_05",
+            "seconds": 20
+          },
+          {
+            "text": "Tout doucement, ton attention peut retrouver le mouvement de ta respiration.",
+            "clip": "med_corps-esprit_06",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux laisser ton ventre et ta poitrine bouger à leur manière.",
+            "clip": "med_corps-esprit_07",
+            "seconds": 20
+          },
+          {
+            "text": "Si une pensée critique sur ton apparence se présente, tu peux simplement la reconnaître.",
+            "clip": "med_corps-esprit_08",
+            "seconds": 20
+          },
+          {
+            "text": "Cette pensée n’a pas besoin de définir ce que tu vaux.",
+            "clip": "med_corps-esprit_09",
+            "seconds": 20
+          },
+          {
+            "text": "Et si cela t’aide, tu peux revenir à une sensation neutre, comme le contact de tes mains.",
+            "clip": "med_corps-esprit_10",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être peux-tu remarquer une chose que ton corps te permet de faire aujourd’hui.",
+            "clip": "med_corps-esprit_11",
+            "seconds": 20
+          },
+          {
+            "text": "Ce peut être un geste ordinaire, une respiration, ou un moment de repos.",
+            "clip": "med_corps-esprit_12",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas à ignorer les douleurs ou les limites que tu rencontres.",
+            "clip": "med_corps-esprit_13",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux adapter ta position, ou choisir de porter ton attention ailleurs.",
+            "clip": "med_corps-esprit_14",
+            "seconds": 20
+          },
+          {
+            "text": "Et pendant quelques instants, tu peux laisser ton corps exister sans l’évaluer.",
+            "clip": "med_corps-esprit_15",
+            "seconds": 20
+          },
+          {
+            "text": "Maintenant, je t’invite à remarquer une pensée qui traverse ton esprit.",
+            "clip": "med_corps-esprit_16",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux la laisser être présente, sans devoir la suivre ni la combattre.",
+            "clip": "med_corps-esprit_17",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être peux-tu retrouver un appui qui t’aide à être ici.",
+            "clip": "med_corps-esprit_18",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas besoin de changer ton corps pour lui accorder du respect.",
+            "clip": "med_corps-esprit_19",
+            "seconds": 20
+          },
+          {
+            "text": "Et tu peux prendre soin de toi de la manière qui te convient aujourd’hui.",
+            "clip": "med_corps-esprit_20",
+            "seconds": 20
+          },
+          {
+            "text": "À présent, ton attention peut retrouver les sons et l’espace autour de toi.",
+            "clip": "med_corps-esprit_21",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux choisir un petit geste de confort pour la suite de ta journée.",
+            "clip": "med_corps-esprit_22",
+            "seconds": 20
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras bouger tranquillement et emporter cette attention avec toi.",
+            "clip": "med_corps-esprit_23",
+            "seconds": 20
+          }
+        ]
+      }
+    },
+    {
+      "id": "balayage-corporel",
+      "name": "Balayage corporel approfondi",
+      "minutes": 12,
+      "category": "Corps et esprit",
+      "description": "Explorer progressivement les sensations, des pieds au visage.",
+      "coverTheme": "detente",
+      "scripts": {
+        "discrete": [
+          {
+            "text": "Bienvenue. Tu peux t’installer assis ou allongé, dans une position confortable.",
+            "clip": "med_balayage-corporel_00",
+            "seconds": 48
+          },
+          {
+            "text": "Il n’y a pas de sensation particulière à obtenir pendant ce parcours.",
+            "clip": "med_balayage-corporel_03",
+            "seconds": 48
+          },
+          {
+            "text": "Peut-être sens-tu leur température, leur contact, ou rien de précis.",
+            "clip": "med_balayage-corporel_05",
+            "seconds": 48
+          },
+          {
+            "text": "Tu peux accueillir les sensations telles qu’elles apparaissent, sans les retenir.",
+            "clip": "med_balayage-corporel_08",
+            "seconds": 48
+          },
+          {
+            "text": "Tout doucement, tu peux laisser ton attention remonter vers les chevilles.",
+            "clip": "med_balayage-corporel_10",
+            "seconds": 48
+          },
+          {
+            "text": "Si une zone est douloureuse, tu peux porter ton attention vers un endroit plus confortable.",
+            "clip": "med_balayage-corporel_13",
+            "seconds": 48
+          },
+          {
+            "text": "Tu peux remarquer leur position sans chercher à la corriger.",
+            "clip": "med_balayage-corporel_15",
+            "seconds": 48
+          },
+          {
+            "text": "Tu peux laisser ton bassin se déposer sur le support.",
+            "clip": "med_balayage-corporel_18",
+            "seconds": 48
+          },
+          {
+            "text": "Tu peux accueillir cette différence, sans chercher à l’effacer.",
+            "clip": "med_balayage-corporel_20",
+            "seconds": 48
+          },
+          {
+            "text": "Et tout doucement, tu peux remarquer le contact de ton dos avec le support.",
+            "clip": "med_balayage-corporel_23",
+            "seconds": 48
+          },
+          {
+            "text": "Maintenant, tu peux sentir ta poitrine et la façon dont elle bouge naturellement.",
+            "clip": "med_balayage-corporel_25",
+            "seconds": 48
+          },
+          {
+            "text": "Tu peux retrouver la sensation de tes coudes, puis de tes avant-bras.",
+            "clip": "med_balayage-corporel_28",
+            "seconds": 48
+          },
+          {
+            "text": "Tu peux laisser tes mains trouver une place confortable.",
+            "clip": "med_balayage-corporel_30",
+            "seconds": 48
+          },
+          {
+            "text": "À présent, je t’invite à sentir ton corps dans son ensemble, avec douceur.",
+            "clip": "med_balayage-corporel_33",
+            "seconds": 48
+          },
+          {
+            "text": "Lorsque tu seras prêt, tu pourras bouger tranquillement, en gardant cette attention à tes sensations.",
+            "clip": "med_balayage-corporel_35",
+            "seconds": 48
+          }
+        ],
+        "equilibree": [
+          {
+            "text": "Bienvenue. Tu peux t’installer assis ou allongé, dans une position confortable.",
+            "clip": "med_balayage-corporel_00",
+            "seconds": 30
+          },
+          {
+            "text": "Je t’invite à remarquer les appuis de ton corps et le mouvement de ton souffle.",
+            "clip": "med_balayage-corporel_02",
+            "seconds": 30
+          },
+          {
+            "text": "Il n’y a pas de sensation particulière à obtenir pendant ce parcours.",
+            "clip": "med_balayage-corporel_03",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être sens-tu leur température, leur contact, ou rien de précis.",
+            "clip": "med_balayage-corporel_05",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux ensuite remarquer la plante de ce pied et son talon.",
+            "clip": "med_balayage-corporel_06",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux accueillir les sensations telles qu’elles apparaissent, sans les retenir.",
+            "clip": "med_balayage-corporel_08",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être perçois-tu le contact du talon droit ou de la plante du pied.",
+            "clip": "med_balayage-corporel_09",
+            "seconds": 30
+          },
+          {
+            "text": "Tu n’as pas besoin de bouger pour explorer cet endroit.",
+            "clip": "med_balayage-corporel_11",
+            "seconds": 30
+          },
+          {
+            "text": "Puis tu peux sentir tes mollets, là où ils prennent appui.",
+            "clip": "med_balayage-corporel_12",
+            "seconds": 30
+          },
+          {
+            "text": "À présent, ton attention peut se poser autour de tes genoux.",
+            "clip": "med_balayage-corporel_14",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux remarquer leur position sans chercher à la corriger.",
+            "clip": "med_balayage-corporel_15",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être sens-tu leur poids, ou la température du tissu sur ta peau.",
+            "clip": "med_balayage-corporel_17",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux laisser ton bassin se déposer sur le support.",
+            "clip": "med_balayage-corporel_18",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux accueillir cette différence, sans chercher à l’effacer.",
+            "clip": "med_balayage-corporel_20",
+            "seconds": 30
+          },
+          {
+            "text": "Puis ton attention peut retrouver ton ventre, au rythme naturel du souffle.",
+            "clip": "med_balayage-corporel_21",
+            "seconds": 30
+          },
+          {
+            "text": "Et tout doucement, tu peux remarquer le contact de ton dos avec le support.",
+            "clip": "med_balayage-corporel_23",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux laisser les sensations du dos être présentes, sans chercher à les interpréter.",
+            "clip": "med_balayage-corporel_24",
+            "seconds": 30
+          },
+          {
+            "text": "Et lorsque tu le souhaites, ton attention peut se poser sur tes épaules.",
+            "clip": "med_balayage-corporel_26",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être tes bras reposent-ils à tes côtés, ou sur tes jambes.",
+            "clip": "med_balayage-corporel_27",
+            "seconds": 30
+          },
+          {
+            "text": "Et maintenant, tu peux remarquer tes mains, jusqu’au bout de tes doigts.",
+            "clip": "med_balayage-corporel_29",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux laisser tes mains trouver une place confortable.",
+            "clip": "med_balayage-corporel_30",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux remarquer les joues, les yeux et le front, sans forcer le relâchement.",
+            "clip": "med_balayage-corporel_32",
+            "seconds": 30
+          },
+          {
+            "text": "À présent, je t’invite à sentir ton corps dans son ensemble, avec douceur.",
+            "clip": "med_balayage-corporel_33",
+            "seconds": 30
+          },
+          {
+            "text": "Lorsque tu seras prêt, tu pourras bouger tranquillement, en gardant cette attention à tes sensations.",
+            "clip": "med_balayage-corporel_35",
+            "seconds": 30
+          }
+        ],
+        "enveloppante": [
+          {
+            "text": "Bienvenue. Tu peux t’installer assis ou allongé, dans une position confortable.",
+            "clip": "med_balayage-corporel_00",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux garder les yeux ouverts, et changer de position à tout moment.",
+            "clip": "med_balayage-corporel_01",
+            "seconds": 20
+          },
+          {
+            "text": "Je t’invite à remarquer les appuis de ton corps et le mouvement de ton souffle.",
+            "clip": "med_balayage-corporel_02",
+            "seconds": 20
+          },
+          {
+            "text": "Il n’y a pas de sensation particulière à obtenir pendant ce parcours.",
+            "clip": "med_balayage-corporel_03",
+            "seconds": 20
+          },
+          {
+            "text": "Tout doucement, ton attention peut se poser sur les orteils de ton pied gauche.",
+            "clip": "med_balayage-corporel_04",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être sens-tu leur température, leur contact, ou rien de précis.",
+            "clip": "med_balayage-corporel_05",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux ensuite remarquer la plante de ce pied et son talon.",
+            "clip": "med_balayage-corporel_06",
+            "seconds": 20
+          },
+          {
+            "text": "Et maintenant, ton attention peut retrouver les orteils de l’autre pied.",
+            "clip": "med_balayage-corporel_07",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux accueillir les sensations telles qu’elles apparaissent, sans les retenir.",
+            "clip": "med_balayage-corporel_08",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être perçois-tu le contact du talon droit ou de la plante du pied.",
+            "clip": "med_balayage-corporel_09",
+            "seconds": 20
+          },
+          {
+            "text": "Tout doucement, tu peux laisser ton attention remonter vers les chevilles.",
+            "clip": "med_balayage-corporel_10",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas besoin de bouger pour explorer cet endroit.",
+            "clip": "med_balayage-corporel_11",
+            "seconds": 20
+          },
+          {
+            "text": "Puis tu peux sentir tes mollets, là où ils prennent appui.",
+            "clip": "med_balayage-corporel_12",
+            "seconds": 20
+          },
+          {
+            "text": "Si une zone est douloureuse, tu peux porter ton attention vers un endroit plus confortable.",
+            "clip": "med_balayage-corporel_13",
+            "seconds": 20
+          },
+          {
+            "text": "À présent, ton attention peut se poser autour de tes genoux.",
+            "clip": "med_balayage-corporel_14",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux remarquer leur position sans chercher à la corriger.",
+            "clip": "med_balayage-corporel_15",
+            "seconds": 20
+          },
+          {
+            "text": "Et maintenant, tu peux retrouver les sensations de tes cuisses.",
+            "clip": "med_balayage-corporel_16",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être sens-tu leur poids, ou la température du tissu sur ta peau.",
+            "clip": "med_balayage-corporel_17",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux laisser ton bassin se déposer sur le support.",
+            "clip": "med_balayage-corporel_18",
+            "seconds": 20
+          },
+          {
+            "text": "Il se peut que tes hanches soient plus faciles à sentir d’un côté que de l’autre.",
+            "clip": "med_balayage-corporel_19",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux accueillir cette différence, sans chercher à l’effacer.",
+            "clip": "med_balayage-corporel_20",
+            "seconds": 20
+          },
+          {
+            "text": "Puis ton attention peut retrouver ton ventre, au rythme naturel du souffle.",
+            "clip": "med_balayage-corporel_21",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as rien à faire pour modifier ce mouvement.",
+            "clip": "med_balayage-corporel_22",
+            "seconds": 20
+          },
+          {
+            "text": "Et tout doucement, tu peux remarquer le contact de ton dos avec le support.",
+            "clip": "med_balayage-corporel_23",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux laisser les sensations du dos être présentes, sans chercher à les interpréter.",
+            "clip": "med_balayage-corporel_24",
+            "seconds": 20
+          },
+          {
+            "text": "Maintenant, tu peux sentir ta poitrine et la façon dont elle bouge naturellement.",
+            "clip": "med_balayage-corporel_25",
+            "seconds": 20
+          },
+          {
+            "text": "Et lorsque tu le souhaites, ton attention peut se poser sur tes épaules.",
+            "clip": "med_balayage-corporel_26",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être tes bras reposent-ils à tes côtés, ou sur tes jambes.",
+            "clip": "med_balayage-corporel_27",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux retrouver la sensation de tes coudes, puis de tes avant-bras.",
+            "clip": "med_balayage-corporel_28",
+            "seconds": 20
+          },
+          {
+            "text": "Et maintenant, tu peux remarquer tes mains, jusqu’au bout de tes doigts.",
+            "clip": "med_balayage-corporel_29",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux laisser tes mains trouver une place confortable.",
+            "clip": "med_balayage-corporel_30",
+            "seconds": 20
+          },
+          {
+            "text": "Tout doucement, ton attention peut remonter vers le cou, puis le visage.",
+            "clip": "med_balayage-corporel_31",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux remarquer les joues, les yeux et le front, sans forcer le relâchement.",
+            "clip": "med_balayage-corporel_32",
+            "seconds": 20
+          },
+          {
+            "text": "À présent, je t’invite à sentir ton corps dans son ensemble, avec douceur.",
+            "clip": "med_balayage-corporel_33",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux retrouver ton environnement, les sons et la lumière autour de toi.",
+            "clip": "med_balayage-corporel_34",
+            "seconds": 20
+          },
+          {
+            "text": "Lorsque tu seras prêt, tu pourras bouger tranquillement, en gardant cette attention à tes sensations.",
+            "clip": "med_balayage-corporel_35",
+            "seconds": 20
+          }
+        ]
+      }
+    },
+    {
+      "id": "metta",
+      "name": "Bienveillance envers toi et les autres",
+      "minutes": 10,
+      "category": "Bienveillance",
+      "description": "Une pratique de souhaits bienveillants inspirée de la méditation Metta.",
+      "coverTheme": "bienveillance",
+      "scripts": {
+        "discrete": [
+          {
+            "text": "Bienvenue. Tu peux t’installer dans un endroit où tu te sens suffisamment à l’aise.",
+            "clip": "med_metta_00",
+            "seconds": 50
+          },
+          {
+            "text": "Et lorsque tu le souhaites, tu peux te proposer un souhait bienveillant.",
+            "clip": "med_metta_03",
+            "seconds": 50
+          },
+          {
+            "text": "Tu peux aussi te souhaiter un peu de paix, de repos ou de courage.",
+            "clip": "med_metta_05",
+            "seconds": 50
+          },
+          {
+            "text": "Et si rien ne change dans tes sensations, tu peux simplement rester présent.",
+            "clip": "med_metta_08",
+            "seconds": 50
+          },
+          {
+            "text": "Peut-être peux-tu lui souhaiter de trouver un peu de sérénité.",
+            "clip": "med_metta_11",
+            "seconds": 50
+          },
+          {
+            "text": "Tu peux simplement lui adresser une intention respectueuse, intérieurement.",
+            "clip": "med_metta_13",
+            "seconds": 50
+          },
+          {
+            "text": "Elle peut avoir des préoccupations ou des besoins que tu ignores.",
+            "clip": "med_metta_16",
+            "seconds": 50
+          },
+          {
+            "text": "Tu n’as rien à faire de plus pour cet instant.",
+            "clip": "med_metta_18",
+            "seconds": 50
+          },
+          {
+            "text": "La bienveillance peut coexister avec des limites claires.",
+            "clip": "med_metta_21",
+            "seconds": 50
+          },
+          {
+            "text": "Et tu peux revenir vers toi, sans t’oublier dans ce souhait.",
+            "clip": "med_metta_24",
+            "seconds": 50
+          },
+          {
+            "text": "Pendant quelques instants, tu peux laisser ces souhaits devenir silencieux.",
+            "clip": "med_metta_26",
+            "seconds": 50
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras reprendre ta journée avec cette intention.",
+            "clip": "med_metta_29",
+            "seconds": 50
+          }
+        ],
+        "equilibree": [
+          {
+            "text": "Bienvenue. Tu peux t’installer dans un endroit où tu te sens suffisamment à l’aise.",
+            "clip": "med_metta_00",
+            "seconds": 30
+          },
+          {
+            "text": "Je t’invite à retrouver tes appuis et ton souffle naturel.",
+            "clip": "med_metta_02",
+            "seconds": 30
+          },
+          {
+            "text": "Et lorsque tu le souhaites, tu peux te proposer un souhait bienveillant.",
+            "clip": "med_metta_03",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux aussi te souhaiter un peu de paix, de repos ou de courage.",
+            "clip": "med_metta_05",
+            "seconds": 30
+          },
+          {
+            "text": "Il n’est pas nécessaire de croire parfaitement à ces mots.",
+            "clip": "med_metta_06",
+            "seconds": 30
+          },
+          {
+            "text": "Et si rien ne change dans tes sensations, tu peux simplement rester présent.",
+            "clip": "med_metta_08",
+            "seconds": 30
+          },
+          {
+            "text": "Maintenant, je t’invite à penser à une personne dont la présence te fait du bien.",
+            "clip": "med_metta_09",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être peux-tu lui souhaiter de trouver un peu de sérénité.",
+            "clip": "med_metta_11",
+            "seconds": 30
+          },
+          {
+            "text": "Tu n’as pas besoin de connaître les difficultés qu’elle traverse.",
+            "clip": "med_metta_12",
+            "seconds": 30
+          },
+          {
+            "text": "Et si un autre souvenir apparaît, tu peux revenir à cette intention.",
+            "clip": "med_metta_14",
+            "seconds": 30
+          },
+          {
+            "text": "Tout doucement, tu peux penser à une personne que tu connais peu.",
+            "clip": "med_metta_15",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux lui souhaiter de trouver les conditions dont elle a besoin pour aller bien.",
+            "clip": "med_metta_17",
+            "seconds": 30
+          },
+          {
+            "text": "Tu n’as rien à faire de plus pour cet instant.",
+            "clip": "med_metta_18",
+            "seconds": 30
+          },
+          {
+            "text": "Tu n’as pas à inclure une personne qui t’a fait du mal.",
+            "clip": "med_metta_20",
+            "seconds": 30
+          },
+          {
+            "text": "La bienveillance peut coexister avec des limites claires.",
+            "clip": "med_metta_21",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être peux-tu leur souhaiter un peu de sécurité et de respect.",
+            "clip": "med_metta_23",
+            "seconds": 30
+          },
+          {
+            "text": "Et tu peux revenir vers toi, sans t’oublier dans ce souhait.",
+            "clip": "med_metta_24",
+            "seconds": 30
+          },
+          {
+            "text": "Pendant quelques instants, tu peux laisser ces souhaits devenir silencieux.",
+            "clip": "med_metta_26",
+            "seconds": 30
+          },
+          {
+            "text": "À présent, retrouve le contact de ton corps avec son support.",
+            "clip": "med_metta_27",
+            "seconds": 30
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras reprendre ta journée avec cette intention.",
+            "clip": "med_metta_29",
+            "seconds": 30
+          }
+        ],
+        "enveloppante": [
+          {
+            "text": "Bienvenue. Tu peux t’installer dans un endroit où tu te sens suffisamment à l’aise.",
+            "clip": "med_metta_00",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas besoin de ressentir une émotion particulière pour commencer.",
+            "clip": "med_metta_01",
+            "seconds": 20
+          },
+          {
+            "text": "Je t’invite à retrouver tes appuis et ton souffle naturel.",
+            "clip": "med_metta_02",
+            "seconds": 20
+          },
+          {
+            "text": "Et lorsque tu le souhaites, tu peux te proposer un souhait bienveillant.",
+            "clip": "med_metta_03",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être ces mots te conviennent : que je puisse être en sécurité.",
+            "clip": "med_metta_04",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux aussi te souhaiter un peu de paix, de repos ou de courage.",
+            "clip": "med_metta_05",
+            "seconds": 20
+          },
+          {
+            "text": "Il n’est pas nécessaire de croire parfaitement à ces mots.",
+            "clip": "med_metta_06",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux les laisser résonner, ou choisir une formulation qui te ressemble.",
+            "clip": "med_metta_07",
+            "seconds": 20
+          },
+          {
+            "text": "Et si rien ne change dans tes sensations, tu peux simplement rester présent.",
+            "clip": "med_metta_08",
+            "seconds": 20
+          },
+          {
+            "text": "Maintenant, je t’invite à penser à une personne dont la présence te fait du bien.",
+            "clip": "med_metta_09",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux imaginer son visage, ou simplement évoquer son nom dans ton esprit.",
+            "clip": "med_metta_10",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être peux-tu lui souhaiter de trouver un peu de sérénité.",
+            "clip": "med_metta_11",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas besoin de connaître les difficultés qu’elle traverse.",
+            "clip": "med_metta_12",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux simplement lui adresser une intention respectueuse, intérieurement.",
+            "clip": "med_metta_13",
+            "seconds": 20
+          },
+          {
+            "text": "Et si un autre souvenir apparaît, tu peux revenir à cette intention.",
+            "clip": "med_metta_14",
+            "seconds": 20
+          },
+          {
+            "text": "Tout doucement, tu peux penser à une personne que tu connais peu.",
+            "clip": "med_metta_15",
+            "seconds": 20
+          },
+          {
+            "text": "Elle peut avoir des préoccupations ou des besoins que tu ignores.",
+            "clip": "med_metta_16",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux lui souhaiter de trouver les conditions dont elle a besoin pour aller bien.",
+            "clip": "med_metta_17",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as rien à faire de plus pour cet instant.",
+            "clip": "med_metta_18",
+            "seconds": 20
+          },
+          {
+            "text": "Et si tu ne souhaites pas évoquer quelqu’un d’autre, tu peux rester avec toi-même.",
+            "clip": "med_metta_19",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas à inclure une personne qui t’a fait du mal.",
+            "clip": "med_metta_20",
+            "seconds": 20
+          },
+          {
+            "text": "La bienveillance peut coexister avec des limites claires.",
+            "clip": "med_metta_21",
+            "seconds": 20
+          },
+          {
+            "text": "Maintenant, tu peux élargir cette intention aux personnes qui t’entourent.",
+            "clip": "med_metta_22",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être peux-tu leur souhaiter un peu de sécurité et de respect.",
+            "clip": "med_metta_23",
+            "seconds": 20
+          },
+          {
+            "text": "Et tu peux revenir vers toi, sans t’oublier dans ce souhait.",
+            "clip": "med_metta_24",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux t’accorder le droit de recevoir la même attention.",
+            "clip": "med_metta_25",
+            "seconds": 20
+          },
+          {
+            "text": "Pendant quelques instants, tu peux laisser ces souhaits devenir silencieux.",
+            "clip": "med_metta_26",
+            "seconds": 20
+          },
+          {
+            "text": "À présent, retrouve le contact de ton corps avec son support.",
+            "clip": "med_metta_27",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux garder une intention bienveillante, sans obligation de la mettre en pratique immédiatement.",
+            "clip": "med_metta_28",
+            "seconds": 20
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras reprendre ta journée avec cette intention.",
+            "clip": "med_metta_29",
+            "seconds": 20
+          }
+        ]
+      }
+    },
+    {
+      "id": "marche-meditative",
+      "name": "Marcher en pleine présence",
+      "minutes": 8,
+      "category": "Présence",
+      "description": "Une marche lente, les yeux ouverts, dans un espace sûr et dégagé.",
+      "coverTheme": "ancrage",
+      "scripts": {
+        "discrete": [
+          {
+            "text": "Bienvenue. Choisis pour cette marche un espace sûr, dégagé et sans circulation.",
+            "clip": "med_marche-meditative_00",
+            "seconds": 48
+          },
+          {
+            "text": "Peut-être sens-tu déjà le poids de ton corps sur tes pieds.",
+            "clip": "med_marche-meditative_03",
+            "seconds": 48
+          },
+          {
+            "text": "Et maintenant, tu peux remarquer le contact d’un pied avec le sol.",
+            "clip": "med_marche-meditative_05",
+            "seconds": 48
+          },
+          {
+            "text": "Tu peux marcher naturellement, en restant disponible à ton environnement.",
+            "clip": "med_marche-meditative_08",
+            "seconds": 48
+          },
+          {
+            "text": "Peut-être remarques-tu le mouvement de tes bras lorsque tu avances.",
+            "clip": "med_marche-meditative_10",
+            "seconds": 48
+          },
+          {
+            "text": "Les sons autour de toi peuvent aussi faire partie de cette marche.",
+            "clip": "med_marche-meditative_13",
+            "seconds": 48
+          },
+          {
+            "text": "Il n’y a pas de distance à parcourir ni de vitesse à atteindre.",
+            "clip": "med_marche-meditative_15",
+            "seconds": 48
+          },
+          {
+            "text": "Peut-être peux-tu remarquer la différence entre le mouvement et l’immobilité.",
+            "clip": "med_marche-meditative_18",
+            "seconds": 48
+          },
+          {
+            "text": "Tu peux garder ton attention ouverte, à la fois sur ton corps et sur l’espace.",
+            "clip": "med_marche-meditative_20",
+            "seconds": 48
+          },
+          {
+            "text": "Lorsque tu seras prêt, tu pourras reprendre ton chemin à ton rythme.",
+            "clip": "med_marche-meditative_23",
+            "seconds": 48
+          }
+        ],
+        "equilibree": [
+          {
+            "text": "Bienvenue. Choisis pour cette marche un espace sûr, dégagé et sans circulation.",
+            "clip": "med_marche-meditative_00",
+            "seconds": 30
+          },
+          {
+            "text": "Avant de commencer, prends le temps de retrouver tes deux appuis.",
+            "clip": "med_marche-meditative_02",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être sens-tu déjà le poids de ton corps sur tes pieds.",
+            "clip": "med_marche-meditative_03",
+            "seconds": 30
+          },
+          {
+            "text": "Et maintenant, tu peux remarquer le contact d’un pied avec le sol.",
+            "clip": "med_marche-meditative_05",
+            "seconds": 30
+          },
+          {
+            "text": "Puis ton attention peut retrouver l’autre pied, lorsqu’il prend appui.",
+            "clip": "med_marche-meditative_06",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux marcher naturellement, en restant disponible à ton environnement.",
+            "clip": "med_marche-meditative_08",
+            "seconds": 30
+          },
+          {
+            "text": "Et si ton attention s’éloigne, tu peux revenir à la sensation de tes pas.",
+            "clip": "med_marche-meditative_09",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux les laisser bouger naturellement, sans les placer d’une façon particulière.",
+            "clip": "med_marche-meditative_11",
+            "seconds": 30
+          },
+          {
+            "text": "Et maintenant, tu peux sentir l’air sur ton visage ou sur tes mains.",
+            "clip": "med_marche-meditative_12",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux regarder devant toi et adapter ton trajet si nécessaire.",
+            "clip": "med_marche-meditative_14",
+            "seconds": 30
+          },
+          {
+            "text": "Il n’y a pas de distance à parcourir ni de vitesse à atteindre.",
+            "clip": "med_marche-meditative_15",
+            "seconds": 30
+          },
+          {
+            "text": "Et si tu souhaites t’arrêter, tu peux retrouver tes deux appuis tranquillement.",
+            "clip": "med_marche-meditative_17",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être peux-tu remarquer la différence entre le mouvement et l’immobilité.",
+            "clip": "med_marche-meditative_18",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux garder ton attention ouverte, à la fois sur ton corps et sur l’espace.",
+            "clip": "med_marche-meditative_20",
+            "seconds": 30
+          },
+          {
+            "text": "À présent, choisis un endroit sûr où tu peux t’arrêter.",
+            "clip": "med_marche-meditative_21",
+            "seconds": 30
+          },
+          {
+            "text": "Lorsque tu seras prêt, tu pourras reprendre ton chemin à ton rythme.",
+            "clip": "med_marche-meditative_23",
+            "seconds": 30
+          }
+        ],
+        "enveloppante": [
+          {
+            "text": "Bienvenue. Choisis pour cette marche un espace sûr, dégagé et sans circulation.",
+            "clip": "med_marche-meditative_00",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux garder les yeux ouverts et rester attentif à ce qui t’entoure.",
+            "clip": "med_marche-meditative_01",
+            "seconds": 20
+          },
+          {
+            "text": "Avant de commencer, prends le temps de retrouver tes deux appuis.",
+            "clip": "med_marche-meditative_02",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être sens-tu déjà le poids de ton corps sur tes pieds.",
+            "clip": "med_marche-meditative_03",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux commencer à marcher, à une allure qui te paraît confortable.",
+            "clip": "med_marche-meditative_04",
+            "seconds": 20
+          },
+          {
+            "text": "Et maintenant, tu peux remarquer le contact d’un pied avec le sol.",
+            "clip": "med_marche-meditative_05",
+            "seconds": 20
+          },
+          {
+            "text": "Puis ton attention peut retrouver l’autre pied, lorsqu’il prend appui.",
+            "clip": "med_marche-meditative_06",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas besoin de ralentir de manière inhabituelle.",
+            "clip": "med_marche-meditative_07",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux marcher naturellement, en restant disponible à ton environnement.",
+            "clip": "med_marche-meditative_08",
+            "seconds": 20
+          },
+          {
+            "text": "Et si ton attention s’éloigne, tu peux revenir à la sensation de tes pas.",
+            "clip": "med_marche-meditative_09",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être remarques-tu le mouvement de tes bras lorsque tu avances.",
+            "clip": "med_marche-meditative_10",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux les laisser bouger naturellement, sans les placer d’une façon particulière.",
+            "clip": "med_marche-meditative_11",
+            "seconds": 20
+          },
+          {
+            "text": "Et maintenant, tu peux sentir l’air sur ton visage ou sur tes mains.",
+            "clip": "med_marche-meditative_12",
+            "seconds": 20
+          },
+          {
+            "text": "Les sons autour de toi peuvent aussi faire partie de cette marche.",
+            "clip": "med_marche-meditative_13",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux regarder devant toi et adapter ton trajet si nécessaire.",
+            "clip": "med_marche-meditative_14",
+            "seconds": 20
+          },
+          {
+            "text": "Il n’y a pas de distance à parcourir ni de vitesse à atteindre.",
+            "clip": "med_marche-meditative_15",
+            "seconds": 20
+          },
+          {
+            "text": "Chaque pas peut être une occasion de retrouver ton attention.",
+            "clip": "med_marche-meditative_16",
+            "seconds": 20
+          },
+          {
+            "text": "Et si tu souhaites t’arrêter, tu peux retrouver tes deux appuis tranquillement.",
+            "clip": "med_marche-meditative_17",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être peux-tu remarquer la différence entre le mouvement et l’immobilité.",
+            "clip": "med_marche-meditative_18",
+            "seconds": 20
+          },
+          {
+            "text": "Puis, si cela te convient, tu peux reprendre quelques pas.",
+            "clip": "med_marche-meditative_19",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux garder ton attention ouverte, à la fois sur ton corps et sur l’espace.",
+            "clip": "med_marche-meditative_20",
+            "seconds": 20
+          },
+          {
+            "text": "À présent, choisis un endroit sûr où tu peux t’arrêter.",
+            "clip": "med_marche-meditative_21",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux prendre quelques instants pour sentir le sol sous tes pieds.",
+            "clip": "med_marche-meditative_22",
+            "seconds": 20
+          },
+          {
+            "text": "Lorsque tu seras prêt, tu pourras reprendre ton chemin à ton rythme.",
+            "clip": "med_marche-meditative_23",
+            "seconds": 20
+          }
+        ]
+      }
+    },
+    {
+      "id": "observer-pensees",
+      "name": "Observer tes pensées",
+      "minutes": 8,
+      "category": "Concentration",
+      "description": "Reconnaître les pensées sans être obligé de les suivre.",
+      "coverTheme": "clarte",
+      "scripts": {
+        "discrete": [
+          {
+            "text": "Bienvenue. Tu peux t’installer sans attendre que ton esprit soit calme.",
+            "clip": "med_observer-pensees_00",
+            "seconds": 48
+          },
+          {
+            "text": "Et si une pensée se présente déjà, tu peux simplement reconnaître sa présence.",
+            "clip": "med_observer-pensees_03",
+            "seconds": 48
+          },
+          {
+            "text": "Peut-être est-ce un souvenir, un projet, une inquiétude ou une image.",
+            "clip": "med_observer-pensees_05",
+            "seconds": 48
+          },
+          {
+            "text": "Une autre pensée peut arriver presque aussitôt.",
+            "clip": "med_observer-pensees_08",
+            "seconds": 48
+          },
+          {
+            "text": "Tu peux simplement remarquer que ton attention a changé de direction.",
+            "clip": "med_observer-pensees_10",
+            "seconds": 48
+          },
+          {
+            "text": "Si elles deviennent inconfortables, tu peux regarder autour de toi ou faire une pause.",
+            "clip": "med_observer-pensees_13",
+            "seconds": 48
+          },
+          {
+            "text": "Et pendant quelques instants, tu peux observer les pensées apparaître et changer.",
+            "clip": "med_observer-pensees_15",
+            "seconds": 48
+          },
+          {
+            "text": "Tu peux revenir à ton corps, chaque fois que cela te convient.",
+            "clip": "med_observer-pensees_18",
+            "seconds": 48
+          },
+          {
+            "text": "À présent, tu peux élargir ton attention aux sons qui t’entourent.",
+            "clip": "med_observer-pensees_20",
+            "seconds": 48
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras reprendre ta journée, avec cette liberté de choisir ton attention.",
+            "clip": "med_observer-pensees_23",
+            "seconds": 48
+          }
+        ],
+        "equilibree": [
+          {
+            "text": "Bienvenue. Tu peux t’installer sans attendre que ton esprit soit calme.",
+            "clip": "med_observer-pensees_00",
+            "seconds": 30
+          },
+          {
+            "text": "Je t’invite à remarquer le mouvement naturel de ta respiration.",
+            "clip": "med_observer-pensees_02",
+            "seconds": 30
+          },
+          {
+            "text": "Et si une pensée se présente déjà, tu peux simplement reconnaître sa présence.",
+            "clip": "med_observer-pensees_03",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être est-ce un souvenir, un projet, une inquiétude ou une image.",
+            "clip": "med_observer-pensees_05",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux lui donner un nom très simple, si cela t’aide.",
+            "clip": "med_observer-pensees_06",
+            "seconds": 30
+          },
+          {
+            "text": "Une autre pensée peut arriver presque aussitôt.",
+            "clip": "med_observer-pensees_08",
+            "seconds": 30
+          },
+          {
+            "text": "Tu n’as pas à la chasser pour poursuivre cette pratique.",
+            "clip": "med_observer-pensees_09",
+            "seconds": 30
+          },
+          {
+            "text": "Puis tu peux retrouver le repère que tu avais choisi.",
+            "clip": "med_observer-pensees_11",
+            "seconds": 30
+          },
+          {
+            "text": "Il se peut que certaines pensées soient plus insistantes que d’autres.",
+            "clip": "med_observer-pensees_12",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux choisir de ne pas approfondir le contenu d’une pensée.",
+            "clip": "med_observer-pensees_14",
+            "seconds": 30
+          },
+          {
+            "text": "Et pendant quelques instants, tu peux observer les pensées apparaître et changer.",
+            "clip": "med_observer-pensees_15",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être peux-tu remarquer que tu n’es pas obligé de répondre à chacune.",
+            "clip": "med_observer-pensees_17",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux revenir à ton corps, chaque fois que cela te convient.",
+            "clip": "med_observer-pensees_18",
+            "seconds": 30
+          },
+          {
+            "text": "À présent, tu peux élargir ton attention aux sons qui t’entourent.",
+            "clip": "med_observer-pensees_20",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être as-tu envie de noter une idée utile après cette séance.",
+            "clip": "med_observer-pensees_21",
+            "seconds": 30
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras reprendre ta journée, avec cette liberté de choisir ton attention.",
+            "clip": "med_observer-pensees_23",
+            "seconds": 30
+          }
+        ],
+        "enveloppante": [
+          {
+            "text": "Bienvenue. Tu peux t’installer sans attendre que ton esprit soit calme.",
+            "clip": "med_observer-pensees_00",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux garder les yeux ouverts et retrouver un appui stable.",
+            "clip": "med_observer-pensees_01",
+            "seconds": 20
+          },
+          {
+            "text": "Je t’invite à remarquer le mouvement naturel de ta respiration.",
+            "clip": "med_observer-pensees_02",
+            "seconds": 20
+          },
+          {
+            "text": "Et si une pensée se présente déjà, tu peux simplement reconnaître sa présence.",
+            "clip": "med_observer-pensees_03",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas besoin de savoir pourquoi elle est arrivée.",
+            "clip": "med_observer-pensees_04",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être est-ce un souvenir, un projet, une inquiétude ou une image.",
+            "clip": "med_observer-pensees_05",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux lui donner un nom très simple, si cela t’aide.",
+            "clip": "med_observer-pensees_06",
+            "seconds": 20
+          },
+          {
+            "text": "Et ensuite, tu peux revenir à ton souffle ou à un son.",
+            "clip": "med_observer-pensees_07",
+            "seconds": 20
+          },
+          {
+            "text": "Une autre pensée peut arriver presque aussitôt.",
+            "clip": "med_observer-pensees_08",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas à la chasser pour poursuivre cette pratique.",
+            "clip": "med_observer-pensees_09",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux simplement remarquer que ton attention a changé de direction.",
+            "clip": "med_observer-pensees_10",
+            "seconds": 20
+          },
+          {
+            "text": "Puis tu peux retrouver le repère que tu avais choisi.",
+            "clip": "med_observer-pensees_11",
+            "seconds": 20
+          },
+          {
+            "text": "Il se peut que certaines pensées soient plus insistantes que d’autres.",
+            "clip": "med_observer-pensees_12",
+            "seconds": 20
+          },
+          {
+            "text": "Si elles deviennent inconfortables, tu peux regarder autour de toi ou faire une pause.",
+            "clip": "med_observer-pensees_13",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux choisir de ne pas approfondir le contenu d’une pensée.",
+            "clip": "med_observer-pensees_14",
+            "seconds": 20
+          },
+          {
+            "text": "Et pendant quelques instants, tu peux observer les pensées apparaître et changer.",
+            "clip": "med_observer-pensees_15",
+            "seconds": 20
+          },
+          {
+            "text": "Il n’est pas nécessaire de trouver un silence entre elles.",
+            "clip": "med_observer-pensees_16",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être peux-tu remarquer que tu n’es pas obligé de répondre à chacune.",
+            "clip": "med_observer-pensees_17",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux revenir à ton corps, chaque fois que cela te convient.",
+            "clip": "med_observer-pensees_18",
+            "seconds": 20
+          },
+          {
+            "text": "Et tu peux continuer à respirer naturellement, sans mesurer tes progrès.",
+            "clip": "med_observer-pensees_19",
+            "seconds": 20
+          },
+          {
+            "text": "À présent, tu peux élargir ton attention aux sons qui t’entourent.",
+            "clip": "med_observer-pensees_20",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être as-tu envie de noter une idée utile après cette séance.",
+            "clip": "med_observer-pensees_21",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux laisser les autres pensées attendre, sans chercher à les retenir.",
+            "clip": "med_observer-pensees_22",
+            "seconds": 20
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras reprendre ta journée, avec cette liberté de choisir ton attention.",
+            "clip": "med_observer-pensees_23",
+            "seconds": 20
+          }
+        ]
+      }
+    },
+    {
+      "id": "nidra",
+      "name": "Yoga Nidra · repos guidé",
+      "minutes": 15,
+      "category": "Sommeil",
+      "description": "Une relaxation inspirée du Yoga Nidra, à pratiquer allongé, sans chercher un état particulier.",
+      "coverTheme": "sommeil",
+      "scripts": {
+        "discrete": [
+          {
+            "text": "Bienvenue dans ce temps de repos guidé, inspiré du Yoga Nidra.",
+            "clip": "med_nidra_00",
+            "seconds": 50
+          },
+          {
+            "text": "Tu peux garder les yeux ouverts ou les laisser se fermer, à ton rythme.",
+            "clip": "med_nidra_03",
+            "seconds": 50
+          },
+          {
+            "text": "Et maintenant, je t’invite à retrouver les appuis de ton corps.",
+            "clip": "med_nidra_05",
+            "seconds": 50
+          },
+          {
+            "text": "Si tu le souhaites, tu peux choisir une intention très simple pour ce moment.",
+            "clip": "med_nidra_08",
+            "seconds": 50
+          },
+          {
+            "text": "Tu peux aussi poursuivre sans intention particulière.",
+            "clip": "med_nidra_10",
+            "seconds": 50
+          },
+          {
+            "text": "Et ton attention peut remonter vers l’avant-bras et le coude droit.",
+            "clip": "med_nidra_13",
+            "seconds": 50
+          },
+          {
+            "text": "Peut-être sens-tu le contact des doigts ou la température de la paume.",
+            "clip": "med_nidra_16",
+            "seconds": 50
+          },
+          {
+            "text": "Tu peux remarquer le coude, le bras et l’épaule gauche.",
+            "clip": "med_nidra_18",
+            "seconds": 50
+          },
+          {
+            "text": "Puis ton attention peut remonter vers la cheville et le mollet droit.",
+            "clip": "med_nidra_21",
+            "seconds": 50
+          },
+          {
+            "text": "Et tout doucement, ton attention peut retrouver le pied gauche.",
+            "clip": "med_nidra_23",
+            "seconds": 50
+          },
+          {
+            "text": "Tu peux retrouver la cuisse gauche, et le support sous tes deux jambes.",
+            "clip": "med_nidra_26",
+            "seconds": 50
+          },
+          {
+            "text": "Et ton attention peut remonter le long de ton dos, sans chercher de sensation précise.",
+            "clip": "med_nidra_28",
+            "seconds": 50
+          },
+          {
+            "text": "Peut-être sens-tu le contact de ta tête avec son support.",
+            "clip": "med_nidra_31",
+            "seconds": 50
+          },
+          {
+            "text": "Tu n’as pas besoin de modifier ton souffle, ni d’atteindre un état particulier.",
+            "clip": "med_nidra_34",
+            "seconds": 50
+          },
+          {
+            "text": "Tu peux laisser ta respiration continuer, pendant que ton corps se repose.",
+            "clip": "med_nidra_36",
+            "seconds": 50
+          },
+          {
+            "text": "Pendant encore quelques instants, tu peux rester au repos.",
+            "clip": "med_nidra_39",
+            "seconds": 50
+          },
+          {
+            "text": "Tu n’as pas besoin de t’y attacher ni de la répéter davantage.",
+            "clip": "med_nidra_41",
+            "seconds": 50
+          },
+          {
+            "text": "Et si tu pratiques avant de dormir, tu peux rester au repos, sans te presser.",
+            "clip": "med_nidra_44",
+            "seconds": 50
+          }
+        ],
+        "equilibree": [
+          {
+            "text": "Bienvenue dans ce temps de repos guidé, inspiré du Yoga Nidra.",
+            "clip": "med_nidra_00",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être un coussin sous tes genoux ou une couverture t’apportera du confort.",
+            "clip": "med_nidra_02",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux garder les yeux ouverts ou les laisser se fermer, à ton rythme.",
+            "clip": "med_nidra_03",
+            "seconds": 30
+          },
+          {
+            "text": "Et maintenant, je t’invite à retrouver les appuis de ton corps.",
+            "clip": "med_nidra_05",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux remarquer les sons autour de toi, sans chercher leur origine.",
+            "clip": "med_nidra_06",
+            "seconds": 30
+          },
+          {
+            "text": "Si tu le souhaites, tu peux choisir une intention très simple pour ce moment.",
+            "clip": "med_nidra_08",
+            "seconds": 30
+          },
+          {
+            "text": "Peut-être des mots comme repos, douceur ou présence te conviennent-ils.",
+            "clip": "med_nidra_09",
+            "seconds": 30
+          },
+          {
+            "text": "Tout doucement, ton attention peut se poser sur les doigts de ta main droite.",
+            "clip": "med_nidra_11",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux remarquer la paume, le dos de la main, puis le poignet.",
+            "clip": "med_nidra_12",
+            "seconds": 30
+          },
+          {
+            "text": "Puis tu peux retrouver le bras droit, jusqu’à ton épaule.",
+            "clip": "med_nidra_14",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux maintenant porter ton attention sur la main gauche.",
+            "clip": "med_nidra_15",
+            "seconds": 30
+          },
+          {
+            "text": "Et ton attention peut remonter vers le poignet, puis l’avant-bras gauche.",
+            "clip": "med_nidra_17",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux remarquer le coude, le bras et l’épaule gauche.",
+            "clip": "med_nidra_18",
+            "seconds": 30
+          },
+          {
+            "text": "Maintenant, tu peux retrouver la sensation du pied droit, jusqu’aux orteils.",
+            "clip": "med_nidra_20",
+            "seconds": 30
+          },
+          {
+            "text": "Puis ton attention peut remonter vers la cheville et le mollet droit.",
+            "clip": "med_nidra_21",
+            "seconds": 30
+          },
+          {
+            "text": "Et tout doucement, ton attention peut retrouver le pied gauche.",
+            "clip": "med_nidra_23",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux remarquer la plante du pied, le talon et la cheville gauche.",
+            "clip": "med_nidra_24",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux retrouver la cuisse gauche, et le support sous tes deux jambes.",
+            "clip": "med_nidra_26",
+            "seconds": 30
+          },
+          {
+            "text": "À présent, tu peux sentir le poids de ton bassin.",
+            "clip": "med_nidra_27",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux remarquer le mouvement du ventre et de la poitrine.",
+            "clip": "med_nidra_29",
+            "seconds": 30
+          },
+          {
+            "text": "Puis ton attention peut retrouver le cou et la nuque.",
+            "clip": "med_nidra_30",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux remarquer ton front, tes joues et les muscles autour des yeux.",
+            "clip": "med_nidra_32",
+            "seconds": 30
+          },
+          {
+            "text": "Et maintenant, tu peux ressentir ton corps comme un ensemble.",
+            "clip": "med_nidra_33",
+            "seconds": 30
+          },
+          {
+            "text": "Si une pensée apparaît, elle peut passer sans que tu aies à la suivre.",
+            "clip": "med_nidra_35",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux laisser ta respiration continuer, pendant que ton corps se repose.",
+            "clip": "med_nidra_36",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux laisser cette image s’effacer, et retrouver simplement tes appuis.",
+            "clip": "med_nidra_38",
+            "seconds": 30
+          },
+          {
+            "text": "Pendant encore quelques instants, tu peux rester au repos.",
+            "clip": "med_nidra_39",
+            "seconds": 30
+          },
+          {
+            "text": "Tu n’as pas besoin de t’y attacher ni de la répéter davantage.",
+            "clip": "med_nidra_41",
+            "seconds": 30
+          },
+          {
+            "text": "À présent, tu peux remarquer la température de l’air et les sons autour de toi.",
+            "clip": "med_nidra_42",
+            "seconds": 30
+          },
+          {
+            "text": "Et si tu pratiques avant de dormir, tu peux rester au repos, sans te presser.",
+            "clip": "med_nidra_44",
+            "seconds": 30
+          }
+        ],
+        "enveloppante": [
+          {
+            "text": "Bienvenue dans ce temps de repos guidé, inspiré du Yoga Nidra.",
+            "clip": "med_nidra_00",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux t’allonger, ou choisir une autre position si elle te convient mieux.",
+            "clip": "med_nidra_01",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être un coussin sous tes genoux ou une couverture t’apportera du confort.",
+            "clip": "med_nidra_02",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux garder les yeux ouverts ou les laisser se fermer, à ton rythme.",
+            "clip": "med_nidra_03",
+            "seconds": 20
+          },
+          {
+            "text": "Il n’est pas nécessaire de rester immobile si ton corps demande un ajustement.",
+            "clip": "med_nidra_04",
+            "seconds": 20
+          },
+          {
+            "text": "Et maintenant, je t’invite à retrouver les appuis de ton corps.",
+            "clip": "med_nidra_05",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux remarquer les sons autour de toi, sans chercher leur origine.",
+            "clip": "med_nidra_06",
+            "seconds": 20
+          },
+          {
+            "text": "Puis tu peux laisser ton attention retrouver le mouvement naturel du souffle.",
+            "clip": "med_nidra_07",
+            "seconds": 20
+          },
+          {
+            "text": "Si tu le souhaites, tu peux choisir une intention très simple pour ce moment.",
+            "clip": "med_nidra_08",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être des mots comme repos, douceur ou présence te conviennent-ils.",
+            "clip": "med_nidra_09",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux aussi poursuivre sans intention particulière.",
+            "clip": "med_nidra_10",
+            "seconds": 20
+          },
+          {
+            "text": "Tout doucement, ton attention peut se poser sur les doigts de ta main droite.",
+            "clip": "med_nidra_11",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux remarquer la paume, le dos de la main, puis le poignet.",
+            "clip": "med_nidra_12",
+            "seconds": 20
+          },
+          {
+            "text": "Et ton attention peut remonter vers l’avant-bras et le coude droit.",
+            "clip": "med_nidra_13",
+            "seconds": 20
+          },
+          {
+            "text": "Puis tu peux retrouver le bras droit, jusqu’à ton épaule.",
+            "clip": "med_nidra_14",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux maintenant porter ton attention sur la main gauche.",
+            "clip": "med_nidra_15",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être sens-tu le contact des doigts ou la température de la paume.",
+            "clip": "med_nidra_16",
+            "seconds": 20
+          },
+          {
+            "text": "Et ton attention peut remonter vers le poignet, puis l’avant-bras gauche.",
+            "clip": "med_nidra_17",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux remarquer le coude, le bras et l’épaule gauche.",
+            "clip": "med_nidra_18",
+            "seconds": 20
+          },
+          {
+            "text": "Il n’est pas nécessaire de ressentir chaque partie avec précision.",
+            "clip": "med_nidra_19",
+            "seconds": 20
+          },
+          {
+            "text": "Maintenant, tu peux retrouver la sensation du pied droit, jusqu’aux orteils.",
+            "clip": "med_nidra_20",
+            "seconds": 20
+          },
+          {
+            "text": "Puis ton attention peut remonter vers la cheville et le mollet droit.",
+            "clip": "med_nidra_21",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux remarquer le genou, puis la cuisse droite.",
+            "clip": "med_nidra_22",
+            "seconds": 20
+          },
+          {
+            "text": "Et tout doucement, ton attention peut retrouver le pied gauche.",
+            "clip": "med_nidra_23",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux remarquer la plante du pied, le talon et la cheville gauche.",
+            "clip": "med_nidra_24",
+            "seconds": 20
+          },
+          {
+            "text": "Puis ton attention peut remonter vers le mollet et le genou gauche.",
+            "clip": "med_nidra_25",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux retrouver la cuisse gauche, et le support sous tes deux jambes.",
+            "clip": "med_nidra_26",
+            "seconds": 20
+          },
+          {
+            "text": "À présent, tu peux sentir le poids de ton bassin.",
+            "clip": "med_nidra_27",
+            "seconds": 20
+          },
+          {
+            "text": "Et ton attention peut remonter le long de ton dos, sans chercher de sensation précise.",
+            "clip": "med_nidra_28",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux remarquer le mouvement du ventre et de la poitrine.",
+            "clip": "med_nidra_29",
+            "seconds": 20
+          },
+          {
+            "text": "Puis ton attention peut retrouver le cou et la nuque.",
+            "clip": "med_nidra_30",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être sens-tu le contact de ta tête avec son support.",
+            "clip": "med_nidra_31",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux remarquer ton front, tes joues et les muscles autour des yeux.",
+            "clip": "med_nidra_32",
+            "seconds": 20
+          },
+          {
+            "text": "Et maintenant, tu peux ressentir ton corps comme un ensemble.",
+            "clip": "med_nidra_33",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas besoin de modifier ton souffle, ni d’atteindre un état particulier.",
+            "clip": "med_nidra_34",
+            "seconds": 20
+          },
+          {
+            "text": "Si une pensée apparaît, elle peut passer sans que tu aies à la suivre.",
+            "clip": "med_nidra_35",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux laisser ta respiration continuer, pendant que ton corps se repose.",
+            "clip": "med_nidra_36",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être as-tu envie d’imaginer un espace calme, sans chercher une image précise.",
+            "clip": "med_nidra_37",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux laisser cette image s’effacer, et retrouver simplement tes appuis.",
+            "clip": "med_nidra_38",
+            "seconds": 20
+          },
+          {
+            "text": "Pendant encore quelques instants, tu peux rester au repos.",
+            "clip": "med_nidra_39",
+            "seconds": 20
+          },
+          {
+            "text": "Si tu avais choisi une intention, tu peux la retrouver doucement.",
+            "clip": "med_nidra_40",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas besoin de t’y attacher ni de la répéter davantage.",
+            "clip": "med_nidra_41",
+            "seconds": 20
+          },
+          {
+            "text": "À présent, tu peux remarquer la température de l’air et les sons autour de toi.",
+            "clip": "med_nidra_42",
+            "seconds": 20
+          },
+          {
+            "text": "Si tu souhaites terminer, tu peux bouger tranquillement les doigts et les pieds.",
+            "clip": "med_nidra_43",
+            "seconds": 20
+          },
+          {
+            "text": "Et si tu pratiques avant de dormir, tu peux rester au repos, sans te presser.",
+            "clip": "med_nidra_44",
+            "seconds": 20
+          }
+        ]
+      }
+    },
+    {
+      "id": "refuge-interieur",
+      "name": "Un refuge intérieur",
+      "minutes": 8,
+      "category": "Détente",
+      "description": "Une visualisation facultative d’un lieu calme, réel ou imaginaire.",
+      "coverTheme": "pression",
+      "scripts": {
+        "discrete": [
+          {
+            "text": "Bienvenue. Tu peux t’installer dans un endroit où tu as quelques minutes pour toi.",
+            "clip": "med_refuge-interieur_00",
+            "seconds": 48
+          },
+          {
+            "text": "Et tu peux laisser ta respiration aller et venir naturellement.",
+            "clip": "med_refuge-interieur_03",
+            "seconds": 48
+          },
+          {
+            "text": "Ce lieu peut être réel, imaginaire, ou simplement une couleur douce.",
+            "clip": "med_refuge-interieur_05",
+            "seconds": 48
+          },
+          {
+            "text": "Et si un son te vient à l’esprit, tu peux l’écouter intérieurement.",
+            "clip": "med_refuge-interieur_08",
+            "seconds": 48
+          },
+          {
+            "text": "Peut-être as-tu envie d’y trouver un endroit où t’asseoir.",
+            "clip": "med_refuge-interieur_10",
+            "seconds": 48
+          },
+          {
+            "text": "Tu peux toujours revenir au contact de tes pieds ou de ton siège.",
+            "clip": "med_refuge-interieur_13",
+            "seconds": 48
+          },
+          {
+            "text": "Tu n’as pas besoin de résoudre une difficulté ni d’expliquer ce que tu ressens.",
+            "clip": "med_refuge-interieur_15",
+            "seconds": 48
+          },
+          {
+            "text": "Et si d’autres pensées apparaissent, elles peuvent simplement passer.",
+            "clip": "med_refuge-interieur_18",
+            "seconds": 48
+          },
+          {
+            "text": "À présent, je t’invite à laisser cette image s’éloigner doucement.",
+            "clip": "med_refuge-interieur_20",
+            "seconds": 48
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras reprendre ta journée, sans devoir conserver cette sensation.",
+            "clip": "med_refuge-interieur_23",
+            "seconds": 48
+          }
+        ],
+        "equilibree": [
+          {
+            "text": "Bienvenue. Tu peux t’installer dans un endroit où tu as quelques minutes pour toi.",
+            "clip": "med_refuge-interieur_00",
+            "seconds": 30
+          },
+          {
+            "text": "Avant de commencer, je t’invite à retrouver les appuis de ton corps.",
+            "clip": "med_refuge-interieur_02",
+            "seconds": 30
+          },
+          {
+            "text": "Et tu peux laisser ta respiration aller et venir naturellement.",
+            "clip": "med_refuge-interieur_03",
+            "seconds": 30
+          },
+          {
+            "text": "Ce lieu peut être réel, imaginaire, ou simplement une couleur douce.",
+            "clip": "med_refuge-interieur_05",
+            "seconds": 30
+          },
+          {
+            "text": "Tu n’as pas besoin de former une image détaillée.",
+            "clip": "med_refuge-interieur_06",
+            "seconds": 30
+          },
+          {
+            "text": "Et si un son te vient à l’esprit, tu peux l’écouter intérieurement.",
+            "clip": "med_refuge-interieur_08",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux imaginer la température de l’air, sans chercher une sensation particulière.",
+            "clip": "med_refuge-interieur_09",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux t’y représenter à une distance qui te convient.",
+            "clip": "med_refuge-interieur_11",
+            "seconds": 30
+          },
+          {
+            "text": "Et si cette image ne te fait pas du bien, tu peux la laisser de côté.",
+            "clip": "med_refuge-interieur_12",
+            "seconds": 30
+          },
+          {
+            "text": "Maintenant, tu peux imaginer que rien ne t’oblige à agir dans ce lieu.",
+            "clip": "med_refuge-interieur_14",
+            "seconds": 30
+          },
+          {
+            "text": "Tu n’as pas besoin de résoudre une difficulté ni d’expliquer ce que tu ressens.",
+            "clip": "med_refuge-interieur_15",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux rester avec ce détail quelques instants, sans le retenir.",
+            "clip": "med_refuge-interieur_17",
+            "seconds": 30
+          },
+          {
+            "text": "Et si d’autres pensées apparaissent, elles peuvent simplement passer.",
+            "clip": "med_refuge-interieur_18",
+            "seconds": 30
+          },
+          {
+            "text": "À présent, je t’invite à laisser cette image s’éloigner doucement.",
+            "clip": "med_refuge-interieur_20",
+            "seconds": 30
+          },
+          {
+            "text": "Tu peux retrouver les sons et la lumière de l’endroit où tu te trouves.",
+            "clip": "med_refuge-interieur_21",
+            "seconds": 30
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras reprendre ta journée, sans devoir conserver cette sensation.",
+            "clip": "med_refuge-interieur_23",
+            "seconds": 30
+          }
+        ],
+        "enveloppante": [
+          {
+            "text": "Bienvenue. Tu peux t’installer dans un endroit où tu as quelques minutes pour toi.",
+            "clip": "med_refuge-interieur_00",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux garder les yeux ouverts si cela te semble plus confortable.",
+            "clip": "med_refuge-interieur_01",
+            "seconds": 20
+          },
+          {
+            "text": "Avant de commencer, je t’invite à retrouver les appuis de ton corps.",
+            "clip": "med_refuge-interieur_02",
+            "seconds": 20
+          },
+          {
+            "text": "Et tu peux laisser ta respiration aller et venir naturellement.",
+            "clip": "med_refuge-interieur_03",
+            "seconds": 20
+          },
+          {
+            "text": "Si cela te convient, imagine un lieu qui t’évoque un peu de tranquillité.",
+            "clip": "med_refuge-interieur_04",
+            "seconds": 20
+          },
+          {
+            "text": "Ce lieu peut être réel, imaginaire, ou simplement une couleur douce.",
+            "clip": "med_refuge-interieur_05",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas besoin de former une image détaillée.",
+            "clip": "med_refuge-interieur_06",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être peux-tu remarquer la lumière dans cet endroit.",
+            "clip": "med_refuge-interieur_07",
+            "seconds": 20
+          },
+          {
+            "text": "Et si un son te vient à l’esprit, tu peux l’écouter intérieurement.",
+            "clip": "med_refuge-interieur_08",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux imaginer la température de l’air, sans chercher une sensation particulière.",
+            "clip": "med_refuge-interieur_09",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être as-tu envie d’y trouver un endroit où t’asseoir.",
+            "clip": "med_refuge-interieur_10",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux t’y représenter à une distance qui te convient.",
+            "clip": "med_refuge-interieur_11",
+            "seconds": 20
+          },
+          {
+            "text": "Et si cette image ne te fait pas du bien, tu peux la laisser de côté.",
+            "clip": "med_refuge-interieur_12",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux toujours revenir au contact de tes pieds ou de ton siège.",
+            "clip": "med_refuge-interieur_13",
+            "seconds": 20
+          },
+          {
+            "text": "Maintenant, tu peux imaginer que rien ne t’oblige à agir dans ce lieu.",
+            "clip": "med_refuge-interieur_14",
+            "seconds": 20
+          },
+          {
+            "text": "Tu n’as pas besoin de résoudre une difficulté ni d’expliquer ce que tu ressens.",
+            "clip": "med_refuge-interieur_15",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être peux-tu remarquer un détail qui t’apporte un peu de confort.",
+            "clip": "med_refuge-interieur_16",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux rester avec ce détail quelques instants, sans le retenir.",
+            "clip": "med_refuge-interieur_17",
+            "seconds": 20
+          },
+          {
+            "text": "Et si d’autres pensées apparaissent, elles peuvent simplement passer.",
+            "clip": "med_refuge-interieur_18",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux revenir vers la lumière, un son, ou un appui réel.",
+            "clip": "med_refuge-interieur_19",
+            "seconds": 20
+          },
+          {
+            "text": "À présent, je t’invite à laisser cette image s’éloigner doucement.",
+            "clip": "med_refuge-interieur_20",
+            "seconds": 20
+          },
+          {
+            "text": "Tu peux retrouver les sons et la lumière de l’endroit où tu te trouves.",
+            "clip": "med_refuge-interieur_21",
+            "seconds": 20
+          },
+          {
+            "text": "Peut-être peux-tu garder un petit repère qui t’a fait du bien.",
+            "clip": "med_refuge-interieur_22",
+            "seconds": 20
+          },
+          {
+            "text": "Quand tu seras prêt, tu pourras reprendre ta journée, sans devoir conserver cette sensation.",
+            "clip": "med_refuge-interieur_23",
+            "seconds": 20
+          }
+        ]
+      }
     }
   ],
   "kids": {
@@ -3340,6 +6918,40 @@
         "emotions",
         "bienveillance",
         "confiance"
+      ]
+    },
+    {
+      "id": "recentrer",
+      "name": "Te recentrer et retrouver ton attention",
+      "description": "Revenir à une chose à la fois, au présent et au mouvement.",
+      "sessions": [
+        "recentrage",
+        "reconcentration",
+        "observer-pensees",
+        "marche-meditative"
+      ]
+    },
+    {
+      "id": "rituel-soir",
+      "name": "Préparer ton coucher",
+      "description": "Des rituels pour ralentir et te reposer.",
+      "sessions": [
+        "coucher",
+        "nidra",
+        "balayage-corporel",
+        "refuge-interieur"
+      ]
+    },
+    {
+      "id": "bien-etre-durable",
+      "name": "Cultiver le bien-être au quotidien",
+      "description": "Choisir tes habitudes et prendre soin de ta relation avec toi-même.",
+      "sessions": [
+        "habitude",
+        "gratitude-profonde",
+        "amour-de-soi",
+        "corps-esprit",
+        "metta"
       ]
     }
   ]
