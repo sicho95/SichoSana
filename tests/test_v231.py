@@ -24,9 +24,9 @@ class PeriodTests(unittest.TestCase):
         root=Path(__file__).resolve().parents[1]/'static/data'
         yoga=json.loads((root/'yoga.json').read_text())
         transitions=json.loads((root/'transitions.json').read_text())['routes']
-        expected={a+'>'+b for r in yoga['routines'] for a,b in zip(r['poseIds'],r['poseIds'][1:])}
+        expected={a+'>'+b for r in yoga['routines']+ [s for s in yoga.get('sequences',[]) if s.get('timedCoaching')] for a,b in zip(r['poseIds'],r['poseIds'][1:])}
         self.assertEqual(set(transitions),expected)
-        self.assertEqual(len(expected),19)
+        self.assertEqual(len(expected),22)
         for route in transitions.values():
             self.assertEqual(set(route),{'full','easy'})
             self.assertNotEqual(route['full'],route['easy'])
@@ -97,3 +97,20 @@ class PeriodTests(unittest.TestCase):
             astrology.CACHE.clear()
         with self.assertRaises(ValueError):
             astrology.source_canonical('<link rel="canonical" href="https://example.com/">')
+
+    def test_coached_yoga_cadence(self):
+        import json
+        from pathlib import Path
+        root=Path(__file__).resolve().parents[1]/'static/data'
+        yoga=json.loads((root/'yoga.json').read_text())
+        guidance=json.loads((root/'pose-guidance.json').read_text())['poses']
+        self.assertEqual(yoga['coaching'],{'transitionSeconds':20,'holdSeconds':120,'cueIntervalSeconds':30})
+        for r in yoga['routines']+[s for s in yoga['sequences'] if s.get('timedCoaching')]:
+            self.assertEqual(r['durationSeconds'],140*len(r['poseIds']))
+            for id in r['poseIds']:
+                for variant in ('full','easy'):
+                    self.assertEqual(len(set(guidance[id]['coach']['prompts'][variant])),4)
+        for r in yoga['sequences']:
+            required=set(r['poseIds'] if r.get('timedCoaching') else [x['poseId'] for x in r['steps']])
+            self.assertEqual(set(r['fullPrerequisites']),required)
+            self.assertEqual(set(r['easyPrerequisites']),required)

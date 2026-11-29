@@ -34,7 +34,7 @@ class PushTests(unittest.TestCase):
         self.assertIsNone(due("horoscope"))
         r=self.catalog["routines"][0]
         self.p["masteredPoseStatus"]={i:{"mastered":True} for i in r["easyPrerequisites"]}
-        self.assertEqual(due("sequence")["route"],"sequence:"+r["id"])
+        self.assertIn(due("sequence")["route"],("sequence:"+r["id"],"sequence:demi-salutation-soleil"))
         self.p["zodiac"]="Verseau"
         with patch("server.push.astrology.daily",return_value={"available":False}):self.assertIsNone(due("horoscope"))
         with patch("server.push.astrology.daily",return_value={"available":True,"periodKey":"2026-11-29"}):self.assertEqual(due("horoscope")["route"],"astro")

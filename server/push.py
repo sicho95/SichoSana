@@ -143,7 +143,7 @@ def reflection(profile_id,user_id,day,phrases):
 def load_catalog(root):
     def read(name):return json.loads((root/"data"/name).read_text(encoding="utf-8"))
     return {"phrases":read("reflections.json")["reflections"],
-            "routines":read("salutations.json")["routines"],
+            "routines":read("salutations.json")["routines"]+read("yoga.json").get("sequences",[]),
             "poses":{p["id"]:p["nom"] for p in read("yoga.json")["poses"]+read("salutations.json")["extraPoses"]},
             "learnable":set(read("pose-guidance.json")["poses"])}
 

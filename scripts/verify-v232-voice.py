@@ -10,9 +10,9 @@ def verify():
     mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod)
     data=ROOT/'static/data'
     expected={k:(t,kind) for k,t,kind in mod.clips(*(load(data/f) for f in ('meditations.json','yoga.json','pose-guidance.json','salutations.json','transitions.json')))}
-    folder=ROOT/'static/voice/vivienne-fr-v9'
+    folder=ROOT/'static/voice/vivienne-fr-v10'
     m=load(folder/'manifest.json')
-    assert m['packId']=='vivienne-fr-v9' and m['voiceId']==mod.VOICE and m['locale']=='fr-FR'
+    assert m['packId']=='vivienne-fr-v10' and m['voiceId']==mod.VOICE and m['locale']=='fr-FR'
     assert m['rateYoga']==mod.RATE_YOGA and m['rateMeditation']==mod.RATE_MEDITATION
     assert set(expected)==set(m['files'])
     assert {p.stem for p in folder.glob('*.mp3')}==set(expected)
@@ -26,15 +26,17 @@ def verify():
         assert len(b)>=2000 and sha(b)==item['sha256'] and item['bytes']==len(b),key
         assert b.startswith((b'ID3',b'\xff')),key
     # La correction enfants ne doit pas modifier la voix adulte ou méditative.
-    prior=load(ROOT/'static/voice/vivienne-fr-v8/manifest.json')['files']
+    prior=load(ROOT/'static/voice/vivienne-fr-v9/manifest.json')['files']
     for key,item in m['files'].items():
-        if not key.startswith('kid_') or item['textSha256']==prior[key]['textSha256']:
-            assert item['sha256']==prior[key]['sha256'],key
+        old=prior.get(key)
+        if old and item['textSha256']==old['textSha256']:
+            assert item['sha256']==old['sha256'],key
         if key.startswith('kid_'):
-            assert 'super' not in expected[key][0].lower(),key
-            assert 'miaou' not in expected[key][0].lower(),key
-    for key in ('kid_hold_montagne','kid_hold_soleil','kid_hold_chat','kid_salut','kid_hold_salut'):
-        assert m['files'][key]['textSha256']!=prior[key]['textSha256'],key
+            assert old and item['sha256']==old['sha256'],key
+        if key.startswith(('coach_setup_','transition_')):
+            assert item['durationSeconds']<20,key
+        elif key.startswith('coach_'):
+            assert item['durationSeconds']<29,key
     catalog=load(data/'meditations.json')
     for s in catalog['sessions']:
         for level,items in s['scripts'].items():
@@ -46,5 +48,5 @@ def verify():
         assert m['files']['kid_hold_'+p['id']]['durationSeconds']<30,p['id']
     for route in catalog['kids']['routes']:
         assert m['files']['kid_transition_'+route.replace('>','_')]['durationSeconds']<20,route
-    print('VOICE_V9_OK',len(expected),'clips, identité, textes et empreintes')
+    print('VOICE_V10_OK',len(expected),'clips, identité, textes et empreintes')
 if __name__=='__main__':verify()

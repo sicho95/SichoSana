@@ -186,7 +186,7 @@ test('salutations: noms corrects, déverrouillage après maîtrise déclarée, v
  await page.setViewportSize({width:390,height:844});
  await signIn(page);
  await page.locator('.bottom-nav [data-value="yoga"]').click();
- await expect(page.locator('.salutation-card')).toHaveCount(2);
+ await expect(page.locator('.salutation-card')).toHaveCount(4);
  const sun=page.locator('.salutation-card').filter({hasText:'Salutation au soleil A'});
  const moon=page.locator('.salutation-card').filter({hasText:'Salutation à la lune'});
  await expect(sun).toContainText('0 / 7 postures');
@@ -362,7 +362,8 @@ test('v231: transitions contextualisées et apprentissage distinct',async({page}
  await page.locator('[data-action="start-yoga"][data-value="eveil-doux"]').first().click();
  await expect(page.locator('.practice-heading .pill')).toContainText('Étape 1 sur 5');
  const [m,s]=(await page.locator('#step-countdown').textContent()).split(':').map(Number);
- await page.clock.fastForward(Math.max(0,m*60+s-5)*1000);
+ expect(m*60+s).toBeLessThanOrEqual(20);
+ await page.clock.fastForward(135000);
  await expect(page.locator('#next-pose-preview')).toBeVisible();
  await page.clock.fastForward(6500);
  await expect(page.locator('.practice-heading .pill')).toContainText('Étape 2 sur 5');
@@ -441,7 +442,7 @@ test('v231: couvertures uniques sans diamant et deux séries enfants illustrées
  await page.setViewportSize({width:390,height:844});await signIn(page);
  await page.locator('#bottomnav [data-value="yoga"]').click();
  const covers=await page.locator('.session-cover img').evaluateAll(ns=>ns.map(n=>n.getAttribute('src')));
- expect(covers.length).toBe(8);expect(new Set(covers).size).toBe(8);
+ expect(covers.length).toBe(10);expect(new Set(covers).size).toBe(10);
  await expect(page.locator('.routine-visual span')).toHaveCount(0);
  for(const path of covers){const response=await page.request.get(new URL(path,url).href);expect(response.ok()).toBe(true);}
  await page.locator('[data-action="yoga-tab"][data-value="enfants"]').click();
@@ -506,7 +507,7 @@ test('v231: méditations cadencées et même vitesse de lecture',async({page})=>
  }
  const clips=await page.evaluate(()=>window.__medClips.filter(x=>x.src.includes('/med_sommeil_')));
  expect(clips.length).toBeGreaterThanOrEqual(6);
- expect(clips.every(x=>x.rate===1&&x.src.includes('/vivienne-fr-v9/'))).toBe(true);
+ expect(clips.every(x=>x.rate===1&&x.src.includes('/vivienne-fr-v10/'))).toBe(true);
 });
 
 test('v231: originaux prioritaires et JPEG seulement en secours',async({page})=>{
@@ -542,4 +543,30 @@ test('v231: notifications indisponibles expliquées sans autorisation automatiqu
  await expect(page.getByRole('dialog',{name:'Notifications'})).toContainText(/Web Push|écran d’accueil/);
  await page.getByRole('button',{name:'Compris'}).click();
  await expect(page.getByRole('dialog',{name:'Notifications'})).toHaveCount(0);
+});
+
+test('v231: deux minutes de pratique après vingt secondes et quatre consignes espacées',async({page})=>{
+ await page.setViewportSize({width:390,height:844});await signIn(page);
+ await page.locator('#bottomnav [data-value="yoga"]').click();
+ await page.locator('.yoga-practice-modes [data-value="douce"]').click();
+ await page.clock.install();
+ await page.locator('[data-action="start-yoga"][data-value="detente"]').first().click();
+ await expect(page.locator('#step-countdown')).toHaveText('00:20');
+ await page.clock.fastForward(21000);
+ await expect(page.locator('.transition-label')).toHaveCount(0);
+ await expect(page.locator('#step-countdown')).toHaveText(/01:5[89]|02:00/);
+ const first=await page.locator('.practice-instructions p').textContent();
+ await page.clock.fastForward(30000);
+ const second=await page.locator('.practice-instructions p').textContent();expect(second).not.toBe(first);
+ await page.clock.fastForward(30000);
+ const third=await page.locator('.practice-instructions p').textContent();expect(third).not.toBe(second);
+ await page.clock.fastForward(30000);
+ const fourth=await page.locator('.practice-instructions p').textContent();expect(fourth).not.toBe(third);
+ await expect(page.locator('.practice-heading .pill')).toHaveText('Étape 1 sur 4');
+ await page.clock.fastForward(30000);
+ await expect(page.locator('.practice-heading .pill')).toHaveText('Étape 2 sur 4');
+ await expect(page.locator('.transition-label')).toBeVisible();
+ await page.locator('[data-action="cancel-session"]').click();
+ await expect(page.locator('.salutation-card').filter({hasText:'Demi-salutation au soleil'})).toBeVisible();
+ await expect(page.locator('.salutation-card').filter({hasText:'Hatha classique'})).toBeVisible();
 });

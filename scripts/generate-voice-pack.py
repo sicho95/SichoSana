@@ -23,7 +23,7 @@ def spoken_title(pose, variant=None):
     sanskrit = "".join(c for c in unicodedata.normalize("NFD", sanskrit) if not unicodedata.combining(c))
     sanskrit = sanskrit.replace(" II", " deux")
     title = (sanskrit + ", " if sanskrit else "") + name
-    return "Nous allons pratiquer " + title + (", en version douce" if variant == "easy" else "") + ". "
+    return "Maintenant, nous allons pratiquer " + title + (", en version douce" if variant == "easy" else "") + ". "
 
 def clips(catalog, yoga, guidance, salutations, transitions):
     found = []
@@ -73,6 +73,10 @@ def clips(catalog, yoga, guidance, salutations, transitions):
             found.append(("learn_full_"+pose["id"], spoken_title(pose)+pose["instructions"]+" "+progression["respiration"]+" "+progression["alignement"]+" "+progression["prudence"], "yoga"))
             for variant in ("full","easy"):
                 found.append(("hold_"+pose["id"]+"_"+variant, progression["hold"][variant], "yoga"))
+                coaching=progression["coach"]
+                found.append(("coach_setup_"+pose["id"]+"_"+variant, spoken_title(pose,variant)+coaching["setup"][variant],"yoga"))
+                for i,text in enumerate(coaching["prompts"][variant]):
+                    found.append(("coach_"+pose["id"]+"_"+variant+"_"+str(i),text,"yoga"))
     pose_index = {p["id"]: p for p in yoga["poses"] + salutations.get("extraPoses", [])}
     for key, variants in transitions["routes"].items():
         start, end = key.split(">")
@@ -81,7 +85,8 @@ def clips(catalog, yoga, guidance, salutations, transitions):
     for pose in salutations.get("extraPoses", []):
         found.append(("pose_" + pose["id"], spoken_title(pose)+pose["instructions"]+" "+pose["prudence"], "yoga"))
     # Les deux voix par étape sont générées en avance, aucune synthèse sur le NAS.
-    for routine in salutations.get("routines", []):
+    for routine in salutations.get("routines", [])+yoga.get("sequences", []):
+        if routine.get("timedCoaching"):continue
         for i, step in enumerate(routine.get("steps", [])):
             for variant in ("full", "easy"):
                 pose_id = step.get("easyPoseId", step["poseId"]) if variant=="easy" else step["poseId"]
@@ -97,7 +102,7 @@ def clips(catalog, yoga, guidance, salutations, transitions):
 async def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--catalog", type=Path, default=Path("static/data/meditations.json"))
-    parser.add_argument("--out", type=Path, default=Path("static/voice/vivienne-fr-v9"))
+    parser.add_argument("--out", type=Path, default=Path("static/voice/vivienne-fr-v10"))
     parser.add_argument("--yoga", type=Path, default=Path("static/data/yoga.json"))
     parser.add_argument("--guidance", type=Path, default=Path("static/data/pose-guidance.json"))
     parser.add_argument("--salutations", type=Path, default=Path("static/data/salutations.json"))
