@@ -31,5 +31,9 @@ def verify():
             assert sum(i['seconds'] for i in items)==s['minutes']*60,(s['id'],level)
             assert all(i['seconds']<=catalog['guideIntervals'][level] for i in items)
             assert all(m['files'][i['clip']]['durationSeconds']<=i['seconds']-1 for i in items),(s['id'],level)
+    for p in catalog['kids']['poses']:
+        assert m['files']['kid_'+p['id']]['durationSeconds']<20,p['id']
+    for route in catalog['kids']['routes']:
+        assert m['files']['kid_transition_'+route.replace('>','_')]['durationSeconds']<20,route
     print('VOICE_V7_OK',len(expected),'clips, identité, textes et empreintes')
 if __name__=='__main__':verify()

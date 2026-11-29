@@ -3184,47 +3184,56 @@
       {
         "id": "montagne",
         "name": "Je grandis",
-        "text": "Debout, les pieds bien au sol. Grandis comme une montagne !"
+        "text": "Debout, les pieds bien au sol. Grandis comme une montagne !",
+        "hold": "Super ! Tu peux relâcher les épaules et bouger un peu les pieds."
       },
       {
         "id": "soleil",
         "name": "Bonjour soleil",
-        "text": "Lève doucement les bras vers le ciel. Bonjour, soleil ! Puis baisse les bras."
+        "text": "Lève doucement les bras vers le ciel. Bonjour, soleil ! Puis baisse les bras.",
+        "hold": "Bravo ! Tu peux dire encore bonjour au soleil avec tes bras, ou te reposer."
       },
       {
         "id": "chat",
         "name": "Le petit chat",
-        "text": "Mets tes mains et tes genoux au sol. Fais un petit dos rond, puis reviens tout doux."
+        "text": "Mets tes mains et tes genoux au sol. Fais un petit dos rond, puis reviens tout doux.",
+        "hold": "Miaou ! Fais un petit dos rond, puis reviens doucement. Tu peux te reposer quand tu veux."
       },
       {
         "id": "papillon",
         "name": "Le papillon",
-        "text": "Assieds-toi, les pieds se touchent. Tes genoux font des petites ailes, sans forcer."
+        "text": "Assieds-toi, les pieds se touchent. Tes genoux font des petites ailes, sans forcer.",
+        "hold": "Tes petites ailes peuvent bouger doucement. Ne pousse pas tes genoux."
       },
       {
         "id": "tortue",
         "name": "La tortue",
-        "text": "À genoux, recule un peu les fesses et pose tes bras devant toi, si c’est confortable."
+        "text": "À genoux, recule un peu les fesses et pose tes bras devant toi, si c’est confortable.",
+        "hold": "Notre petite tortue se repose. Redresse-toi dès que tu en as envie."
       },
       {
         "id": "etoile",
         "name": "La grande étoile",
-        "text": "Écarte un peu les pieds et ouvre les bras. Tu es une grande étoile !"
+        "text": "Écarte un peu les pieds et ouvre les bras. Tu es une grande étoile !",
+        "hold": "Quelle jolie étoile ! Tu peux baisser les bras, puis recommencer si tu veux."
       },
       {
         "id": "ballon",
         "name": "Mon petit ballon",
-        "text": "Assieds-toi. Mets tes mains sur ton ventre. Sens comme il bouge quand tu respires."
+        "text": "Assieds-toi. Mets tes mains sur ton ventre. Sens comme il bouge quand tu respires.",
+        "hold": "Ton ventre bouge tout seul quand tu respires. Pas besoin de souffler fort."
       },
       {
         "id": "dodo",
         "name": "Le dodo calme",
-        "text": "Allonge-toi sur le dos si tu veux. Laisse tes bras et tes jambes se reposer."
+        "text": "Allonge-toi sur le dos si tu veux. Laisse tes bras et tes jambes se reposer.",
+        "hold": "Tu peux rester allongé ou bouger un peu. Repose-toi comme tu veux."
       },
       {
         "id": "salut",
         "name": "Au revoir",
-        "text": "Assieds-toi comme tu veux. Fais coucou avec ta main. Bravo pour ce petit moment !"
+        "text": "Assieds-toi comme tu veux. Fais coucou avec ta main. Bravo pour ce petit moment !",
+        "hold": "Bravo pour tous ces petits jeux ! Merci d’avoir joué avec moi."
       }
     ],
     "series": [
@@ -3272,7 +3281,18 @@
           120
         ]
       }
-    ]
+    ],
+    "routes": {
+      "montagne>soleil": "On reste debout. Maintenant, lève les mains vers le ciel, puis redescends les bras tout doucement.",
+      "soleil>etoile": "Redescends les bras. Écarte un peu les pieds, puis ouvre les bras sur les côtés, comme une étoile.",
+      "etoile>chat": "Ramène les bras près du corps. Avec ton adulte, descends doucement au sol et pose les mains et les genoux.",
+      "chat>papillon": "Assieds-toi tranquillement. Rapproche les plantes de tes pieds. Tes jambes deviennent les ailes d’un papillon.",
+      "papillon>salut": "Relâche les pieds. Reste assis comme tu veux et fais coucou de la main.",
+      "montagne>chat": "Plie un peu les jambes et descends au sol avec ton adulte. Pose tes mains et tes genoux, comme un petit chat.",
+      "papillon>tortue": "Relâche tes pieds, tourne-toi et mets-toi à genoux. Recule un peu les fesses et laisse tes bras devant toi.",
+      "tortue>ballon": "Redresse-toi lentement et assieds-toi comme tu veux. Pose tes mains sur ton ventre.",
+      "ballon>dodo": "Enlève les mains de ton ventre et allonge-toi doucement sur le dos, si tu en as envie."
+    }
   },
   "guideIntervals": {
     "discrete": 50,

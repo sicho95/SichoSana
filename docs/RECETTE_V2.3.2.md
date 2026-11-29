@@ -6,3 +6,6 @@ Neuf illustrations enfants originales, planche aquarelle découpée en neuf WebP
 
 ## Rythme des enfants
 Durée indicative : explorateur 6 minutes, animaux 8 minutes. La progression se fait exclusivement au bouton, sans compte à rebours contraignant, même après la durée indicative. Le chronomètre mesure le temps réel du jeu et de la séance. Aucun maintien prolongé demandé : les enfants peuvent alterner les gestes et se reposer. La dernière étape permet de terminer explicitement.
+
+## Transitions enfants
+Neuf transitions contextuelles pour les dix passages des deux séries (chat vers papillon partagé). Un clip de préparation par posture et un encouragement distinct après installation. Transition en appuyant sur Suivante, puis encouragement vers 20 secondes ; aucune progression de posture automatique. En revenant en arrière, consigne d'installation de la posture cible. Vérification des durées audio et test navigateur dédiés.

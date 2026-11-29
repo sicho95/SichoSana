@@ -457,6 +457,10 @@ test('v231: couvertures uniques sans diamant et deux séries enfants illustrées
  await page.locator('[data-action="next-step"]').click();
  await expect(page.locator('.session-pose-image img')).toHaveAttribute('src','/media/experience/kid-soleil.webp');
  await expect(page.locator('.practice-instructions h2')).toHaveText('Bonjour soleil');
+ await expect(page.locator('.practice-instructions p')).toContainText('On reste debout');
+ await page.clock.fastForward(25000);
+ await expect(page.locator('.practice-instructions p')).toContainText('Bravo !');
+ await expect(page.locator('.practice-heading .pill')).toHaveText('Étape 2 sur 6');
  await page.locator('[data-action="cancel-session"]').click();
  await expect(page.locator('.kids-card')).toHaveCount(2);
 });
