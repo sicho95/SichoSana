@@ -450,6 +450,10 @@ test('v231: couvertures uniques sans diamant et deux séries enfants illustrées
  await expect(page.locator('.practice-heading')).toContainText('Yoga des petits');
  await expect(page.locator('.session-pose-image img')).toHaveAttribute('src','/media/experience/kid-montagne.webp');
  await expect(page.locator('.practice-instructions h2')).toHaveText('Je grandis');
+ await page.clock.install();
+ await page.clock.fastForward(9*60*1000);
+ await expect(page.locator('.practice-instructions h2')).toHaveText('Je grandis');
+ await expect(page.locator('.practice-heading .pill')).toHaveText('Étape 1 sur 6');
  await page.locator('[data-action="next-step"]').click();
  await expect(page.locator('.session-pose-image img')).toHaveAttribute('src','/media/experience/kid-soleil.webp');
  await expect(page.locator('.practice-instructions h2')).toHaveText('Bonjour soleil');

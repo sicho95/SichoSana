@@ -3240,7 +3240,15 @@
           "papillon",
           "salut"
         ],
-        "cover": "soleil"
+        "cover": "soleil",
+        "seconds": [
+          60,
+          60,
+          60,
+          80,
+          70,
+          30
+        ]
       },
       {
         "id": "animaux-dodo",
@@ -3254,7 +3262,15 @@
           "ballon",
           "dodo"
         ],
-        "cover": "dodo"
+        "cover": "dodo",
+        "seconds": [
+          60,
+          75,
+          75,
+          75,
+          75,
+          120
+        ]
       }
     ]
   },

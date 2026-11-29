@@ -21,4 +21,7 @@ class ExperienceTests(unittest.TestCase):
         self.assertEqual(len(data['series']),2)
         for r in data['series']:
             self.assertEqual(len(r['steps']),6)
+            self.assertEqual(len(r['seconds']),len(r['steps']))
+            self.assertIn(sum(r['seconds']),(360,480))
+            self.assertTrue(all(30<=s<=120 for s in r['seconds']))
             self.assertTrue(set(r['steps'])<={p['id'] for p in data['poses']})

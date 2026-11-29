@@ -86,7 +86,7 @@ function coverMarkup(id,kind='yoga'){
 }
 function kidsSection(){
  const k=meditations.kids;if(!k)return '';
- return '<section class="kids-section"><div class="section-heading"><h2>Yoga des petits · dès 2 ans</h2></div><p class="muted">De petites aventures à faire avec un adulte. Aucun geste forcé : l’enfant peut bouger librement ou s’arrêter à tout moment.</p><div class="cards">'+k.series.map(r=>'<article class="card routine-card kids-card"><div class="routine-visual kids-cover"><img loading="lazy" src="/media/experience/kid-'+escapeHTML(r.cover)+'.webp" alt=""></div><div class="routine-body"><div class="eyebrow">En famille · dès 2 ans</div><h3>'+escapeHTML(r.name)+'</h3><p>'+escapeHTML(r.description)+'</p><div class="meta"><span>3 min</span><span>6 jeux</span></div><button class="primary" data-action="start-kids" data-value="'+escapeHTML(r.id)+'">Jouer ensemble</button></div></article>').join('')+'</div></section>';
+ return '<section class="kids-section"><div class="section-heading"><h2>Yoga des petits · dès 2 ans</h2></div><p class="muted">De petites aventures à faire avec un adulte. Aucun geste forcé : l’enfant peut bouger librement ou s’arrêter à tout moment.</p><div class="cards">'+k.series.map(r=>'<article class="card routine-card kids-card"><div class="routine-visual kids-cover"><img loading="lazy" src="/media/experience/kid-'+escapeHTML(r.cover)+'.webp" alt=""></div><div class="routine-body"><div class="eyebrow">En famille · dès 2 ans</div><h3>'+escapeHTML(r.name)+'</h3><p>'+escapeHTML(r.description)+'</p><div class="meta"><span>Environ '+Math.round(r.seconds.reduce((a,b)=>a+b,0)/60)+' min</span><span>6 jeux · à votre rythme</span></div><button class="primary" data-action="start-kids" data-value="'+escapeHTML(r.id)+'">Jouer ensemble</button></div></article>').join('')+'</div></section>';
 }
 function routineCard(r){
  if(r.requiresMastery)return saluteCard(r);
@@ -355,16 +355,17 @@ function previewMarkup(s,i){
 }
 function sessionPage(){
  if(!session)return home();
- const i=stepIndex(session),step=session.steps[i],remaining=session.duration-session.elapsed,progress=Math.min(100,100*session.elapsed/session.duration);
+ const i=stepIndex(session),step=session.steps[i],remaining=session.duration-session.elapsed,progress=session.type==='kids'?100*i/session.steps.length:Math.min(100,100*session.elapsed/session.duration);
  const target=step.phase==='preparation';
  const phase=stepPhase(session,i),transition=phase==='transition'?transitionFor(session,i):null,phaseText=transition?transition.text:((i>0||session.variantSetup?.index===i)&&phase==='hold'&&session.type==='yoga'&&step.holdText?step.holdText:step.text);
  return '<div class="session immersive"><header class="practice-heading"><div class="eyebrow">'+(session.type==='yoga'?'Yoga guidé':session.type==='learning'?'Apprentissage guidé':session.type==='kids'?'Yoga des petits':'Méditation guidée')+'</div><h1>'+escapeHTML(session.name)+'</h1><span class="pill">Étape '+(i+1)+' sur '+session.steps.length+'</span></header>'+
- '<div class="practice-clocks"><div><span>Posture / étape</span><div class="session-clock" id="step-countdown">'+formatTime(stepBoundary(session,i)-session.elapsed)+'</div></div><div><span>Séance</span><div class="session-clock" id="countdown">'+formatTime(remaining)+'</div></div></div>'+
+ (session.type==='kids'?'<p class="muted">Prends le temps de jouer et de bouger. Passe au jeu suivant seulement quand vous êtes prêts.</p><div class="practice-clocks"><div><span>Temps dans ce jeu</span><div class="session-clock" id="step-countdown">'+formatTime(session.kidElapsed)+'</div></div><div><span>Temps ensemble</span><div class="session-clock" id="countdown">'+formatTime(session.elapsed)+'</div></div></div>':'<div class="practice-clocks"><div><span>Posture / étape</span><div class="session-clock" id="step-countdown">'+formatTime(stepBoundary(session,i)-session.elapsed)+'</div></div><div><span>Séance</span><div class="session-clock" id="countdown">'+formatTime(remaining)+'</div></div></div>')+
  '<div class="session-stage '+(step.imageId?'has-pose':'no-pose')+'">'+(step.imageId?'<div class="practice-visual"><div class="session-pose-image">'+(step.childImage?'<img class="pose-photo session-photo" src="/media/experience/kid-'+escapeHTML(step.childImage)+'.webp" alt="'+escapeHTML(step.title)+'">':posePicture(step.imageId,'session-photo',step.imageVariant||'full'))+'</div>'+(target?'<span class="target-caption">Posture cible · préparation</span>':'')+'</div>':'')+
  '<div class="practice-instructions">'+(transition||phase==='adaptation'?'<div class="transition-label" role="status">'+(phase==='adaptation'?'Adaptation · installe-toi doucement':'Transition · installe-toi doucement')+'</div>':'')+'<h2>'+escapeHTML(step.title)+'</h2>'+(step.sanskrit?'<div class="pose-sanskrit" lang="sa-Latn">'+escapeHTML(step.sanskrit)+'</div>':'')+(step.breath?'<div class="breath-indicator">'+(step.breath==='inspiration'?'Inspire':'Expire')+'</div>':'')+'<p>'+escapeHTML(phaseText)+'</p>'+(step.canAdapt&&(step.variant!=='easy'||step.canReturnFull)?'<button class="secondary variant-toggle" data-action="switch-variant">'+(step.variant==='easy'?'Passer en version normale':'Adapter en version douce')+'</button>':'')+'</div><div class="audio-panel"><p class="muted" id="audio-label" role="status">'+escapeHTML(voiceStatus||'Voix guidée disponible')+'</p><button class="secondary audio-replay" data-action="replay-voice" type="button">Réécouter la consigne</button></div></div>'+
- previewMarkup(session,i)+'<div class="progress-track" aria-label="Progression"><span id="session-progress" style="width:'+progress+'%"></span></div><div class="session-controls"><button class="secondary" data-action="previous-step" '+(i===0?'disabled':'')+'>Précédente</button><button class="primary" data-action="pause">'+(session.running?'Pause':'Reprendre')+'</button><button class="secondary" data-action="next-step">Suivante</button><button class="secondary" data-action="finish">Terminer</button><button class="secondary" data-action="cancel-session">Quitter sans enregistrer</button></div><p class="practice-safety muted">'+(session.type==='kids'?'Avec un adulte. Aucun mouvement forcé. Arrête si tu n’as plus envie.':session.type==='meditate'?'Tu peux garder les yeux ouverts et arrêter à tout moment.':'Interromps toute posture douloureuse. Écoute ton corps.')+'</p></div>';
+ (session.type==='kids'?'':previewMarkup(session,i))+'<div class="progress-track" aria-label="Progression"><span id="session-progress" style="width:'+progress+'%"></span></div><div class="session-controls"><button class="secondary" data-action="previous-step" '+(i===0?'disabled':'')+'>Précédente</button><button class="primary" data-action="pause">'+(session.running?'Pause':'Reprendre')+'</button><button class="secondary" data-action="next-step">'+(session.type==='kids'?(i===session.steps.length-1?'Finir le jeu':'Je suis prêt, on continue'):'Suivante')+'</button><button class="secondary" data-action="finish">Terminer</button><button class="secondary" data-action="cancel-session">Quitter sans enregistrer</button></div><p class="practice-safety muted">'+(session.type==='kids'?'Avec un adulte. Aucun mouvement forcé. Arrête si tu n’as plus envie.':session.type==='meditate'?'Tu peux garder les yeux ouverts et arrêter à tout moment.':'Interromps toute posture douloureuse. Écoute ton corps.')+'</p></div>';
 }
 function stepIndex(s){
+ if(s.type==='kids')return s.kidIndex||0;
  let elapsed=0;const total=s.steps.reduce((x,p)=>x+p.weight,0)||1;
  for(let i=0;i<s.steps.length;i++){elapsed+=s.duration*s.steps[i].weight/total;if(s.elapsed<elapsed)return i;}
  return s.steps.length-1;
@@ -462,15 +463,15 @@ function startSession(type,id){
    }else steps=makeRoutineSteps(r,mode,profile());
  }else if(type==='kids'){
   const r=meditations.kids?.series.find(x=>x.id===id);if(!r)return;
-  name=r.name;duration=180;
-  steps=r.steps.map(id=>{const p=meditations.kids.poses.find(x=>x.id===id);return {title:p.name,text:p.text,childImage:id,imageId:id,weight:30,clip:'kid_'+id};});
+  name=r.name;duration=r.seconds.reduce((a,b)=>a+b,0);
+  steps=r.steps.map((id,i)=>{const p=meditations.kids.poses.find(x=>x.id===id);return {title:p.name,text:p.text,childImage:id,imageId:id,weight:r.seconds[i],clip:'kid_'+id};});
  }else{
   const med=meditations.sessions.find(x=>x.id===id);if(!med)return;name=med.name;duration=med.minutes*60;
   const script=med.scripts[profile().meditationStyle]||med.scripts.equilibree;
   steps=script.map((x,i)=>({title:i===0?'S’installer':i===script.length-1?(med.id==='sommeil'?'Se reposer':'Revenir'):'Prendre le temps',text:x.text,weight:x.seconds,clip:x.clip}));
  }
  if(!steps.length)return notice('Cette séance n’a pas de contenu.');
- session={id,type,name,duration,elapsed:0,running:true,last:Date.now(),steps,spoken:-1,spokenClip:null,phase:null,family:type==='yoga'?findRoutine(id)?.family:''};
+ session={id,type,name,duration,elapsed:0,running:true,last:Date.now(),...(type==='kids'?{kidIndex:0,kidElapsed:0}:{}),steps,spoken:-1,spokenClip:null,phase:null,family:type==='yoga'?findRoutine(id)?.family:''};
   voiceStatus='';keepAwake();
  page=type==='yoga'||type==='kids'?'yoga':'meditate';render();
  announceStep();clearInterval(timer);timer=setInterval(tick,300);
@@ -548,8 +549,14 @@ function announceStep(){
 }
 function tick(){
  if(!session)return;
- const now=Date.now();if(session.running){session.elapsed+=(now-session.last)/1000;}
+ const now=Date.now();if(session.running){const delta=Math.max(0,(now-session.last)/1000);session.elapsed+=delta;if(session.type==='kids')session.kidElapsed+=delta;}
  session.last=now;
+ if(session.type==='kids'){
+  const clock=$('#countdown'),stepClock=$('#step-countdown');
+  if(clock)clock.textContent=formatTime(session.elapsed);
+  if(stepClock)stepClock.textContent=formatTime(session.kidElapsed);
+  return;
+ }
  if(session.elapsed>=session.duration){finishSession(true);return;}
  const i=stepIndex(session);
  if(session.running&&(i!==session.spoken||stepPhase(session,i)!==session.phase)){announceStep();return;}
@@ -569,8 +576,8 @@ async function finishSession(automatic=false){
  if(!session)return;
  const s=session;session=null;clearInterval(timer);timer=null;stopAudio();releaseAwake();
  if(s.type==='learning'){render();poseModal(s.id);notice('Apprentissage terminé. Déclare ta maîtrise uniquement si tu te sens prêt.');return;}
- const p=profile(),elapsed=automatic?s.duration:s.elapsed;
- p.history.push({id:uid(),type:s.type,ref:s.id,name:s.name,date:todayKey(),duration:Math.max(1,Math.round(elapsed/60)),completed:automatic||elapsed>=s.duration*.85,...(s.type==='yoga'?{poseVariants:s.steps.filter((step,i)=>i<=stepIndex(s)).map(step=>({poseId:step.poseId,variant:step.variant}))}:{}),at:Date.now()});
+ const p=profile(),elapsed=s.type==='kids'?s.elapsed:automatic?s.duration:s.elapsed;
+ p.history.push({id:uid(),type:s.type,ref:s.id,name:s.name,date:todayKey(),duration:Math.max(1,Math.round(elapsed/60)),completed:s.type==='kids'?automatic:automatic||elapsed>=s.duration*.85,...(s.type==='yoga'?{poseVariants:s.steps.filter((step,i)=>i<=stepIndex(s)).map(step=>({poseId:step.poseId,variant:step.variant}))}:{}),at:Date.now()});
  touch();render();notice('Séance enregistrée. Merci pour ce moment.');
 }
 function abortSession(){session=null;clearInterval(timer);timer=null;stopAudio();releaseAwake();render();}
@@ -688,7 +695,7 @@ async function handle(action,value){
   if(action==='toggle-mastery'){const p=profile();p.masteredPoseStatus||={};p.masteredPoseStatus[value]={mastered:!isMastered(value),at:Date.now()};if(p.masteredPoseStatus[value].mastered){p.poseVariantStatus||={};p.poseVariantStatus[value]={variant:'full',at:Date.now()};}else{p.poseVariantStatus||={};p.poseVariantStatus[value]={variant:'easy',at:Date.now()};}touch();render();return poseModal(value);}
  if(action==='close')return closeModal();
  if(action==='pause'){if(session){session.running=!session.running;session.last=Date.now();if(!session.running){stopAudio();releaseAwake();}else{session.spoken=-1;keepAwake();}render();if(session.running)announceStep();}return;}
- if(action==='previous-step'||action==='next-step'){if(session){const idx=stepIndex(session),next=action==='previous-step'?Math.max(0,idx-1):idx+1;if(next>=session.steps.length)return finishSession(false);session.variantSetup=null;session.elapsed=next===0?0:stepBoundary(session,next-1)+0.001;session.last=Date.now();session.spoken=-1;if(session.running)announceStep();else{stopAudio();$('#main').innerHTML=sessionPage();}}return;}
+ if(action==='previous-step'||action==='next-step'){if(session){const idx=stepIndex(session),next=action==='previous-step'?Math.max(0,idx-1):idx+1;if(session.type==='kids'){if(next>=session.steps.length)return finishSession(true);session.kidIndex=next;session.kidElapsed=0;session.last=Date.now();session.spoken=-1;session.phase=null;if(session.running)announceStep();else{stopAudio();$('#main').innerHTML=sessionPage();}return;}if(next>=session.steps.length)return finishSession(false);session.variantSetup=null;session.elapsed=next===0?0:stepBoundary(session,next-1)+0.001;session.last=Date.now();session.spoken=-1;if(session.running)announceStep();else{stopAudio();$('#main').innerHTML=sessionPage();}}return;}
  if(action==='finish')return finishSession(false);
  if(action==='cancel-session')return abortSession();
  if(action==='add-profile'){const name=prompt('Nom du nouveau profil :');if(name&&name.trim()){const p=defaultProfile();p.name=name.trim().slice(0,50);state.profiles.push(p);state.activeProfileId=p.id;save();render();}return;}
