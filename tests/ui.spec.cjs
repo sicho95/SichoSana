@@ -443,7 +443,7 @@ test('v231: couvertures uniques sans diamant et deux séries enfants illustrées
  const covers=await page.locator('.session-cover img').evaluateAll(ns=>ns.map(n=>n.getAttribute('src')));
  expect(covers.length).toBe(8);expect(new Set(covers).size).toBe(8);
  await expect(page.locator('.routine-visual span')).toHaveCount(0);
- for(const path of covers){const response=await page.request.get(path);expect(response.ok()).toBe(true);}
+ for(const path of covers){const response=await page.request.get(new URL(path,url).href);expect(response.ok()).toBe(true);}
  await page.locator('[data-action="yoga-tab"][data-value="enfants"]').click();
  await expect(page.locator('.kids-card')).toHaveCount(2);
  await page.locator('[data-action="start-kids"][data-value="petit-explorateur"]').click();
@@ -469,7 +469,7 @@ test('v231: méditations cadencées et même vitesse de lecture',async({page})=>
  await expect(page.locator('.med-collection')).toHaveCount(4);
  const paths=await page.locator('.meditation-card .session-cover img').evaluateAll(ns=>ns.map(n=>n.getAttribute('src')));
  expect(new Set(paths).size).toBe(12);
- for(const path of paths){const response=await page.request.get(path);expect(response.ok()).toBe(true);}
+ for(const path of paths){const response=await page.request.get(new URL(path,url).href);expect(response.ok()).toBe(true);}
  await page.clock.install();
  for(const [level,max] of [['discrete',50],['equilibree',30],['enveloppante',20]]){
   await page.locator('.meditation-levels [data-value="'+level+'"]').click();
