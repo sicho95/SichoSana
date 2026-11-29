@@ -2,80 +2,92 @@
   "version": 1,
   "routes": {
     "tadasana>marjaryasana": {
-      "full": "Plie les genoux, descends avec appui si nécessaire et installe-toi à quatre pattes.",
-      "easy": "Descends avec un support stable à quatre pattes. Protège tes genoux."
+      "full": "Tu peux plier les genoux, descendre avec appui, puis t’installer à quatre pattes.",
+      "easy": "Avec un support stable, tu peux descendre à quatre pattes et protéger tes genoux."
     },
     "marjaryasana>balasana": {
-      "full": "Reviens dos neutre, puis recule le bassin vers les talons.",
-      "easy": "Recule le bassin vers un coussin, sans forcer les genoux."
+      "full": "Tu peux retrouver un dos neutre, puis laisser le bassin reculer vers les talons.",
+      "easy": "Tu peux ramener le bassin vers un coussin, sans forcer les genoux."
     },
     "balasana>baddha-konasana": {
-      "full": "Redresse le buste, assieds-toi et rapproche les plantes des pieds.",
-      "easy": "Redresse le buste avec appui, assieds-toi et rapproche les plantes des pieds en gardant les talons éloignés du bassin."
+      "full": "Tu peux te redresser, t’asseoir, puis rapprocher les plantes des pieds.",
+      "easy": "Avec un appui, tu peux te redresser et t’asseoir, les talons éloignés du bassin."
     },
     "baddha-konasana>supta-matsyendrasana": {
-      "full": "Rassemble les genoux, allonge-toi sur le dos, plie une jambe puis guide le genou vers le côté opposé.",
-      "easy": "Allonge-toi doucement sur le dos, plie une jambe et amorce une petite rotation, avec un coussin sous le genou si nécessaire."
+      "full": "Tu peux réunir les genoux, t’allonger sur le dos et guider un genou vers le côté opposé.",
+      "easy": "Tu peux t’allonger sur le dos, puis soutenir un genou fléchi sur un coussin."
     },
     "supta-matsyendrasana>savasana": {
-      "full": "Ramène les genoux au centre, allonge les jambes et relâche les bras.",
-      "easy": "Reviens au centre, installe un traversin sous les genoux, allonge les jambes sur le support et relâche les bras."
+      "full": "Tu peux revenir au centre, allonger les jambes et laisser les bras se reposer.",
+      "easy": "Tu peux revenir au centre, soutenir les genoux sur un traversin et relâcher les bras."
     },
     "tadasana>adho-mukha": {
-      "full": "Plie les genoux, pose les paumes au sol et recule les pieds un à un. Soulève le bassin vers le haut et l’arrière.",
-      "easy": "Approche-toi d’un mur stable. Pose les paumes à hauteur des épaules, recule les pieds et incline le buste depuis les hanches, genoux souples."
+      "full": "Tu peux plier les genoux, poser les paumes au sol et reculer les pieds, puis soulever le bassin.",
+      "easy": "Tu peux poser les paumes contre un mur stable, reculer les pieds et incliner le buste."
     },
     "adho-mukha>anjaneyasana": {
-      "full": "Si tu es au mur, redresse-toi et descends à quatre pattes avec appui. Si tu es au sol, repose les genoux. Avance un pied entre les mains et stabilise la fente basse.",
-      "easy": "Si tu es au mur, rapproche les pieds et redresse-toi. Descends avec un appui stable à quatre pattes, puis avance un pied, genou arrière soutenu, et redresse le buste."
+      "full": "Si tu es au mur, redresse-toi avant de descendre avec appui. Au sol, repose les genoux puis avance un pied.",
+      "easy": "Tu peux quitter le mur ou reposer les genoux au sol, puis avancer un pied, genou arrière soutenu."
     },
     "anjaneyasana>virabhadrasana2": {
-      "full": "Avec appui, relève-toi, oriente le pied arrière et ouvre les bras en guerrier.",
-      "easy": "Relève-toi avec appui, écarte modérément les pieds, ouvre les bras sur les côtés et fléchis légèrement le genou avant."
+      "full": "Tu peux te relever avec appui, orienter le pied arrière et ouvrir doucement les bras.",
+      "easy": "Avec un appui, tu peux te relever et ouvrir les bras dans une petite fente."
     },
     "virabhadrasana2>bhujangasana": {
-      "full": "Reviens au centre, descends avec appui, puis allonge-toi sur le ventre.",
-      "easy": "Reviens debout, descends avec appui et installe-toi sur le ventre."
+      "full": "Tu peux revenir au centre, descendre avec appui, puis t’allonger sur le ventre.",
+      "easy": "Tu peux retrouver la position debout, puis descendre tranquillement avec appui et t’allonger."
     },
     "bhujangasana>balasana": {
-      "full": "Repose le buste, reviens à quatre pattes puis recule le bassin.",
-      "easy": "Repose le buste, reviens à quatre pattes et utilise un coussin sous le bassin."
+      "full": "Tu peux reposer le buste, revenir à quatre pattes et reculer le bassin.",
+      "easy": "Tu peux reposer le buste et revenir à quatre pattes, puis déposer le bassin sur un coussin."
     },
     "balasana>savasana": {
-      "full": "Redresse-toi lentement, assieds-toi puis allonge-toi sur le dos.",
-      "easy": "Redresse-toi avec appui, assieds-toi puis allonge-toi sur le dos, avec un traversin sous les genoux."
+      "full": "Tu peux te redresser lentement, t’asseoir puis t’allonger sur le dos.",
+      "easy": "Tu peux te redresser avec appui, puis t’allonger sur le dos en soutenant tes genoux."
     },
     "marjaryasana>anjaneyasana": {
-      "full": "Reviens dos neutre, avance un pied entre les mains et stabilise la fente.",
-      "easy": "Avance un pied avec appui, soutiens le genou arrière et redresse le buste."
+      "full": "Tu peux retrouver un dos neutre, avancer un pied entre les mains et stabiliser la fente.",
+      "easy": "Avec un appui, tu peux avancer un pied et soutenir le genou arrière."
     },
     "anjaneyasana>balasana": {
-      "full": "Ramène le pied avant, reviens à quatre pattes et recule le bassin.",
-      "easy": "Ramène le pied avant avec appui puis repose le bassin vers un coussin."
+      "full": "Tu peux ramener le pied avant, revenir à quatre pattes puis reculer le bassin.",
+      "easy": "Tu peux ramener le pied avec appui et laisser le bassin se déposer vers un coussin."
     },
     "baddha-konasana>paschimottanasana": {
-      "full": "Rassemble les genoux, allonge les jambes devant toi et redresse le dos.",
-      "easy": "Rassemble les genoux, garde-les fléchis devant toi et incline légèrement le bassin."
+      "full": "Tu peux réunir les genoux, allonger les jambes et redresser le dos.",
+      "easy": "Tu peux réunir les genoux, les garder fléchis devant toi et incliner légèrement le bassin."
     },
     "paschimottanasana>supta-matsyendrasana": {
-      "full": "Redresse le buste, plie les genoux, allonge-toi sur le dos et guide un genou vers le côté opposé.",
-      "easy": "Redresse-toi sans forcer, allonge-toi avec appui et amorce une petite rotation d’une jambe, soutenue si nécessaire."
+      "full": "Tu peux te redresser, plier les genoux, t’allonger puis guider un genou vers le côté opposé.",
+      "easy": "Tu peux te redresser avec appui, t’allonger et soutenir un genou fléchi sur un coussin."
     },
     "tadasana>vrksasana": {
-      "full": "Transfère le poids sur un pied, fixe un point et soulève progressivement le pied libre.",
-      "easy": "Approche-toi d'un mur, transfère le poids et garde la pointe du pied libre au sol."
+      "full": "Tu peux transférer le poids sur un pied, près d’un mur, puis soulever le pied libre.",
+      "easy": "Tu peux te rapprocher d’un mur et garder la pointe du pied libre au sol."
     },
     "vrksasana>virabhadrasana2": {
-      "full": "Repose le pied libre, écarte les pieds et oriente le genou avant vers les orteils.",
-      "easy": "Repose le pied libre, fais un petit pas latéral, ouvre les bras et fléchis légèrement le genou avant."
+      "full": "Tu peux reposer le pied libre, écarter les pieds et orienter le genou avant vers les orteils.",
+      "easy": "Tu peux reposer le pied libre, faire un petit pas latéral et ouvrir les bras."
     },
     "virabhadrasana2>balasana": {
-      "full": "Reviens au centre, descends avec appui à quatre pattes et recule le bassin.",
-      "easy": "Rapproche les pieds, descends avec un support stable et repose le bassin vers un coussin."
+      "full": "Tu peux revenir au centre, descendre à quatre pattes avec appui, puis reculer le bassin.",
+      "easy": "Tu peux rapprocher les pieds, descendre avec un support stable et déposer le bassin vers un coussin."
     },
     "marjaryasana>baddha-konasana": {
-      "full": "Reviens dos neutre, assieds-toi sur le tapis et rapproche les plantes des pieds.",
-      "easy": "Reviens dos neutre, assieds-toi avec appui, rapproche les plantes des pieds sans forcer l’ouverture des genoux."
+      "full": "Tu peux retrouver un dos neutre, t’asseoir et rapprocher les plantes des pieds.",
+      "easy": "Tu peux t’asseoir avec appui et rapprocher les plantes des pieds sans forcer les genoux."
+    },
+    "savasana>paschimottanasana": {
+      "full": "Tu peux rouler sur le côté, te redresser avec les mains et allonger les jambes.",
+      "easy": "Tu peux te redresser par le côté avec appui, t’asseoir sur un coussin et garder les genoux fléchis."
+    },
+    "paschimottanasana>bhujangasana": {
+      "full": "Tu peux revenir droit, te tourner sur le côté et t’installer tranquillement sur le ventre.",
+      "easy": "Avec un appui, tu peux te redresser, te tourner sur le côté et t’allonger sur le ventre."
+    },
+    "balasana>supta-matsyendrasana": {
+      "full": "Tu peux te redresser, t’asseoir puis t’allonger sur le dos et plier une jambe.",
+      "easy": "Avec appui, tu peux te redresser et t’allonger sur le dos, puis soutenir un genou fléchi."
     }
   }
 }

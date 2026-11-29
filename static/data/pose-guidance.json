@@ -18,6 +18,26 @@
       "hold": {
         "full": "Répartis le poids sur les deux pieds. Laisse les épaules descendre à chaque expiration.",
         "easy": "Garde les genoux souples et respire librement, sans chercher à tenir une position parfaite."
+      },
+      "coach": {
+        "setup": {
+          "full": "Tu peux te placer debout, les pieds bien ancrés, les genoux souples.",
+          "easy": "Tu peux rester debout, les pieds légèrement écartés, près d’un appui stable."
+        },
+        "prompts": {
+          "full": [
+            "Tu peux te grandir doucement, sans verrouiller les genoux.",
+            "Et maintenant, laisse tes épaules descendre tandis que tu respires.",
+            "Essaie de répartir le poids entre tes deux pieds, sans te raidir.",
+            "Encore quelques respirations. Tu peux relâcher les bras avant la suite."
+          ],
+          "easy": [
+            "Tu peux garder les pieds écartés et les genoux souples.",
+            "Si tu le souhaites, retrouve un appui stable et détends tes épaules.",
+            "Peut-être sens-tu mieux le sol sous tes pieds. Tu peux bouger les orteils.",
+            "Prends encore quelques respirations à ton rythme, puis prépare-toi doucement."
+          ]
+        }
       }
     },
     "balasana": {
@@ -30,6 +50,26 @@
       "hold": {
         "full": "Laisse les épaules et le ventre se détendre. Reviens à quatre pattes si les genoux deviennent inconfortables.",
         "easy": "Respire librement. Ajuste le support si nécessaire, ou redresse-toi pour te reposer."
+      },
+      "coach": {
+        "setup": {
+          "full": "Depuis quatre pattes, tu peux reculer le bassin vers les talons et reposer le front.",
+          "easy": "Tu peux reculer le bassin vers un coussin et soutenir ton front, sans forcer."
+        },
+        "prompts": {
+          "full": [
+            "Tu peux laisser ton bassin reculer à sa convenance et ton front se reposer.",
+            "Et maintenant, laisse ton souffle se faire sentir dans ton dos.",
+            "Si tes épaules sont confortables, tu peux allonger un peu les bras, ou les laisser au repos.",
+            "Si tes genoux sont sensibles, tu peux déjà te redresser tranquillement."
+          ],
+          "easy": [
+            "Ton bassin peut se déposer sur le coussin, et ton front sur un support.",
+            "Tu peux respirer librement, sans rapprocher davantage les hanches des talons.",
+            "Si cela te convient, rapproche les bras du corps pour reposer les épaules.",
+            "Tu peux revenir tranquillement à quatre pattes si tu as besoin de bouger."
+          ]
+        }
       }
     },
     "marjaryasana": {
@@ -42,6 +82,26 @@
       "hold": {
         "full": "Laisse le souffle rythmer les mouvements, sans tirer sur la nuque.",
         "easy": "Diminue encore l’amplitude si nécessaire. Garde les appuis stables et la respiration libre."
+      },
+      "coach": {
+        "setup": {
+          "full": "Tu peux placer les mains sous les épaules et les genoux sous le bassin.",
+          "easy": "Tu peux t’installer à quatre pattes, avec des supports confortables."
+        },
+        "prompts": {
+          "full": [
+            "Tu peux arrondir ton dos à l’expiration, puis retrouver une légère ouverture à l’inspiration.",
+            "Continue ce mouvement tranquillement, en laissant le souffle choisir ton rythme.",
+            "Essaie de garder les appuis stables et de laisser ta nuque suivre ton dos.",
+            "Encore quelques mouvements doux, puis tu pourras revenir vers un dos neutre."
+          ],
+          "easy": [
+            "Tu peux commencer par une petite bascule du bassin, les mains soutenues.",
+            "Et maintenant, laisse ton dos s’arrondir légèrement, puis revenir vers sa position naturelle.",
+            "Si ton dos est sensible, tu peux réduire encore le mouvement ou faire une pause.",
+            "Continue quelques instants à ton rythme, avant de retrouver un dos neutre."
+          ]
+        }
       }
     },
     "adho-mukha": {
@@ -54,6 +114,26 @@
       "hold": {
         "full": "Relâche la nuque, allonge le dos et respire librement. Après quelques respirations, repose les genoux au sol. Reprends seulement si tu es à l’aise.",
         "easy": "Laisse la nuque dans le prolongement du dos et respire librement. Après quelques respirations, rapproche les pieds et redresse-toi lentement. Reprends seulement si tu es à l’aise."
+      },
+      "coach": {
+        "setup": {
+          "full": "Tu peux poser les paumes au sol, soulever le bassin vers l’arrière et garder les genoux souples.",
+          "easy": "Tu peux poser les paumes contre un mur stable, reculer les pieds et incliner le buste."
+        },
+        "prompts": {
+          "full": [
+            "Tu peux allonger ton dos et garder les genoux fléchis, sans tirer sur ta nuque.",
+            "Après quelques respirations, tu peux reposer les genoux au sol pour te détendre.",
+            "Si tu te sens bien, tu peux reprendre doucement la posture, ou rester à quatre pattes.",
+            "Tu peux relâcher l’effort dès maintenant, reposer les genoux et préparer la suite."
+          ],
+          "easy": [
+            "Tu peux allonger doucement ton dos, la nuque dans son prolongement et les genoux souples.",
+            "Après quelques respirations, rapproche les pieds pour te redresser et laisser tes bras se reposer.",
+            "Si tu en as envie, tu peux retrouver le mur et refaire un petit étirement confortable.",
+            "Tu peux revenir debout, tranquillement, et relâcher les bras avant la suite."
+          ]
+        }
       }
     },
     "virabhadrasana2": {
@@ -66,6 +146,26 @@
       "hold": {
         "full": "Garde le genou avant dans l’axe du pied. Après quelques respirations, tends la jambe, reviens au centre et change de côté.",
         "easy": "Stabilise les appuis. Après quelques respirations, relâche la fente et change de côté, sans forcer."
+      },
+      "coach": {
+        "setup": {
+          "full": "Tu peux écarter les pieds, ouvrir les bras et fléchir le genou avant dans l’axe des orteils.",
+          "easy": "Tu peux écarter modérément les pieds, ouvrir les bras et fléchir légèrement le genou avant."
+        },
+        "prompts": {
+          "full": [
+            "Tu peux ouvrir les bras sans hausser les épaules, et garder le genou avant dans l’axe du pied.",
+            "Si tes bras fatiguent, tu peux les laisser descendre, puis les ouvrir de nouveau à ton rythme.",
+            "Maintenant, si tu es à l’aise, reviens au centre et pratique de l’autre côté.",
+            "Tu peux retrouver des appuis stables, relâcher doucement tes bras et revenir au centre."
+          ],
+          "easy": [
+            "Tu peux garder une petite fente, avec le genou avant dans la direction des orteils.",
+            "Essaie de laisser les épaules souples. Tu peux baisser les bras si nécessaire.",
+            "Si cela te convient, tu peux revenir debout puis retrouver une petite fente de l’autre côté.",
+            "Tu peux relâcher la position et retrouver un appui stable."
+          ]
+        }
       }
     },
     "bhujangasana": {
@@ -78,6 +178,26 @@
       "hold": {
         "full": "Garde le bassin au sol et la nuque longue. Après quelques respirations, repose le buste lentement ; répète seulement si confortable.",
         "easy": "Respire librement. Repose le buste après quelques respirations et reprends seulement si le dos reste confortable."
+      },
+      "coach": {
+        "setup": {
+          "full": "Sur le ventre, tu peux poser les mains près de la poitrine, bassin au sol.",
+          "easy": "Tu peux garder le bassin au sol, les coudes souples, et décoller un peu la poitrine."
+        },
+        "prompts": {
+          "full": [
+            "Tu peux soulever légèrement ton sternum, en gardant le bassin au sol.",
+            "Et à l’expiration, laisse le buste revenir au tapis pour quelques respirations de repos.",
+            "Si ton dos reste confortable, tu peux refaire un petit cobra, sans chercher une grande cambrure.",
+            "Tu peux maintenant reposer ton buste, laisser tes épaules se détendre et respirer librement."
+          ],
+          "easy": [
+            "Tu peux décoller très légèrement la poitrine, le bassin au sol et la nuque longue.",
+            "Et maintenant, tu peux reposer le buste. Il n’est pas nécessaire de maintenir cette extension.",
+            "Si tu le souhaites et sans douleur, essaie une autre petite ouverture, puis reviens au tapis.",
+            "Tu peux rester au repos jusqu’à la prochaine transition."
+          ]
+        }
       }
     },
     "baddha-konasana": {
@@ -90,6 +210,26 @@
       "hold": {
         "full": "Laisse les hanches se relâcher au rythme du souffle. Ne presse pas les genoux vers le sol.",
         "easy": "Respire calmement. Laisse les genoux à une hauteur confortable, avec un coussin sous chacun si nécessaire."
+      },
+      "coach": {
+        "setup": {
+          "full": "Tu peux t’asseoir, rapprocher les plantes des pieds et laisser les genoux s’ouvrir sans les pousser.",
+          "easy": "Tu peux t’asseoir sur un coussin, éloigner les talons du bassin et soutenir les genoux."
+        },
+        "prompts": {
+          "full": [
+            "Tu peux laisser tes genoux s’ouvrir à leur rythme, les plantes des pieds rapprochées.",
+            "Et maintenant, essaie d’allonger doucement ton dos, tout en laissant tes hanches se relâcher.",
+            "Si cela reste confortable, tu peux faire de petits battements d’ailes, en bougeant légèrement les genoux.",
+            "Puis tu peux revenir à l’immobilité, sans appuyer sur tes genoux, et profiter de quelques respirations."
+          ],
+          "easy": [
+            "Tu peux t’asseoir sur un coussin et laisser les genoux à une hauteur confortable.",
+            "Et pendant que tu respires, laisse tes hanches s’ouvrir naturellement, sans descendre plus bas.",
+            "Si tu en as envie, fais de minuscules mouvements de papillon, ou laisse tes jambes immobiles.",
+            "Maintenant, tu peux laisser tes genoux se reposer sur les supports, avant de réunir les jambes."
+          ]
+        }
       }
     },
     "vrksasana": {
@@ -102,6 +242,26 @@
       "hold": {
         "full": "Fixe un point et respire. Repose le pied libre après quelques respirations puis change de côté.",
         "easy": "Garde un appui stable. Repose le pied libre, puis pratique de l’autre côté à ton rythme."
+      },
+      "coach": {
+        "setup": {
+          "full": "Tu peux transférer le poids sur une jambe, près d’un mur, et poser l’autre pied contre le mollet ou la cuisse.",
+          "easy": "Tu peux garder la pointe du pied libre au sol, près de ta cheville."
+        },
+        "prompts": {
+          "full": [
+            "Tu peux fixer un point devant toi, le pied libre contre le mollet ou la cuisse, jamais le genou.",
+            "Si ton équilibre change, tu peux reposer le pied, puis retrouver la posture.",
+            "Maintenant, tu peux revenir sur tes deux pieds, puis essayer tranquillement l’autre côté.",
+            "Et pour terminer, retrouve tes deux appuis et laisse tes épaules se détendre."
+          ],
+          "easy": [
+            "Tu peux garder la pointe du pied libre au sol, avec un mur à proximité.",
+            "Et maintenant, essaie de laisser ton regard se poser sur un point tranquille.",
+            "Si tu es à l’aise, reviens sur tes deux pieds et essaie la même chose de l’autre côté.",
+            "Tu peux revenir tranquillement à la montagne, les deux pieds au sol."
+          ]
+        }
       }
     },
     "anjaneyasana": {
@@ -114,6 +274,26 @@
       "hold": {
         "full": "Garde le genou avant dans la direction du pied. Après quelques respirations, reviens à quatre pattes et change de côté.",
         "easy": "Vérifie que le genou arrière est confortable. Reviens à quatre pattes après quelques respirations, puis change de côté."
+      },
+      "coach": {
+        "setup": {
+          "full": "Tu peux avancer un pied, soutenir le genou arrière et redresser tranquillement le buste.",
+          "easy": "Tu peux prendre une petite fente, avec un coussin sous le genou arrière."
+        },
+        "prompts": {
+          "full": [
+            "Tu peux redresser doucement le buste, avec le genou avant dans la direction du pied.",
+            "Continue à respirer librement. Si le genou arrière est sensible, tu peux ajuster ton support.",
+            "Maintenant, tu peux revenir à quatre pattes et essayer la fente de l’autre côté.",
+            "Tu peux relâcher cette fente dès que tu en as envie."
+          ],
+          "easy": [
+            "Tu peux prendre appui sur la cuisse avant et garder une petite fente.",
+            "Et maintenant, laisse ton souffle accompagner la posture. Tu peux ajuster le coussin.",
+            "Si cela reste confortable, tu peux revenir à quatre pattes puis avancer l’autre pied.",
+            "Tu peux revenir tranquillement vers le sol, ou prendre une pause."
+          ]
+        }
       }
     },
     "paschimottanasana": {
@@ -126,6 +306,26 @@
       "hold": {
         "full": "Allonge doucement le dos à l’inspiration. Ne cherche pas à atteindre les orteils.",
         "easy": "Laisse les genoux souples et la nuque détendue. Reviens droit si le dos devient inconfortable."
+      },
+      "coach": {
+        "setup": {
+          "full": "Assis, tu peux allonger les jambes, garder les genoux souples et incliner le bassin.",
+          "easy": "Tu peux t’asseoir sur un coussin, plier les genoux et incliner très légèrement le bassin."
+        },
+        "prompts": {
+          "full": [
+            "Tu peux incliner doucement ton bassin vers l’avant, sans chercher à atteindre tes pieds.",
+            "Et à l’inspiration, essaie de retrouver un peu de longueur dans ton dos.",
+            "Si cela te convient, tu peux revenir droit un instant puis reprendre une légère inclinaison.",
+            "Tu peux garder les genoux souples et revenir lentement vers une position assise confortable."
+          ],
+          "easy": [
+            "Tu peux garder les genoux fléchis, les mains posées sur tes jambes.",
+            "Et maintenant, laisse tes épaules se relâcher, sans chercher à descendre davantage.",
+            "Si ton dos demande du repos, tu peux te redresser.",
+            "Tu peux retrouver une position assise, à ton rythme, et laisser tes jambes se détendre."
+          ]
+        }
       }
     },
     "supta-matsyendrasana": {
@@ -138,6 +338,26 @@
       "hold": {
         "full": "Respire sans imposer de rotation. Reviens au centre doucement, puis pratique du côté opposé.",
         "easy": "Garde la rotation légère, sans forcer les épaules. Reviens au centre puis change de côté à ton rythme."
+      },
+      "coach": {
+        "setup": {
+          "full": "Sur le dos, tu peux plier une jambe et guider doucement son genou vers le côté opposé.",
+          "easy": "Tu peux t’allonger sur le dos et soutenir le genou fléchi sur un coussin."
+        },
+        "prompts": {
+          "full": [
+            "Tu peux laisser ton genou se déposer vers le côté, sans imposer de rotation à ton dos.",
+            "Et maintenant, laisse tes épaules se relâcher, en gardant ta respiration naturelle.",
+            "Si cela te convient, tu peux revenir au centre puis essayer doucement l’autre côté.",
+            "Tu peux ramener les jambes au centre, et laisser ton bassin se reposer."
+          ],
+          "easy": [
+            "Tu peux soutenir ton genou sur un coussin et garder la rotation très légère.",
+            "Laisse ton souffle aller et venir, sans chercher à rapprocher ton genou du sol.",
+            "Si ton dos reste confortable, tu peux revenir au centre, puis essayer de l’autre côté.",
+            "Tu peux maintenant retrouver une position neutre, les jambes soutenues."
+          ]
+        }
       }
     },
     "setu-bandha": {
@@ -150,6 +370,26 @@
       "hold": {
         "full": "Garde la nuque immobile et les genoux alignés. Repose le bassin dès que nécessaire.",
         "easy": "Pratique de petites montées et descentes à ton rythme, sans pression sur la tête."
+      },
+      "coach": {
+        "setup": {
+          "full": "Sur le dos, tu peux plier les genoux, poser les pieds au sol et préparer une petite montée.",
+          "easy": "Tu peux t’allonger, les pieds au sol et les genoux fléchis."
+        },
+        "prompts": {
+          "full": [
+            "Tu peux soulever légèrement le bassin, sans déplacer la tête ni faire pression sur ta nuque.",
+            "Et maintenant, laisse ton bassin revenir au tapis pour quelques respirations de repos.",
+            "Si tu en as envie, tu peux refaire une petite montée puis redescendre doucement.",
+            "Tu peux laisser ton bassin se reposer au sol et relâcher l’effort dans tes jambes."
+          ],
+          "easy": [
+            "Tu peux essayer une toute petite montée du bassin, en gardant la tête immobile.",
+            "Puis tu peux redescendre lentement et sentir le support sous ton dos.",
+            "Si le mouvement reste confortable, tu peux refaire une petite montée, sans retenir ton souffle.",
+            "Laisse maintenant ton bassin se reposer. Tu peux garder les genoux fléchis."
+          ]
+        }
       }
     },
     "savasana": {
@@ -162,6 +402,26 @@
       "hold": {
         "full": "Laisse la respiration retrouver son rythme naturel. Relâche progressivement le visage et les mains.",
         "easy": "Laisse les jambes et les bras se relâcher. Ajuste un support si nécessaire ; si le dos reste inconfortable, repose-toi sur le côté."
+      },
+      "coach": {
+        "setup": {
+          "full": "Tu peux t’allonger confortablement et laisser tes mains et tes épaules se reposer.",
+          "easy": "Tu peux soutenir les genoux avec un coussin, ou te reposer sur le côté."
+        },
+        "prompts": {
+          "full": [
+            "Tu peux laisser ton corps se déposer, les bras et les jambes dans une position confortable.",
+            "Et maintenant, laisse ton souffle choisir son rythme.",
+            "Peut-être sens-tu certaines tensions s’apaiser. Tu peux accueillir tes sensations telles qu’elles sont.",
+            "Pendant les derniers instants, tu peux simplement rester au repos, sans te presser de bouger."
+          ],
+          "easy": [
+            "Tu peux ajuster le support sous tes genoux, ou choisir de te reposer sur le côté.",
+            "Et maintenant, laisse tes bras et tes mains trouver une place confortable.",
+            "Tu n’as rien à réussir. Tu peux simplement laisser ton souffle t’accompagner.",
+            "Reste encore un instant à ton rythme. Lorsque tu seras prêt, tu pourras bouger doucement."
+          ]
+        }
       }
     }
   }

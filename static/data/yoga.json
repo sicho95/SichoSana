@@ -126,7 +126,7 @@
       "id": "hatha-doux",
       "name": "Hatha doux",
       "family": "Hatha",
-      "duration": 20,
+      "duration": 14,
       "level": "Tous niveaux",
       "subtitle": "S'ancrer, s'assouplir et relâcher les tensions.",
       "poseIds": [
@@ -136,13 +136,14 @@
         "baddha-konasana",
         "supta-matsyendrasana",
         "savasana"
-      ]
+      ],
+      "durationSeconds": 840
     },
     {
       "id": "vinyasa-fluide",
       "name": "Vinyasa serein",
       "family": "Vinyasa",
-      "duration": 30,
+      "duration": 16,
       "level": "Intermédiaire",
       "subtitle": "Une pratique fluide, guidée par le souffle.",
       "poseIds": [
@@ -153,7 +154,8 @@
         "bhujangasana",
         "balasana",
         "savasana"
-      ]
+      ],
+      "durationSeconds": 980
     },
     {
       "id": "eveil-doux",
@@ -168,13 +170,14 @@
         "anjaneyasana",
         "balasana",
         "savasana"
-      ]
+      ],
+      "durationSeconds": 700
     },
     {
       "id": "soir-calme",
       "name": "Déconnexion du soir",
       "family": "Hatha",
-      "duration": 15,
+      "duration": 9,
       "level": "Débutant",
       "subtitle": "Retrouver le calme avant la nuit.",
       "poseIds": [
@@ -182,13 +185,14 @@
         "paschimottanasana",
         "supta-matsyendrasana",
         "savasana"
-      ]
+      ],
+      "durationSeconds": 560
     },
     {
       "id": "equilibre",
       "name": "Équilibre et présence",
       "family": "Hatha",
-      "duration": 18,
+      "duration": 12,
       "level": "Intermédiaire",
       "subtitle": "Cultiver l'attention et la stabilité.",
       "poseIds": [
@@ -197,18 +201,140 @@
         "virabhadrasana2",
         "balasana",
         "savasana"
-      ]
+      ],
+      "durationSeconds": 700
     },
     {
       "id": "detente",
       "name": "Mobilité douce",
       "family": "Hatha",
-      "duration": 16,
+      "duration": 9,
       "level": "Tous niveaux",
       "subtitle": "Bouger lentement et respecter ses sensations.",
       "poseIds": [
         "marjaryasana",
         "baddha-konasana",
+        "supta-matsyendrasana",
+        "savasana"
+      ],
+      "durationSeconds": 560
+    }
+  ],
+  "coaching": {
+    "transitionSeconds": 20,
+    "holdSeconds": 120,
+    "cueIntervalSeconds": 30
+  },
+  "sequences": [
+    {
+      "id": "demi-salutation-soleil",
+      "name": "Demi-salutation au soleil",
+      "sanskrit": "Ardha Sūrya Namaskār",
+      "family": "Vinyasa",
+      "duration": 4,
+      "level": "Progressif",
+      "subtitle": "Une séquence debout traditionnelle, adaptée en rythme lent, sans planche ni appui au sol.",
+      "requiresMastery": true,
+      "fullPrerequisites": [
+        "tadasana",
+        "urdhva-hastasana",
+        "uttanasana",
+        "ardha-uttanasana"
+      ],
+      "easyPrerequisites": [
+        "tadasana",
+        "urdhva-hastasana",
+        "uttanasana",
+        "ardha-uttanasana"
+      ],
+      "coverPose": "tadasana",
+      "source": "https://www.tummee.com/yoga-poses/half-sun-salutation/how-to-do/",
+      "note": "Une demi-salutation lente au rythme de ton souffle. Les flexions peuvent rester très légères.",
+      "steps": [
+        {
+          "poseId": "tadasana",
+          "breath": "expiration",
+          "cue": "Tu peux retrouver tes deux appuis, les bras détendus.",
+          "fullCue": "Tu peux retrouver tes deux appuis, les bras détendus.",
+          "easyCue": "Tu peux garder les pieds légèrement écartés et les genoux souples."
+        },
+        {
+          "poseId": "urdhva-hastasana",
+          "breath": "inspiration",
+          "cue": "À l’inspiration, tu peux ouvrir les bras puis les laisser monter vers le ciel, sans cambrer.",
+          "fullCue": "À l’inspiration, tu peux ouvrir les bras puis les laisser monter vers le ciel, sans cambrer.",
+          "easyCue": "Tu peux lever les bras à une hauteur confortable, sans cambrer."
+        },
+        {
+          "poseId": "uttanasana",
+          "breath": "expiration",
+          "cue": "À l’expiration, tu peux plier les genoux et incliner le buste depuis les hanches.",
+          "fullCue": "À l’expiration, tu peux plier les genoux et incliner le buste depuis les hanches.",
+          "easyCue": "Tu peux incliner légèrement le buste, les mains soutenues sur les cuisses."
+        },
+        {
+          "poseId": "ardha-uttanasana",
+          "breath": "inspiration",
+          "cue": "En inspirant, tu peux allonger ton dos à mi-hauteur, les mains sur les jambes.",
+          "fullCue": "En inspirant, tu peux allonger ton dos à mi-hauteur, les mains sur les jambes.",
+          "easyCue": "Tu peux retrouver un dos plus long, les mains sur les cuisses et les genoux souples."
+        },
+        {
+          "poseId": "uttanasana",
+          "breath": "expiration",
+          "cue": "Et à l’expiration, tu peux revenir vers la flexion avant, sans tirer sur le dos.",
+          "fullCue": "Et à l’expiration, tu peux revenir vers la flexion avant, sans tirer sur le dos.",
+          "easyCue": "Tu peux incliner légèrement le buste, sans chercher à descendre davantage."
+        },
+        {
+          "poseId": "urdhva-hastasana",
+          "breath": "inspiration",
+          "cue": "En inspirant, tu peux revenir debout et ouvrir les bras vers le ciel.",
+          "fullCue": "En inspirant, tu peux revenir debout et ouvrir les bras vers le ciel.",
+          "easyCue": "Tu peux te redresser lentement, puis lever les bras à ta convenance."
+        },
+        {
+          "poseId": "tadasana",
+          "breath": "expiration",
+          "cue": "Et à l’expiration, tu peux laisser les bras redescendre et retrouver la montagne.",
+          "fullCue": "Et à l’expiration, tu peux laisser les bras redescendre et retrouver la montagne.",
+          "easyCue": "Tu peux retrouver tes deux appuis, les bras détendus et les genoux souples."
+        }
+      ]
+    },
+    {
+      "id": "hatha-sivananda-adapte",
+      "name": "Hatha classique · inspiration Sivananda",
+      "sanskrit": "Hatha",
+      "family": "Hatha",
+      "duration": 14,
+      "durationSeconds": 840,
+      "level": "Progressif",
+      "subtitle": "Repos, pince, cobra, enfant, torsion allongée et relaxation.",
+      "requiresMastery": true,
+      "timedCoaching": true,
+      "fullPrerequisites": [
+        "savasana",
+        "paschimottanasana",
+        "bhujangasana",
+        "balasana",
+        "supta-matsyendrasana"
+      ],
+      "easyPrerequisites": [
+        "savasana",
+        "paschimottanasana",
+        "bhujangasana",
+        "balasana",
+        "supta-matsyendrasana"
+      ],
+      "coverPose": "bhujangasana",
+      "source": "https://sivananda.org/teachings/12-basic-asanas/",
+      "note": "Adaptation SichoSana inspirée du hatha Sivananda, pas la série traditionnelle complète. Sans inversion.",
+      "poseIds": [
+        "savasana",
+        "paschimottanasana",
+        "bhujangasana",
+        "balasana",
         "supta-matsyendrasana",
         "savasana"
       ]
