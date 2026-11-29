@@ -21,3 +21,6 @@ Le commit de livraison contient 160 174 651 octets de fichiers, dont les anciens
 
 ## r2 — retour terrain
 Version installée v2.3.2-r1 confirmée. 101 JPEG RGB standard (58 originaux, 14 variantes, 29 nouveaux visuels) issus des sources validées, sans chargement différé ni traitement spécifique à Alexa, avec repli vers le même original et type MIME explicite. Fond transparent sans cadre gris, masque doux progressif si pris en charge ; texte enfant compact. Nouveau pack V8 : 27 phrases enfants réécrites avec amorce française, vérification des empreintes des 476 fichiers adultes/méditation inchangés. La synthèse multilingue ne permet pas de garantir l'accent par contrôle de hash ; audition réelle obligatoire. Contrôle fonctionnel Echo Show restant. Notifications et nettoyage après recette terrain.
+
+### Priorité qualité originale
+Décision utilisateur : conserver systématiquement les PNG adultes et WebP enfants/couvertures d'origine. Le JPEG RGB standard n'est utilisé qu'en cas d'erreur de chargement ou de décodage de l'original, sans discrimination par navigateur. Les deux formats restent disponibles hors ligne. Test navigateur de la priorité et du repli ajouté.

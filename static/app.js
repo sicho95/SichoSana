@@ -84,7 +84,7 @@ function salutationSection(){
 function compatibleImage(src,alt='',classes='',attributes=''){
  const match=src.match(/^\/media\/(original|variants|experience)\/([a-z0-9_-]+)\.(?:png|webp)$/);
  const standard=match?'/media/compat/'+match[1]+'/'+match[2]+'.jpg':src;
- return '<img class="'+escapeHTML(classes)+'" src="'+escapeHTML(standard)+'" alt="'+escapeHTML(alt)+'"'+(match?' data-fallback="'+escapeHTML(src)+'"':'')+' data-compatible-image="1" '+attributes+'>';
+ return '<img class="'+escapeHTML(classes)+'" src="'+escapeHTML(src)+'" alt="'+escapeHTML(alt)+'"'+(match?' data-fallback="'+escapeHTML(standard)+'"':'')+' data-compatible-image="1" '+attributes+'>';
 }
 function coverMarkup(id,kind='yoga'){
  return '<div class="routine-visual session-cover">'+compatibleImage('/media/experience/'+kind+'-'+id+'.webp')+'</div>';
