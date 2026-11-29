@@ -4,6 +4,9 @@ on:
     branches: [feature/v2.3.2-meditation-enrichment]
     paths-ignore: ['static/voice/vivienne-fr-v11/**', 'static/media/experience/**', 'static/data/experience-art.json', 'static/media/compat/**', 'static/data/compat-art.json']
   workflow_dispatch:
+concurrency:
+  group: sichosana-recette-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: write
   actions: read

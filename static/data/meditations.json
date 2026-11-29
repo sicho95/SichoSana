@@ -171,7 +171,8 @@
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "ancrage",
@@ -436,7 +437,8 @@
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "detente",
@@ -761,7 +763,8 @@
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "sommeil",
@@ -842,7 +845,7 @@
             "seconds": 48
           },
           {
-            "text": "Je te laisse maintenant avec ce moment tranquille. Bonne nuit.",
+            "text": "Tu peux rester au repos, en laissant ton souffle continuer naturellement, sans attendre quoi que ce soit.",
             "clip": "med_sommeil_35",
             "seconds": 48
           }
@@ -964,7 +967,7 @@
             "seconds": 30
           },
           {
-            "text": "Je te laisse maintenant avec ce moment tranquille. Bonne nuit.",
+            "text": "Tu peux rester au repos, en laissant ton souffle continuer naturellement, sans attendre quoi que ce soit.",
             "clip": "med_sommeil_35",
             "seconds": 30
           }
@@ -1146,12 +1149,13 @@
             "seconds": 20
           },
           {
-            "text": "Je te laisse maintenant avec ce moment tranquille. Bonne nuit.",
+            "text": "Tu peux rester au repos, en laissant ton souffle continuer naturellement, sans attendre quoi que ce soit.",
             "clip": "med_sommeil_35",
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "sleep"
     },
     {
       "id": "gratitude",
@@ -1386,7 +1390,8 @@
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "clarte",
@@ -1681,7 +1686,8 @@
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "pause-minute",
@@ -1791,7 +1797,8 @@
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "pression",
@@ -1996,7 +2003,8 @@
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "emotions",
@@ -2261,7 +2269,8 @@
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "confiance",
@@ -2526,7 +2535,8 @@
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "bienveillance",
@@ -2851,7 +2861,8 @@
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "lacher-prise",
@@ -3176,7 +3187,8 @@
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "recentrage",
@@ -3347,7 +3359,8 @@
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "reconcentration",
@@ -3518,7 +3531,8 @@
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "coucher",
@@ -3575,7 +3589,7 @@
             "seconds": 48
           },
           {
-            "text": "Je te laisse à présent te reposer. Bonne nuit.",
+            "text": "Tu peux rester au repos, en laissant ton souffle continuer naturellement, sans attendre quoi que ce soit.",
             "clip": "med_coucher_23",
             "seconds": 48
           }
@@ -3657,7 +3671,7 @@
             "seconds": 30
           },
           {
-            "text": "Je te laisse à présent te reposer. Bonne nuit.",
+            "text": "Tu peux rester au repos, en laissant ton souffle continuer naturellement, sans attendre quoi que ce soit.",
             "clip": "med_coucher_23",
             "seconds": 30
           }
@@ -3779,12 +3793,13 @@
             "seconds": 20
           },
           {
-            "text": "Je te laisse à présent te reposer. Bonne nuit.",
+            "text": "Tu peux rester au repos, en laissant ton souffle continuer naturellement, sans attendre quoi que ce soit.",
             "clip": "med_coucher_23",
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "sleep"
     },
     {
       "id": "habitude",
@@ -4020,7 +4035,8 @@
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "gratitude-profonde",
@@ -4226,7 +4242,8 @@
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "amour-de-soi",
@@ -4492,7 +4509,8 @@
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "corps-esprit",
@@ -4758,7 +4776,8 @@
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "balayage-corporel",
@@ -5149,7 +5168,8 @@
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "metta",
@@ -5475,7 +5495,8 @@
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "marche-meditative",
@@ -5741,7 +5762,8 @@
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "observer-pensees",
@@ -6007,7 +6029,8 @@
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "nidra",
@@ -6488,7 +6511,8 @@
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "refuge-interieur",
@@ -6754,7 +6778,8 @@
             "seconds": 20
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "reveil-energie",
@@ -6880,7 +6905,8 @@
             "seconds": 30
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "dynamisme",
@@ -7091,7 +7117,8 @@
             "seconds": 34
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "motivation",
@@ -7282,7 +7309,8 @@
             "seconds": 30
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "avant-sport",
@@ -7493,7 +7521,8 @@
             "seconds": 34
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "apres-effort",
@@ -7684,7 +7713,8 @@
             "seconds": 30
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "muscles-post-sport",
@@ -7980,7 +8010,8 @@
             "seconds": 35
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "recuperation-profonde",
@@ -8276,7 +8307,8 @@
             "seconds": 58
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "jacobson",
@@ -8572,7 +8604,8 @@
             "seconds": 47
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "schultz",
@@ -8868,7 +8901,8 @@
             "seconds": 47
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "douleur-apaisement",
@@ -9139,7 +9173,8 @@
             "seconds": 38
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "douleur-persistante",
@@ -9435,7 +9470,8 @@
             "seconds": 58
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "repos-profond",
@@ -9731,7 +9767,8 @@
             "seconds": 84
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "habitude-profonde",
@@ -10002,7 +10039,8 @@
             "seconds": 38
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "confiance-visualisation",
@@ -10253,7 +10291,8 @@
             "seconds": 33
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "evenement",
@@ -10464,7 +10503,8 @@
             "seconds": 34
           }
         ]
-      }
+      },
+      "closing": "awake"
     },
     {
       "id": "sommeil-long",
@@ -10541,7 +10581,7 @@
             "seconds": 281
           },
           {
-            "text": "Je te laisse à présent avec ce calme. Bonne nuit.",
+            "text": "Tu peux rester au repos, en laissant ton souffle continuer naturellement, sans attendre quoi que ce soit.",
             "clip": "med_sommeil-long_28",
             "seconds": 338
           }
@@ -10643,7 +10683,7 @@
             "seconds": 198
           },
           {
-            "text": "Je te laisse à présent avec ce calme. Bonne nuit.",
+            "text": "Tu peux rester au repos, en laissant ton souffle continuer naturellement, sans attendre quoi que ce soit.",
             "clip": "med_sommeil-long_28",
             "seconds": 222
           }
@@ -10790,12 +10830,13 @@
             "seconds": 143
           },
           {
-            "text": "Je te laisse à présent avec ce calme. Bonne nuit.",
+            "text": "Tu peux rester au repos, en laissant ton souffle continuer naturellement, sans attendre quoi que ce soit.",
             "clip": "med_sommeil-long_28",
             "seconds": 154
           }
         ]
-      }
+      },
+      "closing": "sleep"
     }
   ],
   "kids": {
@@ -11032,5 +11073,27 @@
         "repos-profond"
       ]
     }
-  ]
+  ],
+  "closings": {
+    "yoga": {
+      "text": "Ta séance est maintenant terminée. Tu peux bouger doucement les doigts et les pieds, puis, si tu es allongé, revenir sur le côté avant de te redresser à ton rythme. Merci de t’être offert ce moment. Tu peux être fier d’avoir pris soin de toi.",
+      "kind": "yoga"
+    },
+    "kids": {
+      "text": "Et voilà, notre petite séance de yoga est terminée ! Tu peux bouger tes doigts, ouvrir les yeux et te redresser tout doucement avec ton grand si tu en as besoin. Merci d’avoir joué avec moi. Tu peux te faire un petit sourire, et être fier de toi !",
+      "kind": "yoga"
+    },
+    "learning": {
+      "text": "Ton temps d’apprentissage est terminé. Tu peux relâcher la posture et retrouver une position confortable. Merci d’avoir pris ce temps pour toi. Chaque essai compte, et tu peux continuer à ton rythme.",
+      "kind": "yoga"
+    },
+    "awake": {
+      "text": "Cette méditation touche à sa fin. Tout doucement, tu peux retrouver les sons autour de toi, sentir tes appuis, puis bouger les doigts et les pieds. Lorsque tu en auras envie, tu pourras ouvrir les yeux et te redresser tranquillement. Merci de t’être accordé ce moment. Tu peux emporter avec toi ce qui t’a fait du bien.",
+      "kind": "meditation"
+    },
+    "sleep": {
+      "text": "Le guidage est maintenant terminé. Tu peux rester confortablement installé, les yeux fermés si tu le souhaites, et laisser le silence t’accompagner. Merci de t’être offert ce temps de repos. Tu n’as plus rien à faire pour cet instant. Bonne nuit.",
+      "kind": "meditation"
+    }
+  }
 }

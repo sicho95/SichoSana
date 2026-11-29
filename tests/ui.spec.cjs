@@ -33,6 +33,7 @@ test('iPhone: inscription non affichée après connexion, yoga et progression',a
  await expect(page.locator('[data-action="pause"]')).toContainText('Reprendre');
  await page.locator('[data-action="pause"]').click();
  await page.locator('[data-action="finish"]').click();
+ await page.locator('[data-action="close-completed"]').click();
  await page.locator('.bottom-nav [data-value="profile"]').click();
  await expect(page.locator('.history-list')).toContainText(expectedRoutine);
  await expect(page.getByRole('heading',{name:'Synchronisation NAS'})).toHaveCount(0);
@@ -203,6 +204,7 @@ test('salutations: noms corrects, déverrouillage après maîtrise déclarée, v
  await expect(page.locator('.session')).toContainText('Salutation au soleil A');
  await expect(page.locator('.session')).toContainText('Étape 1 sur 12');
  await page.locator('[data-action="finish"]').click();
+ await page.locator('[data-action="close-completed"]').click();
  await expect(moon).toContainText('1 / 8 postures'); // Montagne maîtrisée vaut aussi pour la Lune.
 });
 
@@ -381,6 +383,7 @@ test('v231: transitions contextualisées et apprentissage distinct',async({page}
  await page.locator('[data-action="next-step"]').click();
  await expect(page.locator('.practice-instructions h2')).toHaveText('Version douce');
  await page.locator('[data-action="finish"]').click();
+ await page.locator('[data-action="close-completed"]').click();
  await expect(page.locator('.pose-modal [data-action="toggle-mastery"]')).toBeVisible();
 });
 
@@ -569,4 +572,38 @@ test('v231: deux minutes de pratique après vingt secondes et quatre consignes e
  await page.locator('[data-action="cancel-session"]').click();
  await expect(page.locator('.salutation-card').filter({hasText:'Demi-salutation au soleil'})).toBeVisible();
  await expect(page.locator('.salutation-card').filter({hasText:'Hatha classique'})).toBeVisible();
+});
+
+test('v231: fin vocale persistante, relecture et clôture sans double enregistrement',async({page})=>{
+ await page.setViewportSize({width:390,height:844});
+ await page.addInitScript(()=>{const original=HTMLMediaElement.prototype.play;window.__closingPlays=[];HTMLMediaElement.prototype.play=function(){window.__closingAudio=this;window.__closingPlays.push(this.src);return original.call(this);};});
+ await signIn(page);
+ await page.locator('.hero [data-action="start-yoga"]').click();
+ await page.locator('[data-action="finish"]').click();
+ await expect(page.locator('.closing-session')).toBeVisible();
+ await expect(page.locator('.closing-content')).toContainText('Ta séance est maintenant terminée');
+ await expect.poll(()=>page.evaluate(()=>window.__closingPlays.at(-1))).toContain('/closing_yoga.mp3');
+ await page.evaluate(()=>window.__closingAudio.dispatchEvent(new Event('ended')));
+ await expect(page.locator('.closing-session')).toBeVisible();
+ await expect(page.locator('#audio-label')).toContainText('Guidage terminé');
+ await page.locator('[data-action="replay-voice"]').click();
+ await expect.poll(()=>page.evaluate(()=>window.__closingPlays.filter(x=>x.endsWith('/closing_yoga.mp3')).length)).toBe(2);
+ await page.locator('[data-action="close-completed"]').click();
+ await page.locator('.bottom-nav [data-value="profile"]').click();
+ await expect(page.locator('.history-list > div')).toHaveCount(1);
+});
+test('v231: fin de méditation sommeil sans réveil et clôture enfants',async({page})=>{
+ await page.setViewportSize({width:390,height:844});await signIn(page);
+ await page.locator('#bottomnav [data-value="meditate"]').click();
+ await page.locator('.meditation-card [data-action="start-med"][data-value="sommeil"]').click();
+ await page.locator('[data-action="finish"]').click();
+ await expect(page.locator('.closing-content')).toContainText('Bonne nuit');
+ await expect(page.locator('.closing-content')).not.toContainText('ouvrir les yeux');
+ await page.locator('[data-action="close-completed"]').click();
+ await page.locator('#bottomnav [data-value="yoga"]').click();
+ await page.locator('[data-action="yoga-tab"][data-value="enfants"]').click();
+ await page.locator('[data-action="start-kids"][data-value="petit-explorateur"]').click();
+ await page.locator('[data-action="finish"]').click();
+ await expect(page.locator('.closing-content')).toContainText('notre petite séance de yoga est terminée');
+ await page.locator('[data-action="close-completed"]').click();
 });

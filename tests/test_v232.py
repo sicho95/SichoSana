@@ -47,3 +47,13 @@ class ExperienceTests(unittest.TestCase):
             self.assertTrue(set(c['sessions'])<=set(sessions))
         for mode,rows in sessions['sommeil-long']['scripts'].items():
             self.assertGreater(rows[-1]['seconds'],rows[0]['seconds'])
+
+    def test_closings(self):
+        data=json.loads((ROOT/'static/data/meditations.json').read_text())
+        self.assertEqual(set(data['closings']),{'yoga','kids','learning','awake','sleep'})
+        for k,c in data['closings'].items():
+            self.assertIn('merci',c['text'].lower())
+            self.assertIn('termin',c['text'].lower() if k!='awake' else c['text'].lower().replace('fin','terminée'))
+        for m in data['sessions']:
+            self.assertEqual(m['closing'],'sleep' if m['id'] in ('sommeil','coucher','sommeil-long') else 'awake')
+        self.assertNotIn('ouvrir les yeux',data['closings']['sleep']['text'])

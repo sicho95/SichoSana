@@ -38,6 +38,10 @@ def verify():
         elif key.startswith('coach_'):
             assert item['durationSeconds']<29,key
     catalog=load(data/'meditations.json')
+    assert set(catalog['closings'])=={'yoga','kids','learning','awake','sleep'}
+    for key in catalog['closings']:
+        assert 0 < m['files']['closing_'+key]['durationSeconds'] < 75,key
+    assert all(s['closing'] in ('awake','sleep') for s in catalog['sessions'])
     for s in catalog['sessions']:
         for level,items in s['scripts'].items():
             assert sum(i['seconds'] for i in items)==s['minutes']*60,(s['id'],level)

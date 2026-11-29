@@ -385,8 +385,13 @@ function previewMarkup(s,i){
  const remaining=stepBoundary(s,i)-s.elapsed;
  return '<div id="next-pose-preview" class="next-pose-preview" '+(remaining>8?'hidden':'')+'><span>À suivre dans <span id="next-pose-seconds">'+Math.max(0,Math.ceil(remaining))+'</span> s</span><strong>'+escapeHTML(next.title)+'</strong>'+(next.imageId?'<div class="next-pose-thumb">'+posePicture(next.imageId,'preview-photo',next.imageVariant||'full')+'</div>':'')+'</div>';
 }
+function closingPage(s){
+ const c=s.closing,sleep=c.key==='sleep';
+ return '<div class="session immersive closing-session"><header class="practice-heading"><div class="eyebrow">'+(c.automatic?'Séance terminée':'Fin de la pratique')+'</div><h1>'+escapeHTML(s.name)+'</h1><span class="pill">'+(c.done?'Merci pour ce moment':'Retour en douceur')+'</span></header><div class="closing-content"><div class="closing-symbol" aria-hidden="true">'+logo+'</div><h2>'+ (sleep?'Bonne nuit':'Un instant pour toi')+'</h2><p>'+escapeHTML(c.text)+'</p><p id="audio-label" class="muted" role="status">'+escapeHTML(voiceStatus||'Consigne de fin')+'</p><div class="progress-track" aria-label="Séance terminée"><span style="width:100%"></span></div><div class="closing-actions"><button class="secondary" data-action="replay-voice">Réécouter la fin</button><button class="primary" data-action="close-completed">'+(sleep?'Fermer':'Revenir au menu')+'</button></div><p class="muted">'+(sleep?'Tu peux laisser ton écran s’éteindre et rester au repos.':'Tu peux prendre tout le temps dont tu as besoin avant de te relever.')+'</p></div></div>';
+}
 function sessionPage(){
  if(!session)return home();
+ if(session.closing)return closingPage(session);
  const i=stepIndex(session),step=session.steps[i],remaining=session.duration-session.elapsed,progress=session.type==='kids'?100*i/session.steps.length:Math.min(100,100*session.elapsed/session.duration);
  const target=step.phase==='preparation';
  const phase=stepPhase(session,i),transition=phase==='transition'?transitionFor(session,i):null,phaseText=session.timedCoaching?(phase==='transition'||phase==='adaptation'?transitionFor(session,i).text:coachedCue(session,i).text):transition?transition.text:((i>0||session.variantSetup?.index===i)&&phase==='hold'&&session.type==='yoga'&&step.holdText?step.holdText:session.type==='kids'&&phase==='hold'?step.holdText:step.text);
@@ -501,7 +506,7 @@ function startSession(type,id){
  }else{
   const med=meditations.sessions.find(x=>x.id===id);if(!med)return;name=med.name;duration=med.minutes*60;
   const script=med.scripts[profile().meditationStyle]||med.scripts.equilibree;
-  steps=script.map((x,i)=>({title:i===0?'S’installer':i===script.length-1?(med.id==='sommeil'?'Se reposer':'Revenir'):'Prendre le temps',text:x.text,weight:x.seconds,clip:x.clip}));
+  steps=script.map((x,i)=>({title:i===0?'S’installer':i===script.length-1?(med.closing==='sleep'?'Se reposer':'Revenir'):'Prendre le temps',text:x.text,weight:x.seconds,clip:x.clip}));
  }
  if(!steps.length)return notice('Cette séance n’a pas de contenu.');
  session={id,type,name,duration,elapsed:0,running:true,last:Date.now(),...(type==='kids'?{kidIndex:0,kidElapsed:0}:{}),steps,spoken:-1,spokenClip:null,phase:null,timedCoaching:type==='yoga'&&Boolean(findRoutine(id)?.durationSeconds),family:type==='yoga'?findRoutine(id)?.family:''};
@@ -535,7 +540,9 @@ function playReadyClip(clip,pack){
  if(audio)audio.pause();
  const url='/voice/'+encodeURIComponent(pack.packId)+'/'+encodeURIComponent(record.src);
  if(!audio)audio=new Audio();
-  audio.src=url;
+ audio.onended=()=>{if(playId===voicePlayId&&session?.closing&&session.closing.clip===clip)completeClosing(true);};
+ audio.onerror=()=>{if(playId===voicePlayId&&session?.closing&&session.closing.clip===clip)completeClosing(false);};
+ audio.src=url;
  audio.preload='auto';
  audio.volume=.94;
  audio.playbackRate=1;
@@ -556,6 +563,7 @@ function playReadyClip(clip,pack){
    ?'La lecture du MP3 a échoué (ressource ou cache). Réessaie « Écouter la consigne ».'
    :'Audio inaccessible : vérifie le réseau, puis relance la consigne.';
   if($('#audio-label'))$('#audio-label').textContent=voiceStatus;
+  if(session?.closing&&session.closing.clip===clip)completeClosing(false);
  });
 }
 function playVoice(clip){
@@ -567,12 +575,13 @@ function playVoice(clip){
  catch(err){
   voiceStatus='Impossible de lancer la voix. Appuie sur « Écouter la consigne ».';
   if($('#audio-label'))$('#audio-label').textContent=voiceStatus;
+  if(session?.closing&&session.closing.clip===clip)completeClosing(false);
  }
  // Le contrôle du manifeste se fait en parallèle, et ne retarde jamais play().
  if(!manifest)voiceManifest().catch(()=>{});
 }
 function announceStep(){
- if(!session)return;
+ if(!session||session.closing)return;
  const index=stepIndex(session),phase=stepPhase(session,index),clip=activeClip(session,index);
  if(index===session.spoken&&phase===session.phase)return;
  const replay=index!==session.spoken||session.spokenClip!==clip;
@@ -590,7 +599,7 @@ function advanceKids(next){
  if(session.running)announceStep();else{stopAudio();$('#main').innerHTML=sessionPage();}
 }
 function tick(){
- if(!session)return;
+ if(!session||session.closing)return;
  const now=Date.now();if(session.running){const delta=Math.max(0,(now-session.last)/1000);session.elapsed+=delta;if(session.type==='kids')session.kidElapsed+=delta;}
  session.last=now;
  if(session.type==='kids'){
@@ -616,13 +625,43 @@ function stepBoundary(s,idx){
  const total=s.steps.reduce((n,x)=>n+x.weight,0)||1;
  return s.duration*s.steps.slice(0,idx+1).reduce((n,x)=>n+x.weight,0)/total;
 }
-async function finishSession(automatic=false){
- if(!session)return;
+function completeClosing(success){
+ if(!session?.closing)return;
+ session.closing.done=true;session.running=false;releaseAwake();
+ voiceStatus=success?'Guidage terminé.': 'La voix de fin est indisponible. Tu peux lire ou réécouter la consigne.';
+ render();
+}
+function replayClosing(){
+ if(!session?.closing)return;
+ session.closing.done=false;session.running=true;keepAwake();playVoice(session.closing.clip);
+}
+function closeCompleted(){
+ if(!session?.closing)return;
  const s=session;session=null;clearInterval(timer);timer=null;stopAudio();releaseAwake();
- if(s.type==='learning'){profile().learningPoseStatus||={};profile().learningPoseStatus[s.id]={at:Date.now()};touch();render();poseModal(s.id);notice('Apprentissage terminé. Déclare ta maîtrise uniquement si tu te sens prêt.');return;}
- const p=profile(),elapsed=s.type==='kids'?s.elapsed:automatic?s.duration:s.elapsed;
- p.history.push({id:uid(),type:s.type,ref:s.id,name:s.name,date:todayKey(),duration:Math.max(1,Math.round(elapsed/60)),completed:s.type==='kids'?automatic:automatic||elapsed>=s.duration*.85,...(s.type==='yoga'?{poseVariants:s.steps.filter((step,i)=>i<=stepIndex(s)).map(step=>({poseId:step.poseId,variant:step.variant}))}:{}),at:Date.now()});
- touch();render();notice('Séance enregistrée. Merci pour ce moment.');openPushRoute();
+ render();
+ if(s.type==='learning'){poseModal(s.id);notice('Apprentissage terminé. Déclare ta maîtrise uniquement si tu te sens prêt.');}
+ else notice('Séance enregistrée. Merci pour ce moment.');
+ openPushRoute();
+}
+async function finishSession(automatic=false){
+ if(!session||session.closing)return;
+ const s=session;
+ clearInterval(timer);timer=null;stopAudio();
+ const key=s.type==='meditate'?(meditations.sessions.find(m=>m.id===s.id)?.closing||'awake'):s.type;
+ const c=meditations.closings?.[key];
+ if(!c){abortSession();return;}
+ if(s.type==='learning'){profile().learningPoseStatus||={};profile().learningPoseStatus[s.id]={at:Date.now()};}
+ else{
+  const p=profile(),elapsed=s.type==='kids'?s.elapsed:automatic?s.duration:s.elapsed;
+  p.history.push({id:uid(),type:s.type,ref:s.id,name:s.name,date:todayKey(),duration:Math.max(1,Math.round(elapsed/60)),completed:s.type==='kids'?automatic:automatic||elapsed>=s.duration*.85,...(s.type==='yoga'?{poseVariants:s.steps.filter((step,i)=>i<=stepIndex(s)).map(step=>({poseId:step.poseId,variant:step.variant}))}:{}),at:Date.now()});
+ }
+ s.closing={key,text:c.text,clip:'closing_'+key,automatic,done:false};
+ s.running=true;voiceStatus='Lecture de la consigne de fin…';
+ touch();render();keepAwake();playVoice(s.closing.clip);
+ // Si le navigateur suspend le démarrage sans signaler d'erreur, conserver la fin lisible.
+ // Ne jamais interrompre un audio qui est réellement en train de jouer.
+ const current=s;
+ setTimeout(()=>{if(session===current&&session.closing&&!session.closing.done&&(!audio||audio.paused)&&!audio?.ended)completeClosing(false);},15000);
 }
 function abortSession(){session=null;clearInterval(timer);timer=null;stopAudio();releaseAwake();render();openPushRoute();}
 function mergedProfiles(local,remote){
@@ -816,6 +855,7 @@ async function handle(action,value){
  if(action==='pause'){if(session){session.running=!session.running;session.last=Date.now();if(!session.running){stopAudio();releaseAwake();}else{session.spoken=-1;keepAwake();}render();if(session.running)announceStep();}return;}
  if(action==='previous-step'||action==='next-step'){if(session){const idx=stepIndex(session),next=action==='previous-step'?Math.max(0,idx-1):idx+1;if(session.type==='kids')return advanceKids(next);if(next>=session.steps.length)return finishSession(false);session.variantSetup=null;session.elapsed=next===0?0:stepBoundary(session,next-1)+0.001;session.last=Date.now();session.spoken=-1;if(session.running)announceStep();else{stopAudio();$('#main').innerHTML=sessionPage();}}return;}
  if(action==='finish')return finishSession(false);
+ if(action==='close-completed')return closeCompleted();
  if(action==='cancel-session')return abortSession();
  if(action==='add-profile'){const name=prompt('Nom du nouveau profil :');if(name&&name.trim()){const p=defaultProfile();p.name=name.trim().slice(0,50);state.profiles.push(p);state.activeProfileId=p.id;save();render();}return;}
  if(action==='select-profile'){state.activeProfileId=value;save(false);render();return;}
@@ -825,7 +865,7 @@ async function handle(action,value){
  if(action==='cache-voice')return cacheVoicePack();
  if(action==='refresh-astro')return refreshAstrology();
  if(action==='astro-period'){astroPeriod=value;astrologyLive=null;render();refreshAstrology();return;}
- if(action==='replay-voice'){if(session)return playVoice(activeClip(session));return;}
+ if(action==='replay-voice'){if(session?.closing)return replayClosing();if(session)return playVoice(activeClip(session));return;}
  if(action==='notifications')return notifications();
  if(action==='push-off')return disablePush();
  if(action==='push-test'){const r=await Accounts.api('push/test',{method:'POST',body:JSON.stringify({deviceId:pushDevice()})});return notice(r.sent?'Notification de test envoyée au service push.':'Envoi de test échoué. Vérifie les autorisations.');}

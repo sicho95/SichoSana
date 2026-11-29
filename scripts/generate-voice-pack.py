@@ -60,6 +60,8 @@ def clips(catalog, yoga, guidance, salutations, transitions):
     for route,text in kids.get("routes",{}).items():
         start,end=route.split(">")
         found.append(("kid_transition_"+start+"_"+end,"Et maintenant, "+kid_openings[end][0].lower()+kid_openings[end][1:]+text,"yoga"))
+    for key,closing in catalog.get('closings',{}).items():
+        found.append(('closing_'+key,closing['text'],closing['kind']))
     # Même identité Vivienne pour les consignes de yoga et les méditations.
     for pose in yoga.get("poses", []):
         text = (spoken_title(pose) + pose.get("instructions", "") + " " + pose.get("prudence", "")).strip()
