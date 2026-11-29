@@ -118,7 +118,7 @@ base='http://127.0.0.1:8080'; root=pathlib.Path('/app/static')
 def read(path):
     with urllib.request.urlopen(base+path,timeout=6) as r:return r.read()
 health=json.loads(read('/api/health'))
-assert health.get('version')=='2.3.2' and health.get('build')=='20261129-r6',health
+assert health.get('version')=='2.3.2' and health.get('build')=='20261129-r7',health
 art=json.loads(read('/api/v1/media/original-status'))
 assert art.get('ready') and art.get('installed')==58 and art.get('expected')==58 and art.get('references')==73 and art.get('shared')==15,art
 variants=json.loads(read('/data/variant-art.json'))['files']

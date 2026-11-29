@@ -662,3 +662,8 @@ html,body,button,a,input,select,textarea{touch-action:pan-x pan-y}
 
 /* Clôture immersive : le texte reste disponible, même sans audio. */
 .closing-session .closing-content{max-width:620px;width:100%;margin:auto;text-align:center;padding:clamp(16px,4vw,36px);display:flex;flex-direction:column;gap:14px;align-items:center}.closing-session .closing-symbol{width:80px;height:80px;margin:0 auto}.closing-symbol svg{width:100%;height:100%}.closing-content h2,.closing-content p{margin:0}.closing-content p{line-height:1.55}.closing-content .progress-track{width:100%}.closing-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}.closing-session{overflow-y:auto}
+
+/* Repos : écran noir après la dernière consigne, sans empêcher la veille du système. */
+.sleep-blackout{position:fixed;inset:0;z-index:2147483647;width:100%;height:100%;height:100dvh;background:#000!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;cursor:default;animation:sleep-blackout-in 2s ease-out both;touch-action:manipulation}
+@keyframes sleep-blackout-in{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.sleep-blackout{animation:none}}

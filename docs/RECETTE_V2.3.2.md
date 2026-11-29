@@ -41,3 +41,6 @@ Six séances adultes : 20 s d’installation puis 120 s de pratique, consignes a
 
 ### Clôture vocale
 5 clips dédiés (yoga adulte, enfants, apprentissage, méditation avec retour, sommeil sans réveil). Fin automatique et manuelle : l'historique est enregistré une seule fois, le lecteur unique joue la fin, aucun retour automatique qui couperait la voix ; écran de fin lisible avec relecture et retour volontaire. Le verrou écran est libéré à la fin audio ou en cas d'échec. Pas d'ajout au temps de pratique. Merci à soi-même, retour progressif, positif et sans injonction. Le sommeil peut se poursuivre sans interaction. Recette réelle de la voix à confirmer.
+
+## r7 — repos et endormissement de jour comme de nuit
+Clôture neutre, sans « bonne nuit », avec Vivienne et fondu de volume intégré au MP3. Yoga Nidra et repos profond rejoignent les trois méditations sommeil ; pas de réveil guidé. Après clôture audio automatique réussie, écran noir progressif et libération du Wake Lock ; un toucher restaure les contrôles. Fin manuelle et erreur audio conservent les commandes accessibles. La mise en veille physique dépend du système et du réglage de verrouillage automatique ; aucun déploiement sans recette, ni prétention de pouvoir forcer le verrouillage iOS.

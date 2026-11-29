@@ -137,6 +137,12 @@ async def main():
                         previous.get(key, {}).get("rate") != (RATE_MEDITATION if kind == "meditation" else RATE_YOGA)):
                         tmp = target.with_suffix(".tmp.mp3")
                         await Communicate(text=text, voice=VOICE, rate=RATE_MEDITATION if kind == 'meditation' else RATE_YOGA, pitch=PITCH, volume=VOLUME).save(str(tmp))
+                        if key == 'closing_sleep':
+                            # Fondu doux, sans couper les derniers mots, encodé dans le MP3 (y compris iOS).
+                            duration = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',str(tmp)],text=True).strip())
+                            faded = target.with_suffix('.fade.mp3')
+                            subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i',str(tmp),'-af',f"volume=0.95-0.30*min(t/{duration:.3f}\\,1):eval=frame",'-codec:a','libmp3lame','-q:a','3',str(faded)],check=True)
+                            faded.replace(tmp)
                         tmp.replace(target)
                     if target.stat().st_size < 2000:
                         raise ValueError("Fichier audio vide : " + key)

@@ -597,7 +597,7 @@ test('v231: fin de méditation sommeil sans réveil et clôture enfants',async({
  await page.locator('#bottomnav [data-value="meditate"]').click();
  await page.locator('.meditation-card [data-action="start-med"][data-value="sommeil"]').click();
  await page.locator('[data-action="finish"]').click();
- await expect(page.locator('.closing-content')).toContainText('Bonne nuit');
+ await expect(page.locator('.closing-content')).toContainText('Repose-toi bien');
  await expect(page.locator('.closing-content')).not.toContainText('ouvrir les yeux');
  await page.locator('[data-action="close-completed"]').click();
  await page.locator('#bottomnav [data-value="yoga"]').click();
@@ -605,5 +605,23 @@ test('v231: fin de méditation sommeil sans réveil et clôture enfants',async({
  await page.locator('[data-action="start-kids"][data-value="petit-explorateur"]').click();
  await page.locator('[data-action="finish"]').click();
  await expect(page.locator('.closing-content')).toContainText('notre petite séance de yoga est terminée');
+ await page.locator('[data-action="close-completed"]').click();
+});
+
+
+test('r7: fin automatique sommeil, écran noir et retour volontaire',async({page})=>{
+ await page.setViewportSize({width:390,height:844});
+ await page.addInitScript(()=>{window.__sleepAudio=null;window.__released=0;Object.defineProperty(navigator,'wakeLock',{configurable:true,value:{request:async()=>({release:async()=>{window.__released++;},addEventListener:()=>{}})}});HTMLMediaElement.prototype.play=function(){window.__sleepAudio=this;return Promise.resolve();};});
+ await signIn(page);
+ await page.locator('#bottomnav [data-value="meditate"]').click();
+ await page.clock.install();
+ await page.locator('[data-action="start-med"][data-value="sommeil"]').click();
+ await page.clock.fastForward(40*60*1000);
+ await expect(page.locator('.closing-content')).toContainText('Repose-toi bien');
+ await page.evaluate(()=>window.__sleepAudio.dispatchEvent(new Event('ended')));
+ await expect(page.locator('.sleep-blackout')).toBeVisible();
+ await expect.poll(()=>page.evaluate(()=>window.__released)).toBeGreaterThan(0);
+ await page.locator('.sleep-blackout').click();
+ await expect(page.locator('.closing-content')).toContainText('Repose-toi bien');
  await page.locator('[data-action="close-completed"]').click();
 });

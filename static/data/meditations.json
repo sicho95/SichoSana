@@ -775,7 +775,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bonsoir. Tu peux t’accorder ce moment pour te reposer, sans chercher à t’endormir à tout prix.",
+            "text": "Bienvenue. Tu peux t’accorder ce moment pour te reposer, sans chercher à t’endormir à tout prix.",
             "clip": "med_sommeil_00",
             "seconds": 48
           },
@@ -852,7 +852,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bonsoir. Tu peux t’accorder ce moment pour te reposer, sans chercher à t’endormir à tout prix.",
+            "text": "Bienvenue. Tu peux t’accorder ce moment pour te reposer, sans chercher à t’endormir à tout prix.",
             "clip": "med_sommeil_00",
             "seconds": 30
           },
@@ -974,7 +974,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bonsoir. Tu peux t’accorder ce moment pour te reposer, sans chercher à t’endormir à tout prix.",
+            "text": "Bienvenue. Tu peux t’accorder ce moment pour te reposer, sans chercher à t’endormir à tout prix.",
             "clip": "med_sommeil_00",
             "seconds": 20
           },
@@ -6127,7 +6127,7 @@
             "seconds": 50
           },
           {
-            "text": "Et si tu pratiques avant de dormir, tu peux rester au repos, sans te presser.",
+            "text": "Que tu souhaites te reposer ou dormir, tu peux prolonger ce moment sans te presser.",
             "clip": "med_nidra_44",
             "seconds": 50
           }
@@ -6274,12 +6274,12 @@
             "seconds": 30
           },
           {
-            "text": "À présent, tu peux remarquer la température de l’air et les sons autour de toi.",
+            "text": "Tu peux simplement rester attentif à ce qui t’apaise, ou laisser ton attention s’éloigner.",
             "clip": "med_nidra_42",
             "seconds": 30
           },
           {
-            "text": "Et si tu pratiques avant de dormir, tu peux rester au repos, sans te presser.",
+            "text": "Que tu souhaites te reposer ou dormir, tu peux prolonger ce moment sans te presser.",
             "clip": "med_nidra_44",
             "seconds": 30
           }
@@ -6496,23 +6496,23 @@
             "seconds": 20
           },
           {
-            "text": "À présent, tu peux remarquer la température de l’air et les sons autour de toi.",
+            "text": "Tu peux simplement rester attentif à ce qui t’apaise, ou laisser ton attention s’éloigner.",
             "clip": "med_nidra_42",
             "seconds": 20
           },
           {
-            "text": "Si tu souhaites terminer, tu peux bouger tranquillement les doigts et les pieds.",
+            "text": "Tu n’as plus besoin de suivre mes paroles, tu peux rester immobile ou changer de position.",
             "clip": "med_nidra_43",
             "seconds": 20
           },
           {
-            "text": "Et si tu pratiques avant de dormir, tu peux rester au repos, sans te presser.",
+            "text": "Que tu souhaites te reposer ou dormir, tu peux prolonger ce moment sans te presser.",
             "clip": "med_nidra_44",
             "seconds": 20
           }
         ]
       },
-      "closing": "awake"
+      "closing": "sleep"
     },
     {
       "id": "refuge-interieur",
@@ -9475,10 +9475,10 @@
     },
     {
       "id": "repos-profond",
-      "name": "Repos profond sans sommeil",
+      "name": "Repos profond et récupération",
       "minutes": 25,
       "category": "Relaxation profonde",
-      "description": "Relaxation passive inspirée du Yoga Nidra et du repos guidé.",
+      "description": "Relaxation passive inspirée du Yoga Nidra, à prolonger au repos ou dans le sommeil.",
       "coverTheme": "sommeil",
       "guideIntervals": {
         "discrete": 198,
@@ -9533,12 +9533,12 @@
             "seconds": 163
           },
           {
-            "text": "Tu peux bouger les doigts et les pieds, puis ouvrir les yeux à ton rythme.",
+            "text": "Tes mains et tes pieds peuvent rester confortablement au repos.",
             "clip": "med_repos-profond_23",
             "seconds": 179
           },
           {
-            "text": "Quand tu seras prêt, tu pourras reprendre ton activité, ou prolonger ce repos.",
+            "text": "Tu peux prolonger ce repos, et laisser venir le sommeil s’il se présente.",
             "clip": "med_repos-profond_25",
             "seconds": 198
           }
@@ -9620,17 +9620,17 @@
             "seconds": 103
           },
           {
-            "text": "À présent… je t’invite doucement à retrouver les sons autour de toi, si tu souhaites terminer.",
+            "text": "À présent… tu peux laisser le silence prendre doucement sa place.",
             "clip": "med_repos-profond_22",
             "seconds": 108
           },
           {
-            "text": "Prends le temps de revenir à une position assise avant de te lever.",
+            "text": "Tu n’as rien à faire, ni à changer, tant que tu es bien installé.",
             "clip": "med_repos-profond_24",
             "seconds": 115
           },
           {
-            "text": "Quand tu seras prêt, tu pourras reprendre ton activité, ou prolonger ce repos.",
+            "text": "Tu peux prolonger ce repos, et laisser venir le sommeil s’il se présente.",
             "clip": "med_repos-profond_25",
             "seconds": 121
           }
@@ -9747,28 +9747,28 @@
             "seconds": 72
           },
           {
-            "text": "À présent… je t’invite doucement à retrouver les sons autour de toi, si tu souhaites terminer.",
+            "text": "À présent… tu peux laisser le silence prendre doucement sa place.",
             "clip": "med_repos-profond_22",
             "seconds": 75
           },
           {
-            "text": "Tu peux bouger les doigts et les pieds, puis ouvrir les yeux à ton rythme.",
+            "text": "Tes mains et tes pieds peuvent rester confortablement au repos.",
             "clip": "med_repos-profond_23",
             "seconds": 78
           },
           {
-            "text": "Prends le temps de revenir à une position assise avant de te lever.",
+            "text": "Tu n’as rien à faire, ni à changer, tant que tu es bien installé.",
             "clip": "med_repos-profond_24",
             "seconds": 81
           },
           {
-            "text": "Quand tu seras prêt, tu pourras reprendre ton activité, ou prolonger ce repos.",
+            "text": "Tu peux prolonger ce repos, et laisser venir le sommeil s’il se présente.",
             "clip": "med_repos-profond_25",
             "seconds": 84
           }
         ]
       },
-      "closing": "awake"
+      "closing": "sleep"
     },
     {
       "id": "habitude-profonde",
@@ -10521,7 +10521,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bonsoir. Tu peux t’installer pour la nuit, sans attendre que le sommeil arrive tout de suite.",
+            "text": "Bienvenue. Tu peux t’installer pour ce moment de repos, sans attendre que le sommeil arrive tout de suite.",
             "clip": "med_sommeil-long_00",
             "seconds": 96
           },
@@ -10588,7 +10588,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bonsoir. Tu peux t’installer pour la nuit, sans attendre que le sommeil arrive tout de suite.",
+            "text": "Bienvenue. Tu peux t’installer pour ce moment de repos, sans attendre que le sommeil arrive tout de suite.",
             "clip": "med_sommeil-long_00",
             "seconds": 63
           },
@@ -10690,7 +10690,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bonsoir. Tu peux t’installer pour la nuit, sans attendre que le sommeil arrive tout de suite.",
+            "text": "Bienvenue. Tu peux t’installer pour ce moment de repos, sans attendre que le sommeil arrive tout de suite.",
             "clip": "med_sommeil-long_00",
             "seconds": 43
           },
@@ -11092,7 +11092,7 @@
       "kind": "meditation"
     },
     "sleep": {
-      "text": "Le guidage est maintenant terminé. Tu peux rester confortablement installé, les yeux fermés si tu le souhaites, et laisser le silence t’accompagner. Merci de t’être offert ce temps de repos. Tu n’as plus rien à faire pour cet instant. Bonne nuit.",
+      "text": "Le guidage est maintenant terminé… Tu peux rester confortablement installé, les yeux fermés si tu le souhaites, et laisser le silence t’accompagner. Merci de t’être offert ce temps de repos. Tu n’as plus rien à faire pour cet instant… Si le sommeil vient, tu peux dormir paisiblement. Repose-toi bien…",
       "kind": "meditation"
     }
   }

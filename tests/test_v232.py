@@ -55,5 +55,8 @@ class ExperienceTests(unittest.TestCase):
             self.assertIn('merci',c['text'].lower())
             self.assertIn('termin',c['text'].lower() if k!='awake' else c['text'].lower().replace('fin','terminée'))
         for m in data['sessions']:
-            self.assertEqual(m['closing'],'sleep' if m['id'] in ('sommeil','coucher','sommeil-long') else 'awake')
+            self.assertEqual(m['closing'],'sleep' if m['id'] in ('sommeil','coucher','sommeil-long','nidra','repos-profond') else 'awake')
         self.assertNotIn('ouvrir les yeux',data['closings']['sleep']['text'])
+
+        self.assertNotIn('bonne nuit',data['closings']['sleep']['text'].lower())
+        self.assertIn('repose-toi bien',data['closings']['sleep']['text'].lower())

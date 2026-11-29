@@ -3,7 +3,7 @@
 'use strict';
 import * as Accounts from './auth.js';
 const $ = (s) => document.querySelector(s);
-const APP_VERSION='2.3.2', UI_BUILD='20261129-r6';
+const APP_VERSION='2.3.2', UI_BUILD='20261129-r7';
 let serverVersion=null, serverBuild=null, versionChecked=false;
 function versionPanel(){return '<section class="card version-panel"><h2>À propos de SichoSana</h2><p id="ui-version">Application : '+APP_VERSION+' · '+UI_BUILD+'</p><p id="server-version">Serveur : '+escapeHTML((serverVersion?(serverVersion+(serverBuild?' · '+serverBuild:'')):(versionChecked?'indisponible':'vérification…')))+'</p>'+(serverVersion&&(serverVersion!==APP_VERSION||(serverBuild&&serverBuild!==UI_BUILD))?'<p class="attention">Versions différentes. Actualise l’application avant de poursuivre.</p>':'')+'<button class="secondary" data-action="check-version">Vérifier la version</button></section>';}
 async function checkVersion(){try{const r=await fetch('/api/health',{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();serverVersion=typeof d.version==='string'?d.version:null;serverBuild=typeof d.build==='string'?d.build:null;}catch(_){serverVersion=null;}versionChecked=true;if(!session&&(page==='profile'||page==='admin')&&Accounts.loggedIn()&&!Accounts.mustChangePassword())render();}
@@ -387,7 +387,8 @@ function previewMarkup(s,i){
 }
 function closingPage(s){
  const c=s.closing,sleep=c.key==='sleep';
- return '<div class="session immersive closing-session"><header class="practice-heading"><div class="eyebrow">'+(c.automatic?'Séance terminée':'Fin de la pratique')+'</div><h1>'+escapeHTML(s.name)+'</h1><span class="pill">'+(c.done?'Merci pour ce moment':'Retour en douceur')+'</span></header><div class="closing-content"><div class="closing-symbol" aria-hidden="true">'+logo+'</div><h2>'+ (sleep?'Bonne nuit':'Un instant pour toi')+'</h2><p>'+escapeHTML(c.text)+'</p><p id="audio-label" class="muted" role="status">'+escapeHTML(voiceStatus||'Consigne de fin')+'</p><div class="progress-track" aria-label="Séance terminée"><span style="width:100%"></span></div><div class="closing-actions"><button class="secondary" data-action="replay-voice">Réécouter la fin</button><button class="primary" data-action="close-completed">'+(sleep?'Fermer':'Revenir au menu')+'</button></div><p class="muted">'+(sleep?'Tu peux laisser ton écran s’éteindre et rester au repos.':'Tu peux prendre tout le temps dont tu as besoin avant de te relever.')+'</p></div></div>';
+ if(sleep&&c.automatic&&c.done&&c.success&&!c.revealed)return '<button class="sleep-blackout" data-action="reveal-sleep-end" aria-label="Afficher la fin de séance"></button>';
+ return '<div class="session immersive closing-session"><header class="practice-heading"><div class="eyebrow">'+(c.automatic?'Séance terminée':'Fin de la pratique')+'</div><h1>'+escapeHTML(s.name)+'</h1><span class="pill">'+(c.done?'Merci pour ce moment':'Retour en douceur')+'</span></header><div class="closing-content"><div class="closing-symbol" aria-hidden="true">'+logo+'</div><h2>'+ (sleep?'Repose-toi bien':'Un instant pour toi')+'</h2><p>'+escapeHTML(c.text)+'</p><p id="audio-label" class="muted" role="status">'+escapeHTML(voiceStatus||'Consigne de fin')+'</p><div class="progress-track" aria-label="Séance terminée"><span style="width:100%"></span></div><div class="closing-actions"><button class="secondary" data-action="replay-voice">Réécouter la fin</button><button class="primary" data-action="close-completed">'+(sleep?'Fermer':'Revenir au menu')+'</button></div><p class="muted">'+(sleep?'Tu peux laisser ton écran s’éteindre et rester au repos.':'Tu peux prendre tout le temps dont tu as besoin avant de te relever.')+'</p></div></div>';
 }
 function sessionPage(){
  if(!session)return home();
@@ -515,7 +516,7 @@ function startSession(type,id){
  announceStep();clearInterval(timer);timer=setInterval(tick,300);
 }
 let voicePlayId=0, wakeLock=null;
-async function keepAwake(){if(!session?.running||document.hidden||!navigator.wakeLock||wakeLock)return;try{const lock=await navigator.wakeLock.request('screen');if(!session?.running){await lock.release();return;}wakeLock=lock;lock.addEventListener('release',()=>{if(wakeLock===lock)wakeLock=null;});}catch(_){}}
+async function keepAwake(){if(!session?.running||document.hidden||!navigator.wakeLock||wakeLock)return;const current=session;try{const lock=await navigator.wakeLock.request('screen');if(session!==current||!session?.running||wakeLock){await lock.release();return;}wakeLock=lock;lock.addEventListener('release',()=>{if(wakeLock===lock)wakeLock=null;});}catch(_){}}
 function releaseAwake(){const lock=wakeLock;wakeLock=null;if(lock)lock.release().catch(()=>{});}
 function stopAudio(){
  ++voicePlayId;
@@ -627,13 +628,13 @@ function stepBoundary(s,idx){
 }
 function completeClosing(success){
  if(!session?.closing)return;
- session.closing.done=true;session.running=false;releaseAwake();
+ session.closing.done=true;session.closing.success=success;session.running=false;releaseAwake();
  voiceStatus=success?'Guidage terminé.': 'La voix de fin est indisponible. Tu peux lire ou réécouter la consigne.';
  render();
 }
 function replayClosing(){
  if(!session?.closing)return;
- session.closing.done=false;session.running=true;keepAwake();playVoice(session.closing.clip);
+ session.closing.done=false;session.closing.revealed=true;session.running=true;keepAwake();playVoice(session.closing.clip);
 }
 function closeCompleted(){
  if(!session?.closing)return;
@@ -855,6 +856,7 @@ async function handle(action,value){
  if(action==='pause'){if(session){session.running=!session.running;session.last=Date.now();if(!session.running){stopAudio();releaseAwake();}else{session.spoken=-1;keepAwake();}render();if(session.running)announceStep();}return;}
  if(action==='previous-step'||action==='next-step'){if(session){const idx=stepIndex(session),next=action==='previous-step'?Math.max(0,idx-1):idx+1;if(session.type==='kids')return advanceKids(next);if(next>=session.steps.length)return finishSession(false);session.variantSetup=null;session.elapsed=next===0?0:stepBoundary(session,next-1)+0.001;session.last=Date.now();session.spoken=-1;if(session.running)announceStep();else{stopAudio();$('#main').innerHTML=sessionPage();}}return;}
  if(action==='finish')return finishSession(false);
+ if(action==='reveal-sleep-end'){if(session?.closing){session.closing.revealed=true;render();}return;}
  if(action==='close-completed')return closeCompleted();
  if(action==='cancel-session')return abortSession();
  if(action==='add-profile'){const name=prompt('Nom du nouveau profil :');if(name&&name.trim()){const p=defaultProfile();p.name=name.trim().slice(0,50);state.profiles.push(p);state.activeProfileId=p.id;save();render();}return;}
