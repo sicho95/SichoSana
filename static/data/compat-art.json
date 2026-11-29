@@ -1,0 +1,611 @@
+{
+  "schemaVersion": 1,
+  "files": {
+    "experience/kid-ballon": {
+      "sourceSha256": "4e3a99de8d7cc10cf48f8337053c6267282551f53db4565d61d6263a3faf5d98",
+      "sha256": "9f4c49c43563fa12d8e75a8bbaba23d5642f7e5ee6edd7a809ff97517102cab6",
+      "width": 418,
+      "height": 418
+    },
+    "experience/kid-chat": {
+      "sourceSha256": "ae1b0356b1cf845823aa862ceb3b79ced0c52a8f7584a700ad8c25692322c01d",
+      "sha256": "954bff91cb468d31782bbc9045056c9d61d4b94895d1186917fff46624f7191e",
+      "width": 418,
+      "height": 418
+    },
+    "experience/kid-dodo": {
+      "sourceSha256": "3840df6c701b14d030a8743b004bde4c5346f466dcdb5bbab85a8daad033ec6a",
+      "sha256": "1af970c40822ac32856a508c2610edf896264a2555d04e6719c71ca8a57e1e80",
+      "width": 418,
+      "height": 418
+    },
+    "experience/kid-etoile": {
+      "sourceSha256": "100087ba0c587b59fa20af4154c5c89496865d595982dff5946e9b6f17914113",
+      "sha256": "b86174373923d7291a8803cbf05b1f56a73be345a640144ab5ce9163feb61a3c",
+      "width": 418,
+      "height": 418
+    },
+    "experience/kid-montagne": {
+      "sourceSha256": "321701eb6d17a8ef704ed938be59595d4c64e779a7d9f6bbd6f169f4759d057b",
+      "sha256": "eb1358c9ceedb5713d1c57d352487cc11dcd937367f05cb352a0be2a1c546fd6",
+      "width": 418,
+      "height": 418
+    },
+    "experience/kid-papillon": {
+      "sourceSha256": "a440fdeafda546bc0be5d1f5d04d3559016746e5982151280f8489fcbbc65de7",
+      "sha256": "ab46e64981cb780116135bf0c6f483d8a2b7a56049cd838543b78d22f9cee1f1",
+      "width": 418,
+      "height": 418
+    },
+    "experience/kid-salut": {
+      "sourceSha256": "7b721e94e67c095a23f34ab3971c5fe37f429aa02ddc37b1c79042bae4be4426",
+      "sha256": "af54c13124dda262698135ee018c5edb71fdbe913216c12644ddf247eaf964f8",
+      "width": 418,
+      "height": 418
+    },
+    "experience/kid-soleil": {
+      "sourceSha256": "05e694fd40d652031cc6a864f8b14dcf63432085f592e6b3d30e472a113b0f67",
+      "sha256": "ace287d9fc979667c16e8b404054797249c1d2be1f5ce4ea8d527f98a58c0d88",
+      "width": 418,
+      "height": 418
+    },
+    "experience/kid-tortue": {
+      "sourceSha256": "a577e6adcfa7ae85492793abb34bedc66d405e17b657c2f4002b1559dafbf228",
+      "sha256": "b0f7591f3f9b9f8c08711228d88f75b5291f263d6ea8b8f3fa79a85e2597cf85",
+      "width": 418,
+      "height": 418
+    },
+    "experience/med-ancrage": {
+      "sourceSha256": "b076870a89667801b511a22c31eb6e30338dcaa1bc81e046a1138c09ddd315ff",
+      "sha256": "80142238945076ab76f6f024c8601ac03b31f16adf8a7b5cc7fbe813114e158f",
+      "width": 1000,
+      "height": 426
+    },
+    "experience/med-bienveillance": {
+      "sourceSha256": "1cac282491a0aeb8c9b19934be14b06976869615389d5febf5f4155dbb563a16",
+      "sha256": "efa56563f3c5a0ff64de9f9a38909646fef2b698ea3f475167223790e01a6cf9",
+      "width": 1000,
+      "height": 426
+    },
+    "experience/med-clarte": {
+      "sourceSha256": "9a5f8dc15e89f4af72989500ed5dda0507870d1682ccc70f7e2541e2ebf244a1",
+      "sha256": "7a061a0b566774d436441f2d775ee645fadf6b68b26d5655b4a6feb7b96d687f",
+      "width": 1000,
+      "height": 426
+    },
+    "experience/med-confiance": {
+      "sourceSha256": "3ed56601c06c5cd112d5e54695a6fda892ff351f85b4adaa2edb4b30b1be5817",
+      "sha256": "cf5db7f3b46bb5f48661ff629eb5eb0ad892f16356169f56e5382863ea47818e",
+      "width": 1000,
+      "height": 426
+    },
+    "experience/med-detente": {
+      "sourceSha256": "7306224d4c5ddeb44d48337bbdec277884692c4b7b5d7d78174d91e0342baee0",
+      "sha256": "e02f23774d24094f2331c7c23963338909c59344e5172fd76325704e9dfad87d",
+      "width": 1000,
+      "height": 426
+    },
+    "experience/med-emotions": {
+      "sourceSha256": "5b70b82e48554ccbe9f42ff663fbe8762bc545fc926be27377341c5022e755b7",
+      "sha256": "ddf74cd57603d9aea82ebbf74cb31aa970f4edf2a23685f5fa2c441006fad889",
+      "width": 1000,
+      "height": 426
+    },
+    "experience/med-gratitude": {
+      "sourceSha256": "9e6d9f9b2be8e4cbce01248c94b47d5851d6c08c6c20060b16d171e6da3c8fe0",
+      "sha256": "b21b160f8c6c87efe8e6d9eb7db2217d2986e53363af0dab08594849077bff3c",
+      "width": 1000,
+      "height": 426
+    },
+    "experience/med-lacher-prise": {
+      "sourceSha256": "e91498169b8f1a79fa090fa6557e581896440e26e94c5b2ebc85eca02b6db538",
+      "sha256": "bf2b72e54fb46db5358b5423b168acdecb5ced6fe84c4ab1d9c39244f6039a8c",
+      "width": 1000,
+      "height": 426
+    },
+    "experience/med-pause-minute": {
+      "sourceSha256": "228db06647e336ccac7dde46556cbc88948f799e0deaa1bd05c6839816c704a1",
+      "sha256": "dc000183225908e42c23ca25768c9407794ec3356fd75dad5ddf49e72cbc1dd8",
+      "width": 1000,
+      "height": 426
+    },
+    "experience/med-pression": {
+      "sourceSha256": "bff491f11349c2b588d29f106dddc41dd2ec3da2421d9f90a2ada4a936895edb",
+      "sha256": "376ac2966602b6fe7a49cd5db16560fc57efe83a1c0203ced68d4155b0a501e0",
+      "width": 1000,
+      "height": 426
+    },
+    "experience/med-respirer": {
+      "sourceSha256": "59324abade732510b8e41f4ecc1a5d03f807bf5715d64fdd053dc98cb4a72585",
+      "sha256": "5b37715ccb7d8f82b21f9e416cfac79e04ee61a6f84114a8a7af690fce37f2f3",
+      "width": 1000,
+      "height": 426
+    },
+    "experience/med-sommeil": {
+      "sourceSha256": "93cb28139393b83ecd850cf6882e1b15fbf6b8df18c6a10961ae676e59f04696",
+      "sha256": "5d8f76144a35b7200b9db47b5c25e08b5759f1832c95d9b5d59ea4224d0cf480",
+      "width": 1000,
+      "height": 426
+    },
+    "experience/yoga-detente": {
+      "sourceSha256": "a071f5b84636ed006987c911f2e10af1a81512c8c8ce104a6ba94a91a98d6315",
+      "sha256": "b482f613fddea1f5fe8a43d6ab256c2ec9a05e0fb23f9a9281334d1705458bf2",
+      "width": 1000,
+      "height": 426
+    },
+    "experience/yoga-equilibre": {
+      "sourceSha256": "973cf28800f62762c79bdb156384e8c7eb01e1b9d8f0b805ad49ed477506d418",
+      "sha256": "5472f2086edf7a04ba516c9066e155df8eec124a5fd924a77c169d1e8584030f",
+      "width": 1000,
+      "height": 426
+    },
+    "experience/yoga-eveil-doux": {
+      "sourceSha256": "d253afdaa6935648428b23bc7a94c7de7f879cf7ded6da124a2de6cf7eb70cfd",
+      "sha256": "f8ff452b4580b0e74eb7ffb1e507854a8844abd276b729c46d8b9eb9191d08cb",
+      "width": 1000,
+      "height": 426
+    },
+    "experience/yoga-hatha-doux": {
+      "sourceSha256": "a7335faf06a36f7969fe57b557705f906b92f3347d1171101b5a73df0e4931ff",
+      "sha256": "56b4756567d49a69c1be97b97ce086f73a8ea64f1ca09013374ececd144eb81c",
+      "width": 1000,
+      "height": 426
+    },
+    "experience/yoga-salutation-lune": {
+      "sourceSha256": "d20e746887e6fad9e728e593c6a38a5082a5313939df6f1737728464ffcfa116",
+      "sha256": "f0ad5c702356228ae38fed918801806c4afe6e90948631356c5befa0a08554d8",
+      "width": 1000,
+      "height": 426
+    },
+    "experience/yoga-salutation-soleil": {
+      "sourceSha256": "9a13cd448a9d224f9f28c9889525be40e744f3b465ab455b2dc91c99bc476697",
+      "sha256": "b8ea004370edbb17221cfadb9fabf72c20c94aa98878690b3bf095125c83611d",
+      "width": 1000,
+      "height": 426
+    },
+    "experience/yoga-soir-calme": {
+      "sourceSha256": "2b7d7e147a7d8ab23ef0b5caf819c962b9afbfc2d32c72fc65e73f23453e552d",
+      "sha256": "bdbf0a05ca37bf33bb08acd05a1a05124211170db5b91755d5c0106d519b6f6c",
+      "width": 1000,
+      "height": 426
+    },
+    "experience/yoga-vinyasa-fluide": {
+      "sourceSha256": "049a632257da5eeb65b04bd02ee49453474cbaff96670ac4e13e8eb0e7e5de1f",
+      "sha256": "0e55f37a3c85231735b7aa13c6432a210f85a3e73801f919cfaba6c5c1ee8772",
+      "width": 1000,
+      "height": 426
+    },
+    "original/adho-mukha": {
+      "sourceSha256": "180806e74190d582c148dfc86b33b21e3715bc77d32dce08a5bd3e62107da588",
+      "sha256": "133bcf2b0c85b4b1e797605d97c4aebb398f1ff0d3d9f7f36b57358655868f5d",
+      "width": 1254,
+      "height": 1254
+    },
+    "original/anjaneyasana": {
+      "sourceSha256": "c73199bb3c502536703704daf49ac374642cef1c8a7d534e206ade1ad2117ab1",
+      "sha256": "c774f8393dcc6eb6312b05faca2c343073ecd708694623e7e4982854ab4b58ed",
+      "width": 1254,
+      "height": 1254
+    },
+    "original/ardha-chandra-lateral": {
+      "sourceSha256": "dba31d57aa3ab4c84b5fc980985f65f6da561055e82f1390772937308dc421b6",
+      "sha256": "c17bb8570a50da2b62b8b794010c90babb791e75dfb06c124271b4725f13976b",
+      "width": 1254,
+      "height": 1254
+    },
+    "original/ardha-uttanasana": {
+      "sourceSha256": "9697df227205471953c876f5f1f02fba2e1b5f90e39360d681485c8c4f7a69f8",
+      "sha256": "7c7bf183d0db11335a6c43c769e72931ec5c5d00ad9932469ab260b5e4189259",
+      "width": 1254,
+      "height": 1254
+    },
+    "original/baddha-konasana": {
+      "sourceSha256": "081a1aedc0affeacb4784c755c3723bb50d8da4ddc7fc643472089c9b477c750",
+      "sha256": "8f7e067e1dff65fa2d65d02ff4d0a74a0bab441f993f9e204294ebb2a38308c3",
+      "width": 1254,
+      "height": 1254
+    },
+    "original/balasana": {
+      "sourceSha256": "c7e348ab9a4f735f9fd2a1e57dfcd589e66696ee5221ff81820b21c36db87082",
+      "sha256": "03ce9f22104103cb8741f9b5ef244424d78cf8a1ce3114f06c146e38b5012b59",
+      "width": 1254,
+      "height": 1254
+    },
+    "original/bhujangasana": {
+      "sourceSha256": "97c30ff43e42dfd189631368bf992cd580803b7153bbd84b05d33b30137d3704",
+      "sha256": "ff593e4f7bbe06fc72afd11946ae3924db2dd8d51739055244cdcd29a87f57e5",
+      "width": 1254,
+      "height": 1254
+    },
+    "original/chaturanga": {
+      "sourceSha256": "232bc13e52e800d20f1c17c26453a12c1f0763bff4eed473f69f15e2209648fe",
+      "sha256": "08b109b6cb5d1fec1d5c394ea17154c1d2ea67a4359e65bf34a670f8f9894dd3",
+      "width": 1254,
+      "height": 1254
+    },
+    "original/marjaryasana": {
+      "sourceSha256": "5ccd87159fc88cf89603f91f803d7d7b3bd498c3fd93c4b5aae6de2a0a496bde",
+      "sha256": "375fc0b1b40a51e8c89c28c495ac14183f72440b9fee847ff9e0b5a54935320f",
+      "width": 1254,
+      "height": 1254
+    },
+    "original/parsvottanasana": {
+      "sourceSha256": "e2d804f2bf08d02a43fb97392a2cbbdd3e6890fcc9bf6f217ab8f9655fcc3ce0",
+      "sha256": "f7f31bfe986c399e1b1278d905a05759702d3da04876c5bd62de3dba3da2e8bf",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/paschimottanasana": {
+      "sourceSha256": "8f718940a9936273d90339c29e17cbc22d7f823db95ca0356622500f2bc94a84",
+      "sha256": "da5e34cb02ccb853b9e25b42ae656fdbd7cce12481be83a43d9a65e9e12c0aaa",
+      "width": 1254,
+      "height": 1254
+    },
+    "original/phalakasana": {
+      "sourceSha256": "19f1566080fb4c99e0bf6dede6c68406940700589667a7843aac1ce1e5dfccc8",
+      "sha256": "f1d2c60132923687ce4cd52a6c09ee6d0b38a994a44fba5faaabb2ddbcfa993a",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/savasana": {
+      "sourceSha256": "b1dc7f0b3c5e42f49f415ee06d86b8966bfbce0e02d776ff73d463100ad6d049",
+      "sha256": "0dd8f656047df5405275ed1a3e447573c02d96c409a97d61e5dd64c82c2f094c",
+      "width": 1254,
+      "height": 1254
+    },
+    "original/setu-bandha": {
+      "sourceSha256": "72fd6657c0a2483a4252c6be7ae1048ce4b92b665faf86678c5cc93c9dc94ed3",
+      "sha256": "6f9996d3861bcf933f8b081ae5d97598b0e16365666238bc10c9177b306c7902",
+      "width": 1254,
+      "height": 1254
+    },
+    "original/skandasana": {
+      "sourceSha256": "237dd4f03f9af1254889c819dd38adaf0a8c2f046497a3503f726450d1ae31a5",
+      "sha256": "3aa8bd9bb4502b9ceb8c137ba91fabfcb0bf85a71584640b9a03982161fc4986",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/supta-matsyendrasana": {
+      "sourceSha256": "4e952eb2683e40e4e83bd31307d6c2822179322d73a0901f0a778a0ef4a76659",
+      "sha256": "c9be1441146c9a00c9493ac4a9667bf5877a3ff8d5bec7b22fe94b2852438481",
+      "width": 1254,
+      "height": 1254
+    },
+    "original/tadasana": {
+      "sourceSha256": "f7bfba778301e652b0a1396a76462a876b92ee4746f11294d29a086dc3cbb1d2",
+      "sha256": "b8146edd36df4b1448c5e75df2e4bbdb94369661b96725cae8dd71a5855b8aac",
+      "width": 1254,
+      "height": 1254
+    },
+    "original/trikonasana": {
+      "sourceSha256": "082b0bb9d89658237bd3d2e03683a823fb5b4b25e243c919fb982139aef9bde0",
+      "sha256": "1881657b92f20f9583fcd12db403a834cd1e15e64f70de14d4776f8379896ad6",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/urdhva-hastasana": {
+      "sourceSha256": "3be2a1845c93c89e4dfa9b55f4f582b947f62759e1ba0fe5a73c9facd1887bf6",
+      "sha256": "fc71e11578708dfcd196371fade09bb85bb6cb43eec3e69021a51263541d0a96",
+      "width": 933,
+      "height": 1400
+    },
+    "original/urdhva-mukha": {
+      "sourceSha256": "efc42722d561d3c0c09a8e41423c3712ec831ed440123dedfe13a6259f194e70",
+      "sha256": "ee84c1004cc45772291af52eac88fd08007b15ff187a098d7a6d4c382dde3e44",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/utkata-konasana": {
+      "sourceSha256": "ecb52af61e24f16c929bcf1a0d1b30c0a07fe70c6fb40130c805d17c95a49373",
+      "sha256": "87f12469401820030c72cbd3e6e420df05b72f2dcbcd49f67a89609e50f378cc",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/uttanasana": {
+      "sourceSha256": "69bc7e82ac7060e05667a1baf90bcc46a8d18bd0868d81efbac5a6f5bf04b216",
+      "sha256": "e96438fd5ec3b021e51b4fae04626ade5cc7ce5247d44c137d3129dd8588978a",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/utthita-tadasana": {
+      "sourceSha256": "17738cb90cf63d98816f84d3e5580a1a5d3a0f413aec97955a198415811db97a",
+      "sha256": "050aa7d3072d60f85d0663777a95eb70f48b96bc776843ffab7f88bf2680dbb9",
+      "width": 1254,
+      "height": 1254
+    },
+    "original/virabhadrasana2": {
+      "sourceSha256": "47c6bf3fad6113e3f753cf3c88b431fe6df92f5e3a4b63d8e7a1039c5915d2c5",
+      "sha256": "249f257ce7c6e23cab35da0194be8b9503cafa1530b1e2b878e0f33f980f1cc8",
+      "width": 1254,
+      "height": 1254
+    },
+    "original/vrksasana": {
+      "sourceSha256": "2d60f90b75c0848b7ee1aaa5ea5adc1b33f7d7dc825a45588b4f6fda1ec113fa",
+      "sha256": "c99536083a50680d840656ebfbad9b687206ca0b206a973e93d5f5465af18140",
+      "width": 1254,
+      "height": 1254
+    },
+    "original/yoga-api-1": {
+      "sourceSha256": "53927fe2cbbe4e2f87c491171faa837fe12aecedb2ac5cfe222685ccf24081c4",
+      "sha256": "4e9a9a970d65a621cee0867e85fc45eafcb48ac443bd532a87a88f49a03f5410",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-12": {
+      "sourceSha256": "7f6da7e3de2ece733fdae53abc07c084e1d7e9dfc3737f0e6d4b47cb2ace9806",
+      "sha256": "ad84fb55fdd24b4a462246c96759f873e3b38d50f81b9e517f2fca8714640270",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-13": {
+      "sourceSha256": "cdc2d303e9528bff461603982acc86107dac4bd34394c24afc7ed8f2dbc21953",
+      "sha256": "c47f885bbd300fb9688f62beaa99b184a8e7b1a3b97b1304f6c5a1d8922207c7",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-14": {
+      "sourceSha256": "da6c3a8bd6eddaa2986c89c45222cf28897b93c58e366fa2d273a7c60350532d",
+      "sha256": "281e7e0e64ed718634438553e3ce6e78cbdc19bee820c39d9add35ca008b2185",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-16": {
+      "sourceSha256": "62fa1e72aa791838797c3d52c30d1608a91b58d11951f1190b010abcd682d954",
+      "sha256": "fbf1125c873e6ba3aed23028421ee2ea04fed4d6d897c1087133645f001ee9c7",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-17": {
+      "sourceSha256": "0d08d5dae8119aebb4bdcec0d520cd565f544e503f17feba93242a1b646c627c",
+      "sha256": "aceca236bcd2ebe2712466c8d478b1e006bf7a1f2fb93192612e919782969039",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-18": {
+      "sourceSha256": "68e61789b55b9cdf36bebfe328788a960004872e04a4b0cd153815c798c6b995",
+      "sha256": "310f38989016e496799019f578554dac739c58f63fa6c007ff52831da7b5ac6b",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-19": {
+      "sourceSha256": "ca3cd739e4a60a10c8b7df317be9a852d1dfe35f3037688b87eb5d321f563ebd",
+      "sha256": "bd19575cff87016adb5081c6a5e95f7813662b3355e846d121f460ea8b80bca0",
+      "width": 933,
+      "height": 1400
+    },
+    "original/yoga-api-2": {
+      "sourceSha256": "39c39b9120691667318a3e0148f9bd2803047388c6c076886c6e7ee9d9932ca4",
+      "sha256": "0e483398ccf3b18ba9d267ff491184988e1135e06a551f3aa7d2117ef4818e45",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-20": {
+      "sourceSha256": "e65423278443d70d5a2fd3eb0a13b7dbba119cfca9d984c00994a0d1d4cff23d",
+      "sha256": "8f79b3e7e2504c4d2d14e279e45ce3c81bb073b343f72f46f07291e80b00b81d",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-21": {
+      "sourceSha256": "857f94310b0db1dcebcca36a9db84675bbe7aafbc13b9475b7f2bc78eddced03",
+      "sha256": "4f089c6edef453c2a6731f64957eac05bd0278da52fce8b112b1f3cc8d3d9949",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-22": {
+      "sourceSha256": "d83dc858b97d6f64a6f7469fbff567d1f0a3d86aa50e20df8f1e01a9cb6e96a2",
+      "sha256": "8e2f9401098ea69da7294a9b98be0a3fe14dd2dc6a19c8fc3695ea8cfdf752c3",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-24": {
+      "sourceSha256": "35ec4df47513c27ffebbd7fcbeaa68b8329b9b1ac1bc6dc7cb7d9629257eb679",
+      "sha256": "f5694e83a2831b9bd8a8d87717d9df9cd79cdb48bbbc54a367fc46b5274c3953",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-25": {
+      "sourceSha256": "f2bf1c8779c5f9364ac7d118876135c9d64fb195c4e1a5cd4f86c5dc1b091a89",
+      "sha256": "853b6049f3e6e9faa2108bf5580a82c9b0c94cde11261026a225cee1b69655a1",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-27": {
+      "sourceSha256": "f9439de030aa6a06d356a8a67a54a61fe72312351209a2fd4773dfb51f67ac32",
+      "sha256": "48797ba496db58dc646d4ae86108611d27f59e0855f3c301bea7b39c1734ddfb",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-29": {
+      "sourceSha256": "428326597856c7b348100e9a482353a7c5b5dfdb81e363dec9a532d03243274a",
+      "sha256": "e7e3c95cb211201c1a83fd0b79415483cc06b7081b7e3594b3d3f2fab2df5112",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-3": {
+      "sourceSha256": "cb625d61b1a0887c8cc1548ca015bbee1f0a87c65fec83a338067068fddbc6da",
+      "sha256": "bb4c346e42704ec1d82311b59d2a00e8ae88949d018bfcd2010be35aecadd51f",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-31": {
+      "sourceSha256": "10a24326cb4a9206c02d96bb9979cef6e0028b17a1de0eb21b95d9b9da799042",
+      "sha256": "7692ebab7ba766bec8c519aa8066a2ae1a15880b8fb31c515330dbadf631ecbd",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-32": {
+      "sourceSha256": "2b2d9005cd2d8e0214e94bce797fe9c63135f102ee48de63ef66ed352e7a77e5",
+      "sha256": "2f9220f522117077ad567539c84fb24b6f60dfc509400a010a941c7448768b63",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-33": {
+      "sourceSha256": "2cddbdc461d9d8378bee4c4b76f47fcffef5abbb00b30e4a1f6ed4076a74510d",
+      "sha256": "16c11099757c649c8e715127d735a18073342313f91541b3a2efd985c82b712a",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-34": {
+      "sourceSha256": "50d2076a20510210090c72e08d91b3555e49fed311d4cd19b70ef8d9c55ffa1c",
+      "sha256": "87643413cf94618f3be28128a3983b658eb1f52805d2cb14c0341e1b1fce2522",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-35": {
+      "sourceSha256": "b4c705661a2b49bb955c1358d9a48f4867ae8bfe73416eda727bd3cced5a7f45",
+      "sha256": "ff9cfb7d4ec13eb4e172cd5d666ca79e3423d990e4dbc790f135591886546f1e",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-36": {
+      "sourceSha256": "c0a0fec581fb1009e277d95005cdf3bb8deb8530faa851637571c377bdb60384",
+      "sha256": "9bd31edd345698a210027fb0d90d267e22b79b6d1c248204dd7b5bdf2ed275c5",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-37": {
+      "sourceSha256": "72f01715d6ad589e019f35925cd58c869c0df41b9787c4273244399bddda4236",
+      "sha256": "f527a5568c86b3636235f8a8f3b4a697ff5ea54937e1a685274ef9ac84b6a61b",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-39": {
+      "sourceSha256": "dabd7bd73ddfa05e4afd094ebf81cb286f256373e8b12cc9cc9a4ed6d5408df4",
+      "sha256": "b209bd753a3f84f5119d1f2e2679e546639df685fb4c6e34c78d7f2e78741786",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-40": {
+      "sourceSha256": "b6ae134cf320749e7c95de771de3a85b6c92d401298ae6c90bb836e9c478ea1c",
+      "sha256": "0a9733d6a659ead1a51f170b835221675bc952d5a21d8ccfddc64cad98d88beb",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-44": {
+      "sourceSha256": "d2be808f49b40583f3d956a7733e65c77721f1cc30eb51383a9b5ee1135fbff9",
+      "sha256": "969d199b6797746214d4a8cab3e1297e2f8f1133df7d28e537f4abea822a3a8b",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-46": {
+      "sourceSha256": "4543b5e5fbade9d00d8205c8d8556bb43f79368a4b245d043b99f2cbf7a25772",
+      "sha256": "ed921a8483b1a35bce4b6676de55e8c80ec9a79bb9f01bb0e7acb82abd0cf154",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-47": {
+      "sourceSha256": "6681644ed73764c066a10d680023917d4b198cbc72dfffab968c58d4d473b820",
+      "sha256": "c38fa4e55c21798bfb09d03f57de7a899f0c0f612a544b2097605bae59590a36",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-48": {
+      "sourceSha256": "e2f1788eccc5712b793082273ec0688496e28aa9cc0322397792c265a1ed8593",
+      "sha256": "827846adb0c738e29fb9f5dcee31d51bdf4fd858705853d8791d59b977d455bd",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-6": {
+      "sourceSha256": "0a527f731a6b942fc1fb2a23f37c66caeb32d2bf91e86d29979e0cd3d68c31e2",
+      "sha256": "45f031d733a6938c8b4afe95965d0a0cd52bccf6c177121b199a79306fb6c456",
+      "width": 1120,
+      "height": 1400
+    },
+    "original/yoga-api-8": {
+      "sourceSha256": "477298f25564586d4a3e90c8abfda60f0034836e4a9498ead92ef057bc701ebe",
+      "sha256": "15913d4c54652ba483ab6390a958e6d01b71fa9ee9ffd729e68be76ff24970b5",
+      "width": 1254,
+      "height": 1254
+    },
+    "original/yoga-api-9": {
+      "sourceSha256": "fd39ec59756acb914f0f86df63af5a823679c0b0aa001f9a72a7feadbb5cb167",
+      "sha256": "5e1ec478462b37270f1f7cc6995fad8a22eeaba2ff4bb50ec1d6881bb1866669",
+      "width": 1120,
+      "height": 1400
+    },
+    "variants/adho-mukha-easy": {
+      "sourceSha256": "1f375b7822daeb190869ca936b7e30efd8c135e1d4a65f19b29457aa022ba576",
+      "sha256": "9c9357d9cd9243b72e4b80c480ea789986e09e56f22890ab7a157cad63f38e60",
+      "width": 1200,
+      "height": 900
+    },
+    "variants/adho-mukha-floor": {
+      "sourceSha256": "0c465a1a93a795c8db199c7ca8ceb040d782198741e1ad824051229479952ded",
+      "sha256": "c2a57ea030ef3364f3500c8c1a321dc68fa3997e977f1f89d62e55523c33659e",
+      "width": 1200,
+      "height": 900
+    },
+    "variants/anjaneyasana-easy": {
+      "sourceSha256": "5d8af7e32080a526ebc52ea46adba01bd2e07f47e20faaf36f9db788876b0aab",
+      "sha256": "282f8d28bd6077103b5f5949ce14f4988216b44fce782c3ac0d84ba21db2695e",
+      "width": 1200,
+      "height": 900
+    },
+    "variants/baddha-konasana-easy": {
+      "sourceSha256": "b2034bec1a99d753dcfe114132db76321dc26272a5387529e2bab4231e81b5ee",
+      "sha256": "7dad12c69fc68bf27c070a3a4a99c38f897416de11746e94f5e970145015c8cd",
+      "width": 1200,
+      "height": 900
+    },
+    "variants/balasana-easy": {
+      "sourceSha256": "dc96bd8760df5336442db780fd71cd945ec70ec0c5ec24d3dc1ce008e28a8f96",
+      "sha256": "450460c63498e74d4c2a69bc70ff1fbe019be29839ea4ab55864b35d60a99ea6",
+      "width": 1200,
+      "height": 900
+    },
+    "variants/bhujangasana-easy": {
+      "sourceSha256": "12cebc4470216795afcacd9986fda334875aef515ac17834baa5eae9f5b8128f",
+      "sha256": "6b806c7ca9c90157edda8331a359d7733182a15fdd29da3c4ae32f1143f1b223",
+      "width": 1200,
+      "height": 900
+    },
+    "variants/marjaryasana-easy": {
+      "sourceSha256": "9ea9c829132ffbe01dd1483057a34aa654e09f1cbb7317c52a83e5d3150073b8",
+      "sha256": "c65814518afcc802050583e6d92251025ac159a3ccb04578c26e8cf95aca7dc5",
+      "width": 1200,
+      "height": 900
+    },
+    "variants/paschimottanasana-easy": {
+      "sourceSha256": "0d9f48bb0ff25ccf3e30de5cf3e579e30d861462ceb95568fdb5f4ed7c11bb1c",
+      "sha256": "31ad34254d5644dd445d6fd67e26a5dee8306915180d12438d0293e670b23c52",
+      "width": 1200,
+      "height": 900
+    },
+    "variants/savasana-easy": {
+      "sourceSha256": "6b519035253c35cfaa09925468c6373fa52a0736880b8c61ae255d8509d489f5",
+      "sha256": "2c7aa861fedeb2eb8e028e29742043c6118c815c635611f393f31bc648727b2c",
+      "width": 1200,
+      "height": 900
+    },
+    "variants/setu-bandha-easy": {
+      "sourceSha256": "46c205e3ced9a75e2c46e993556ef283847a63d1debf90a1b9e12e6ee4edfdb3",
+      "sha256": "578bbc62029fa51353be091f03ba21a78b6f8915d1137c94d3a417a628d48382",
+      "width": 1200,
+      "height": 900
+    },
+    "variants/supta-matsyendrasana-easy": {
+      "sourceSha256": "fa07d60b791ca9ec79212e2456b68a1b21057c58a5463d20078bd3b2aed0987f",
+      "sha256": "35ef6a0661c0f148845406c998797d58e291d75adc911bcd2dd7b40c2a891dd5",
+      "width": 1200,
+      "height": 900
+    },
+    "variants/tadasana-easy": {
+      "sourceSha256": "bd3dac35cc906c27be9dbdf3cdd6ee943e0ecc10fbbbb8d847f2a9141d3001a0",
+      "sha256": "f000bf8ffd4e7e6da5c2274e018dd37773176143ea2ee9604fc61bc63a281636",
+      "width": 1200,
+      "height": 900
+    },
+    "variants/virabhadrasana2-easy": {
+      "sourceSha256": "2f49d21ba0435b76174eec289d0521e14ff46999a86bdf00c19d768a4714aab9",
+      "sha256": "ea2350e0a2908ea382127195b41b4a6e1b4c493f1a581af6df05fb6c01079c9d",
+      "width": 1200,
+      "height": 900
+    },
+    "variants/vrksasana-easy": {
+      "sourceSha256": "75ecf29f016d294660bbe5b93b98d270fecf45efbf0993452321567ef374998f",
+      "sha256": "93e678455eca6b59420ae6f306b0f96eaef7d3dfbade7256d2769bfacac019c9",
+      "width": 1200,
+      "height": 900
+    }
+  }
+}
