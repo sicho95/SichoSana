@@ -279,8 +279,10 @@ test('v231: séance compacte et lecteur unique, transition automatique',async({p
   HTMLMediaElement.prototype.play=function(){if(!window.__players.includes(this))window.__players.push(this);window.__plays.push(this.src);return original.call(this);};
  });
  await signIn(page);
+ await page.locator('#bottomnav [data-value="yoga"]').click();
+ await page.locator('.yoga-practice-modes [data-value="douce"]').click();
  await page.clock.install();
- await page.locator('.hero [data-action="start-yoga"]').click();
+ await page.locator('[data-action="start-yoga"][data-value="detente"]').first().click();
  await expect(page.locator('#step-countdown')).toBeVisible();
  await expect(page.locator('#bottomnav')).toBeHidden();
  const picture=page.locator('.session-pose-image img');
@@ -297,7 +299,19 @@ test('v231: séance compacte et lecteur unique, transition automatique',async({p
  await page.clock.fastForward((min*60+sec+2)*1000);
  await expect.poll(()=>page.evaluate(()=>window.__plays.length)).toBeGreaterThan(before);
  expect(await page.evaluate(()=>window.__players.length)).toBe(1);
+ // Le premier compteur indique la préparation (20 s), pas la posture entière.
+ await expect(page.locator('.practice-heading .pill')).toContainText('Étape 1 sur');
+ await expect(page.locator('[data-action="previous-step"]')).toBeDisabled();
+ const holdText=await page.locator('#step-countdown').textContent();
+ const [holdMin,holdSec]=holdText.split(':').map(Number);
+ const beforeNext=await page.evaluate(()=>window.__plays.length);
+ await page.clock.fastForward((holdMin*60+holdSec+2)*1000);
+ await expect(page.locator('.practice-heading .pill')).toContainText('Étape 2 sur');
+ await expect.poll(()=>page.evaluate(()=>window.__plays.length)).toBeGreaterThan(beforeNext);
+ expect(await page.evaluate(()=>window.__players.length)).toBe(1);
+ await expect(page.locator('[data-action="previous-step"]')).toBeEnabled();
  await page.locator('[data-action="previous-step"]').click();
+ await expect(page.locator('.practice-heading .pill')).toContainText('Étape 1 sur');
  await page.locator('[data-action="cancel-session"]').click();
  await expect(page.locator('#bottomnav')).toBeVisible();
 });
@@ -609,7 +623,7 @@ test('v231: clôtures yoga, enfants et sommeil, relecture et écran noir',async(
  await page.evaluate(()=>{window.__sleepAudio=null;window.__released=0;Object.defineProperty(navigator,'wakeLock',{configurable:true,value:{request:async()=>({release:async()=>{window.__released++;},addEventListener:()=>{}})}});HTMLMediaElement.prototype.play=function(){window.__sleepAudio=this;return Promise.resolve();};});
  await page.locator('#bottomnav [data-value="meditate"]').click();
  await page.clock.install();
- await page.locator('[data-action="start-med"][data-value="sommeil"]').click();
+ await page.locator('.meditation-card [data-action="start-med"][data-value="sommeil"]').click();
  await expect(page.locator('#countdown')).toBeVisible();
  const [minutes,seconds]=(await page.locator('#countdown').textContent()).split(':').map(Number);
  await page.clock.fastForward((minutes*60+seconds+2)*1000);
