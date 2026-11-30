@@ -302,7 +302,8 @@ test('v231: séance compacte et lecteur unique, transition automatique',async({p
  await expect(page.locator('#bottomnav')).toBeVisible();
 });
 
-test('v231: image entière, commandes visibles, deux chronos sur iPad et ordinateur',async({page})=>{
+test('v231: image entière, commandes visibles, chronos et version',async({page})=>{
+ test.setTimeout(60000);
  for(const size of [{width:768,height:1024},{width:1440,height:900}]){
   await page.setViewportSize(size);
   if(!await page.locator('.hero [data-action="start-yoga"]').isVisible())await signIn(page);
@@ -316,16 +317,14 @@ test('v231: image entière, commandes visibles, deux chronos sur iPad et ordinat
   await page.locator('[data-action="cancel-session"]').click();
   await page.locator(size.width>=1200?'#sidebar [data-value="home"]':'#bottomnav [data-value="home"]').click().catch(async()=>{await page.locator('#sidebar [data-value="home"]').click();});
  }
-});
-
-test('v231: version interface et serveur visibles dans profil, zoom accidentel bloqué',async({page})=>{
+ await test.step('Version interface et serveur, zoom accidentel bloqué',async()=>{
  await page.setViewportSize({width:390,height:664});
- await signIn(page);
  await page.locator('#bottomnav [data-value="profile"]').click();
  await expect(page.locator('#ui-version')).toContainText('2.3.2');
  await expect(page.locator('#server-version')).toContainText('2.3.2');
  await expect(page.locator('meta[name="viewport"]')).toHaveAttribute('content',/user-scalable=no/);
  expect(await page.locator('body').evaluate(n=>getComputedStyle(n).touchAction)).toMatch(/pan-x.*pan-y|pan-y.*pan-x/);
+ });
 });
 
 test('v231: une posture par étape, adaptation immédiate et mémorisée',async({page})=>{
@@ -574,7 +573,8 @@ test('v231: deux minutes de pratique après vingt secondes et quatre consignes e
  await expect(page.locator('.salutation-card').filter({hasText:'Hatha classique'})).toBeVisible();
 });
 
-test('v231: fin vocale persistante, relecture et clôture sans double enregistrement',async({page})=>{
+test('v231: clôtures yoga, enfants et sommeil, relecture et écran noir',async({page})=>{
+ test.setTimeout(60000);
  await page.setViewportSize({width:390,height:844});
  await page.addInitScript(()=>{const original=HTMLMediaElement.prototype.play;window.__closingPlays=[];HTMLMediaElement.prototype.play=function(){window.__closingAudio=this;window.__closingPlays.push(this.src);return original.call(this);};});
  await signIn(page);
@@ -591,9 +591,7 @@ test('v231: fin vocale persistante, relecture et clôture sans double enregistre
  await page.locator('[data-action="close-completed"]').click();
  await page.locator('.bottom-nav [data-value="profile"]').click();
  await expect(page.locator('.history-list > div')).toHaveCount(1);
-});
-test('v231: fin de méditation sommeil sans réveil et clôture enfants',async({page})=>{
- await page.setViewportSize({width:390,height:844});await signIn(page);
+ await test.step('Fin manuelle de méditation sans réveil et clôture enfants',async()=>{
  await page.locator('#bottomnav [data-value="meditate"]').click();
  await page.locator('.meditation-card [data-action="start-med"][data-value="sommeil"]').click();
  await page.locator('[data-action="finish"]').click();
@@ -606,22 +604,22 @@ test('v231: fin de méditation sommeil sans réveil et clôture enfants',async({
  await page.locator('[data-action="finish"]').click();
  await expect(page.locator('.closing-content')).toContainText('notre petite séance de yoga est terminée');
  await page.locator('[data-action="close-completed"]').click();
-});
-
-
-test('r7: fin automatique sommeil, écran noir et retour volontaire',async({page})=>{
- await page.setViewportSize({width:390,height:844});
- await page.addInitScript(()=>{window.__sleepAudio=null;window.__released=0;Object.defineProperty(navigator,'wakeLock',{configurable:true,value:{request:async()=>({release:async()=>{window.__released++;},addEventListener:()=>{}})}});HTMLMediaElement.prototype.play=function(){window.__sleepAudio=this;return Promise.resolve();};});
- await signIn(page);
+ });
+ await test.step('r7: fin automatique sommeil, écran noir et retour volontaire',async()=>{
+ await page.evaluate(()=>{window.__sleepAudio=null;window.__released=0;Object.defineProperty(navigator,'wakeLock',{configurable:true,value:{request:async()=>({release:async()=>{window.__released++;},addEventListener:()=>{}})}});HTMLMediaElement.prototype.play=function(){window.__sleepAudio=this;return Promise.resolve();};});
  await page.locator('#bottomnav [data-value="meditate"]').click();
  await page.clock.install();
  await page.locator('[data-action="start-med"][data-value="sommeil"]').click();
- await page.clock.fastForward(40*60*1000);
+ await expect(page.locator('#countdown')).toBeVisible();
+ const [minutes,seconds]=(await page.locator('#countdown').textContent()).split(':').map(Number);
+ await page.clock.fastForward((minutes*60+seconds+2)*1000);
  await expect(page.locator('.closing-content')).toContainText('Repose-toi bien');
  await page.evaluate(()=>window.__sleepAudio.dispatchEvent(new Event('ended')));
  await expect(page.locator('.sleep-blackout')).toBeVisible();
  await expect.poll(()=>page.evaluate(()=>window.__released)).toBeGreaterThan(0);
+ await page.clock.fastForward(2500);
  await page.locator('.sleep-blackout').click();
  await expect(page.locator('.closing-content')).toContainText('Repose-toi bien');
  await page.locator('[data-action="close-completed"]').click();
+ });
 });
