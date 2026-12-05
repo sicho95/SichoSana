@@ -338,6 +338,231 @@
         "supta-matsyendrasana",
         "savasana"
       ]
+    },
+    {
+      "id": "envol-oiseau-paradis",
+      "name": "L’envol de l’Oiseau de paradis",
+      "sanskrit": "Svarga Dvijāsana",
+      "family": "Hatha",
+      "duration": 12,
+      "level": "Avancé",
+      "subtitle": "Ouverture des hanches, équilibre, liaison et envol progressif des deux côtés.",
+      "requiresMastery": true,
+      "fullPrerequisites": [
+        "tadasana",
+        "baddha-konasana",
+        "paschimottanasana",
+        "vrksasana",
+        "virabhadrasana2",
+        "utthita-parsvakonasana",
+        "baddha-parsvakonasana",
+        "svarga-dvijasana",
+        "balasana",
+        "savasana"
+      ],
+      "easyPrerequisites": [
+        "tadasana",
+        "baddha-konasana",
+        "paschimottanasana",
+        "vrksasana",
+        "virabhadrasana2",
+        "utthita-parsvakonasana",
+        "balasana",
+        "savasana"
+      ],
+      "coverPose": "svarga-dvijasana",
+      "note": "En version douce, la liaison et l’équilibre restent facultatifs. Ne maintiens pas l’Oiseau de paradis pendant toute l’étape : quelques respirations, puis repose le pied. Les deux côtés sont guidés.",
+      "source": "https://learn.yoga.org/poses/bird-of-paradise",
+      "steps": [
+        {
+          "poseId": "tadasana",
+          "fullCue": "Ancre tes deux pieds et respire. Mobilise doucement les épaules.",
+          "easyCue": "Garde les pieds écartés et les épaules détendues.",
+          "cue": "Ancre tes deux pieds et respire. Mobilise doucement les épaules.",
+          "adaptWithVariant": true,
+          "weight": 1
+        },
+        {
+          "poseId": "baddha-konasana",
+          "fullCue": "Assieds-toi et rapproche les plantes des pieds. Respire sans pousser les genoux.",
+          "easyCue": "Assieds-toi sur un coussin et laisse les genoux à leur hauteur naturelle.",
+          "cue": "Assieds-toi et rapproche les plantes des pieds. Respire sans pousser les genoux.",
+          "adaptWithVariant": true,
+          "weight": 1
+        },
+        {
+          "poseId": "paschimottanasana",
+          "fullCue": "Allonge les jambes et incline le buste depuis les hanches, genoux souples.",
+          "easyCue": "Garde les genoux pliés et le dos long.",
+          "cue": "Allonge les jambes et incline le buste depuis les hanches, genoux souples.",
+          "adaptWithVariant": true,
+          "weight": 1
+        },
+        {
+          "poseId": "tadasana",
+          "fullCue": "Reviens debout avec contrôle, en passant par un appui stable si nécessaire.",
+          "easyCue": "Prends le temps de te relever avec un appui.",
+          "cue": "Reviens debout avec contrôle, en passant par un appui stable si nécessaire.",
+          "adaptWithVariant": true,
+          "weight": 1
+        },
+        {
+          "poseId": "vrksasana",
+          "fullCue": "Prends appui sur la jambe gauche, pied libre contre le mollet ou la cuisse, jamais le genou.",
+          "easyCue": "Garde les orteils du pied droite au sol, près d’un mur.",
+          "cue": "Prends appui sur la jambe gauche, pied libre contre le mollet ou la cuisse, jamais le genou.",
+          "adaptWithVariant": true,
+          "weight": 1,
+          "side": "droite"
+        },
+        {
+          "poseId": "virabhadrasana2",
+          "fullCue": "Pose le pied droite devant et ouvre les bras en guerrier deux.",
+          "easyCue": "Réduis la largeur de la fente et garde le genou souple.",
+          "cue": "Pose le pied droite devant et ouvre les bras en guerrier deux.",
+          "adaptWithVariant": true,
+          "weight": 1,
+          "side": "droite"
+        },
+        {
+          "poseId": "utthita-parsvakonasana",
+          "fullCue": "Pose la main sur une brique ou au sol et allonge le flanc.",
+          "easyCue": "Pose l’avant-bras sur la cuisse avant, main libre sur la hanche.",
+          "cue": "Pose la main sur une brique ou au sol et allonge le flanc.",
+          "adaptWithVariant": true,
+          "weight": 1,
+          "side": "droite"
+        },
+        {
+          "poseId": "baddha-parsvakonasana",
+          "fullCue": "Passe le bras sous la cuisse avant et rapproche les mains derrière le dos, éventuellement avec une sangle.",
+          "easyCue": "Reste dans l’angle latéral avec l’avant-bras sur la cuisse, sans liaison.",
+          "cue": "Passe le bras sous la cuisse avant et rapproche les mains derrière le dos, éventuellement avec une sangle.",
+          "adaptWithVariant": true,
+          "weight": 1,
+          "side": "droite"
+        },
+        {
+          "poseId": "svarga-dvijasana",
+          "fullCue": "Rapproche les pieds, charge la jambe gauche, redresse-toi genou droite plié. Tends seulement si stable. Après quelques respirations, replie et repose le pied.",
+          "easyCue": "Sans forcer la liaison, rapproche les pieds et garde les orteils au sol, ou redresse-toi genou plié si stable. Repose le pied après quelques respirations.",
+          "cue": "Rapproche les pieds, charge la jambe gauche, redresse-toi genou droite plié. Tends seulement si stable. Après quelques respirations, replie et repose le pied.",
+          "adaptWithVariant": true,
+          "weight": 1,
+          "side": "droite"
+        },
+        {
+          "poseId": "tadasana",
+          "fullCue": "Reviens sur tes deux pieds, relâche les mains et respire.",
+          "easyCue": "Reste sur tes deux pieds, les épaules relâchées.",
+          "cue": "Reviens sur tes deux pieds, relâche les mains et respire.",
+          "adaptWithVariant": true,
+          "weight": 1,
+          "side": "droite"
+        },
+        {
+          "poseId": "vrksasana",
+          "fullCue": "Prends appui sur la jambe droite, pied libre contre le mollet ou la cuisse, jamais le genou.",
+          "easyCue": "Garde les orteils du pied gauche au sol, près d’un mur.",
+          "cue": "Prends appui sur la jambe droite, pied libre contre le mollet ou la cuisse, jamais le genou.",
+          "adaptWithVariant": true,
+          "weight": 1,
+          "side": "gauche"
+        },
+        {
+          "poseId": "virabhadrasana2",
+          "fullCue": "Pose le pied gauche devant et ouvre les bras en guerrier deux.",
+          "easyCue": "Réduis la largeur de la fente et garde le genou souple.",
+          "cue": "Pose le pied gauche devant et ouvre les bras en guerrier deux.",
+          "adaptWithVariant": true,
+          "weight": 1,
+          "side": "gauche"
+        },
+        {
+          "poseId": "utthita-parsvakonasana",
+          "fullCue": "Pose la main sur une brique ou au sol et allonge le flanc.",
+          "easyCue": "Pose l’avant-bras sur la cuisse avant, main libre sur la hanche.",
+          "cue": "Pose la main sur une brique ou au sol et allonge le flanc.",
+          "adaptWithVariant": true,
+          "weight": 1,
+          "side": "gauche"
+        },
+        {
+          "poseId": "baddha-parsvakonasana",
+          "fullCue": "Passe le bras sous la cuisse avant et rapproche les mains derrière le dos, éventuellement avec une sangle.",
+          "easyCue": "Reste dans l’angle latéral avec l’avant-bras sur la cuisse, sans liaison.",
+          "cue": "Passe le bras sous la cuisse avant et rapproche les mains derrière le dos, éventuellement avec une sangle.",
+          "adaptWithVariant": true,
+          "weight": 1,
+          "side": "gauche"
+        },
+        {
+          "poseId": "svarga-dvijasana",
+          "fullCue": "Rapproche les pieds, charge la jambe droite, redresse-toi genou gauche plié. Tends seulement si stable. Après quelques respirations, replie et repose le pied.",
+          "easyCue": "Sans forcer la liaison, rapproche les pieds et garde les orteils au sol, ou redresse-toi genou plié si stable. Repose le pied après quelques respirations.",
+          "cue": "Rapproche les pieds, charge la jambe droite, redresse-toi genou gauche plié. Tends seulement si stable. Après quelques respirations, replie et repose le pied.",
+          "adaptWithVariant": true,
+          "weight": 1,
+          "side": "gauche"
+        },
+        {
+          "poseId": "tadasana",
+          "fullCue": "Reviens sur tes deux pieds, relâche les mains et respire.",
+          "easyCue": "Reste sur tes deux pieds, les épaules relâchées.",
+          "cue": "Reviens sur tes deux pieds, relâche les mains et respire.",
+          "adaptWithVariant": true,
+          "weight": 1,
+          "side": "gauche"
+        },
+        {
+          "poseId": "balasana",
+          "fullCue": "Descends à genoux avec contrôle, recule le bassin et repose le front sur un support.",
+          "easyCue": "Installe des coussins ou reste assis si les genoux sont sensibles.",
+          "cue": "Descends à genoux avec contrôle, recule le bassin et repose le front sur un support.",
+          "adaptWithVariant": true,
+          "weight": 1
+        },
+        {
+          "poseId": "savasana",
+          "fullCue": "Allonge-toi et laisse la respiration redevenir naturelle. Merci pour cette pratique.",
+          "easyCue": "Allonge-toi avec un coussin sous les genoux, ou reste assis confortablement.",
+          "cue": "Allonge-toi et laisse la respiration redevenir naturelle. Merci pour cette pratique.",
+          "adaptWithVariant": true,
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "advancedPoses": [
+    {
+      "id": "utthita-parsvakonasana",
+      "nom": "Angle latéral étendu",
+      "sanskrit": "Utthita Pārśvakoṇāsana",
+      "niveau": "Intermédiaire",
+      "focus": "Hanches et stabilité",
+      "instructions": "Depuis le guerrier II, garde le genou avant dans l’axe du pied. Pose la main sur une brique ou au sol, à côté du pied avant. Allonge l’autre bras au-dessus de la tête, sans écraser le flanc.",
+      "prudence": "Ne force ni le genou ni le bas du dos. Réduis la fente si nécessaire.",
+      "advanced": true
+    },
+    {
+      "id": "baddha-parsvakonasana",
+      "nom": "Angle latéral lié",
+      "sanskrit": "Baddha Utthita Pārśvakoṇāsana",
+      "niveau": "Avancé",
+      "focus": "Ouverture des épaules et des hanches",
+      "instructions": "Depuis l’angle latéral, passe le bras inférieur sous la cuisse avant et l’autre derrière le dos. Rapproche les mains sans tirer ; utilise une sangle si besoin. Garde les deux pieds ancrés et la poitrine ouverte.",
+      "prudence": "Ne force jamais la liaison. Reviens à l’angle latéral simple si l’épaule, le dos ou le genou deviennent sensibles.",
+      "advanced": true
+    },
+    {
+      "id": "svarga-dvijasana",
+      "nom": "Oiseau de paradis",
+      "sanskrit": "Svarga Dvijāsana",
+      "niveau": "Avancé",
+      "focus": "Équilibre, hanches et souplesse",
+      "instructions": "Depuis l’angle latéral lié, rapproche le pied arrière du pied avant. Transfère le poids vers la jambe non liée. Redresse-toi lentement, genou lié plié. Si tu es stable, tends progressivement la jambe levée, sans forcer. Replie-la puis repose le pied avec contrôle avant de défaire la liaison.",
+      "prudence": "Pratique près d’un appui stable, sur un sol dégagé. Garde la jambe levée pliée si nécessaire. Tiens seulement quelques respirations puis repose le pied. Arrête en cas de douleur, vertige ou instabilité ; évite la posture en cas de blessure ou douleur active au dos, à l’épaule, à la hanche ou au genou.",
+      "advanced": true
     }
   ]
 }

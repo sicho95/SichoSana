@@ -70,7 +70,7 @@ class YogaCurriculumValidation(unittest.TestCase):
         guide=json.loads((ROOT/'static/data/pose-guidance.json').read_text(encoding='utf-8'))
         original=json.loads((ROOT/'static/data/yoga.json').read_text(encoding='utf-8'))
         api=json.loads((ROOT/'static/data/yoga-api-library.json').read_text(encoding='utf-8'))
-        ids={p['id'] for p in original['poses']}
+        ids={p['id'] for p in original['poses']+original.get('advancedPoses',[])}
         api_ids={p['id'] for p in api['poses']}
         self.assertEqual(set(guide['poses']),ids)
         self.assertEqual(len(api['poses']),48)

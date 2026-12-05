@@ -18,7 +18,7 @@ def sha(path):
 def spoken_title(pose, variant=None):
     # Translittération sans diacritiques pour le synthétiseur, graphie savante conservée à l'écran.
     name = pose.get("nom", "").lower()
-    name = {"tadasana":"la ","balasana":"la ","marjaryasana":"le ","adho-mukha":"le ","virabhadrasana2":"le ","bhujangasana":"le ","baddha-konasana":"le ","vrksasana":"l’","anjaneyasana":"la ","paschimottanasana":"la ","supta-matsyendrasana":"la ","setu-bandha":"le ","savasana":"la ","urdhva-hastasana":"les ","uttanasana":"la ","ardha-uttanasana":"la ","phalakasana":"la ","chaturanga":"la ","urdhva-mukha":"le ","ardha-chandra-lateral":"l’","utthita-tadasana":"l’","utkata-konasana":"la ","trikonasana":"le ","parsvottanasana":"la ","skandasana":"la "}.get(pose["id"], "") + name.replace(" ii", " deux")
+    name = {"tadasana":"la ","balasana":"la ","marjaryasana":"le ","adho-mukha":"le ","virabhadrasana2":"le ","bhujangasana":"le ","baddha-konasana":"le ","vrksasana":"l’","anjaneyasana":"la ","paschimottanasana":"la ","supta-matsyendrasana":"la ","setu-bandha":"le ","savasana":"la ","urdhva-hastasana":"les ","uttanasana":"la ","ardha-uttanasana":"la ","phalakasana":"la ","chaturanga":"la ","urdhva-mukha":"le ","ardha-chandra-lateral":"l’","utthita-tadasana":"l’","utkata-konasana":"la ","trikonasana":"le ","parsvottanasana":"la ","skandasana":"la ","utthita-parsvakonasana":"l’","baddha-parsvakonasana":"l’","svarga-dvijasana":"l’"}.get(pose["id"], "") + name.replace(" ii", " deux")
     sanskrit = pose.get("sanskrit", "").replace(" / ", " et ")
     sanskrit = "".join(c for c in unicodedata.normalize("NFD", sanskrit) if not unicodedata.combining(c))
     sanskrit = sanskrit.replace(" II", " deux")
@@ -63,7 +63,7 @@ def clips(catalog, yoga, guidance, salutations, transitions):
     for key,closing in catalog.get('closings',{}).items():
         found.append(('closing_'+key,closing['text'],closing['kind']))
     # Même identité Vivienne pour les consignes de yoga et les méditations.
-    for pose in yoga.get("poses", []):
+    for pose in yoga.get("poses", []) + yoga.get("advancedPoses", []):
         text = (spoken_title(pose) + pose.get("instructions", "") + " " + pose.get("prudence", "")).strip()
         found.append(("pose_" + pose["id"], text, "yoga"))
         progression=guidance.get("poses",{}).get(pose["id"])
@@ -73,13 +73,15 @@ def clips(catalog, yoga, guidance, salutations, transitions):
             found.append(("easy_"+pose["id"],
                           spoken_title(pose,"easy")+progression["facile"], "yoga"))
             found.append(("learn_full_"+pose["id"], spoken_title(pose)+pose["instructions"]+" "+progression["respiration"]+" "+progression["alignement"]+" "+progression["prudence"], "yoga"))
+            for i, stage in enumerate(progression.get("learningSteps", [])):
+                found.append(("learn_stage_"+pose["id"]+"_"+str(i).zfill(2), stage["text"], "yoga"))
             for variant in ("full","easy"):
                 found.append(("hold_"+pose["id"]+"_"+variant, progression["hold"][variant], "yoga"))
                 coaching=progression["coach"]
                 found.append(("coach_setup_"+pose["id"]+"_"+variant, spoken_title(pose,variant)+coaching["setup"][variant],"yoga"))
                 for i,text in enumerate(coaching["prompts"][variant]):
                     found.append(("coach_"+pose["id"]+"_"+variant+"_"+str(i),text,"yoga"))
-    pose_index = {p["id"]: p for p in yoga["poses"] + salutations.get("extraPoses", [])}
+    pose_index = {p["id"]: p for p in yoga["poses"] + yoga.get("advancedPoses", []) + salutations.get("extraPoses", [])}
     for key, variants in transitions["routes"].items():
         start, end = key.split(">")
         for variant in ("full", "easy"):
@@ -95,7 +97,7 @@ def clips(catalog, yoga, guidance, salutations, transitions):
                 cue = step.get("easyCue" if variant == "easy" else "fullCue") or step.get("cue", "")
                 # Sauf dérogation douce (cobra / genoux), la consigne reste identique.
                 pose = pose_index[pose_id]
-                text = (spoken_title(pose, variant if pose_id != step["poseId"] else None)+cue).strip()
+                text = (spoken_title(pose, variant if pose_id != step["poseId"] or step.get("adaptWithVariant") else None)+cue).strip()
                 found.append(("salutation_"+routine["id"]+"_"+str(i).zfill(2)+"_"+variant, text, "yoga"))
     if len(set(k for k, _, _ in found)) != len(found):
         raise ValueError("Segments vocaux en doublon")

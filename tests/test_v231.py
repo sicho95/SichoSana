@@ -113,4 +113,7 @@ class PeriodTests(unittest.TestCase):
         for r in yoga['sequences']:
             required=set(r['poseIds'] if r.get('timedCoaching') else [x['poseId'] for x in r['steps']])
             self.assertEqual(set(r['fullPrerequisites']),required)
-            self.assertEqual(set(r['easyPrerequisites']),required)
+            if r['id']=='envol-oiseau-paradis':
+                self.assertEqual(set(r['easyPrerequisites']),required-{'svarga-dvijasana','baddha-parsvakonasana'})
+            else:
+                self.assertEqual(set(r['easyPrerequisites']),required)
