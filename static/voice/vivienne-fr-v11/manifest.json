@@ -10,8 +10,8 @@
   "sourceIdentity": "ResurGo_Fitness Running female coach v2",
   "status": "candidate-awaiting-damien-audition",
   "catalogSha256": "4b96d0bdef703421a2b2ad8ac29d98c42ec4635e3d9323efc5881458310e4ee1",
-  "yogaCatalogSha256": "cf2dbef20fa9d5c043eacdb189e961c9e5224a380072fb72cd4e452d51bbb2be",
-  "guidanceSha256": "905cc15150f0c942d7480ba6b8c750342a17b64dcd0f14c35cdd4fd8720ada36",
+  "yogaCatalogSha256": "2b957133dbb3500a8cc113bb7d70883c1d73efcbf542dc10f24a3f52289e17ff",
+  "guidanceSha256": "de5f38995603449a2ca8436be285c7b0be7d655c4a8e66ef5f7f3d026e1e15a6",
   "salutationsSha256": "0c63738fb5a8071ddde143c07e2238cf4e870981eb297bcfd12154bd9a9d4369",
   "transitionsSha256": "08870336a46dbb02641989f4886ae5303279f72bc91e9df4afd702069dd15dc4",
   "files": {
@@ -273,6 +273,78 @@
       "bytes": 41184,
       "textSha256": "51a826df4ae1e2ce8c2920e369f281f3c6a5a7d1aba398502b7f56df7b2146cb",
       "durationSeconds": 6.864,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_baddha-parsvakonasana_easy_0": {
+      "src": "coach_baddha-parsvakonasana_easy_0.mp3",
+      "sha256": "e3065b36fba9557f3bfd34cf3b952e054ea53bb018abc6d812aa9b26aec768d0",
+      "bytes": 23328,
+      "textSha256": "ac5b3ea02ead6dbb07f87e48558ff1e94010bdaaeb340c885077eb95e451cdb0",
+      "durationSeconds": 3.888,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_baddha-parsvakonasana_easy_1": {
+      "src": "coach_baddha-parsvakonasana_easy_1.mp3",
+      "sha256": "3872fdb0d4b6b30e9d8b22e93c67c002a1573ae91c2461dd4dfd99cca34213aa",
+      "bytes": 22032,
+      "textSha256": "4ccfb977876394bd1dfc97e8d9a19a5450c7fc9bd70f217aef3eb3d87dbf4f24",
+      "durationSeconds": 3.672,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_baddha-parsvakonasana_easy_2": {
+      "src": "coach_baddha-parsvakonasana_easy_2.mp3",
+      "sha256": "ff6bf6d7a09d422812bd806c9866700425654316c8586b1b7c14051add234305",
+      "bytes": 18144,
+      "textSha256": "736bbd8a932db1bc264235dfc2868f669a2d5d72d6a4ebdca631a10abc533745",
+      "durationSeconds": 3.024,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_baddha-parsvakonasana_easy_3": {
+      "src": "coach_baddha-parsvakonasana_easy_3.mp3",
+      "sha256": "0bcd0ec8ac56926c053bdbe52b54a8337af12e81e1c7be2c2caa509f272c4510",
+      "bytes": 20016,
+      "textSha256": "6b003401285c5d6aa3daa81b7547aee3830265763dc27bc1535fc3e2671e7459",
+      "durationSeconds": 3.336,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_baddha-parsvakonasana_full_0": {
+      "src": "coach_baddha-parsvakonasana_full_0.mp3",
+      "sha256": "ffd471cf906933bdc3024f9774909aaa8d010d2b74b35a3438494ac7d3d4b17a",
+      "bytes": 18720,
+      "textSha256": "1f915dca85737e17aa10543e11c673a9b252b5f1b3d038518425019aa87b7eef",
+      "durationSeconds": 3.12,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_baddha-parsvakonasana_full_1": {
+      "src": "coach_baddha-parsvakonasana_full_1.mp3",
+      "sha256": "08d1b4d916f5fb1c915d5298903605f2870f574600e124b97deadcb7393ec749",
+      "bytes": 23184,
+      "textSha256": "315b93397b7c6b4ff6c1916372d2ad28822acb815aefcf2919cd6933f838c5c5",
+      "durationSeconds": 3.864,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_baddha-parsvakonasana_full_2": {
+      "src": "coach_baddha-parsvakonasana_full_2.mp3",
+      "sha256": "101d80fdaccdc0f29b1309839864c89406eb32b1397da603114d7710d7f7b3ac",
+      "bytes": 20880,
+      "textSha256": "5b946ecde172b25e0c9d7503b94f88937e82dbb7e82f99339bcf3cb9c70b190c",
+      "durationSeconds": 3.48,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_baddha-parsvakonasana_full_3": {
+      "src": "coach_baddha-parsvakonasana_full_3.mp3",
+      "sha256": "e70b7cde71eac32bc9cd28c20b6226a89d022f9c07e050533dac4123639d69c5",
+      "bytes": 24624,
+      "textSha256": "077398c351cc1f92bb68693f27d6d5b18342851305ce47b74dd1bca4708211b4",
+      "durationSeconds": 4.104,
       "kind": "yoga",
       "rate": "-22%"
     },
@@ -762,6 +834,24 @@
       "kind": "yoga",
       "rate": "-22%"
     },
+    "coach_setup_baddha-parsvakonasana_easy": {
+      "src": "coach_setup_baddha-parsvakonasana_easy.mp3",
+      "sha256": "a9f7e3992731e3dd9ce226829a89dcc97d7cddfd634d2a280d9ccb048831da2d",
+      "bytes": 83952,
+      "textSha256": "691f44b2fb529ed7c23b06afb29c8358468a7444d3c841d4e566b5e09187a6ef",
+      "durationSeconds": 13.992,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_setup_baddha-parsvakonasana_full": {
+      "src": "coach_setup_baddha-parsvakonasana_full.mp3",
+      "sha256": "61a918accf66ef1d6d21346178042e10a5cf02693fa0bc1311ffacb27e232163",
+      "bytes": 92304,
+      "textSha256": "2aac9896f3d0b0899310fbfc682b6c1ca1051e5014d0a3cde64be3621472138d",
+      "durationSeconds": 15.384,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
     "coach_setup_balasana_easy": {
       "src": "coach_setup_balasana_easy.mp3",
       "sha256": "bdab88ed0e7c8fdef0451d5e275bddb645cd2cfee1109b3e588ad3b842380233",
@@ -888,6 +978,24 @@
       "kind": "yoga",
       "rate": "-22%"
     },
+    "coach_setup_svarga-dvijasana_easy": {
+      "src": "coach_setup_svarga-dvijasana_easy.mp3",
+      "sha256": "f750ac5bb6a06e6b92a74c41873a4d000b3c494fbb0934a5003bc8ed48824378",
+      "bytes": 83808,
+      "textSha256": "843bb4e9d768002aa58248c495cb55c6353706774c231ab41233ea7a3c764008",
+      "durationSeconds": 13.968,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_setup_svarga-dvijasana_full": {
+      "src": "coach_setup_svarga-dvijasana_full.mp3",
+      "sha256": "61f4418bf5390cadc91d9b8d002ef29763cdf9cdbf5042e8cfce61f5c027a2ce",
+      "bytes": 76896,
+      "textSha256": "8de91f227a14a517b1e8c40e51b8b80ecb653b97ad19a596caa69692d9e46bcf",
+      "durationSeconds": 12.816,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
     "coach_setup_tadasana_easy": {
       "src": "coach_setup_tadasana_easy.mp3",
       "sha256": "c95928423a0490119042d8d520f86bd0be90970cbb8d9fc25e9040dcfde5b9a7",
@@ -903,6 +1011,24 @@
       "bytes": 56736,
       "textSha256": "cd8a4d97cd21f3fe083f5f04c80a2845bbb28fdd3f8e6400ea7b01cbfaae1bd3",
       "durationSeconds": 9.456,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_setup_utthita-parsvakonasana_easy": {
+      "src": "coach_setup_utthita-parsvakonasana_easy.mp3",
+      "sha256": "7c52c9364163a3493056181e12852ca3dea62a04629f349cb7f84715aabbb6ef",
+      "bytes": 83808,
+      "textSha256": "3789ca8547cc32d6c1598c3d1f0eaa00befef9a7c261ad3ff6a8c3cae4732fab",
+      "durationSeconds": 13.968,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_setup_utthita-parsvakonasana_full": {
+      "src": "coach_setup_utthita-parsvakonasana_full.mp3",
+      "sha256": "117958a4030043de19905eb63db51f626971a3d2e4a1088cf0a7e5302d87aaab",
+      "bytes": 84528,
+      "textSha256": "54098b2e20e461eecb57dcb5ada2b6398fde6f820a8d0a4a586ef0ef34a46138",
+      "durationSeconds": 14.088,
       "kind": "yoga",
       "rate": "-22%"
     },
@@ -1014,6 +1140,78 @@
       "kind": "yoga",
       "rate": "-22%"
     },
+    "coach_svarga-dvijasana_easy_0": {
+      "src": "coach_svarga-dvijasana_easy_0.mp3",
+      "sha256": "e890feaa51860836569841626b417fd02add453d125a07d0dbf40f8fb583fc47",
+      "bytes": 27216,
+      "textSha256": "8603dee08c05d3f7ccad1a7c5798fef404653fb149afbb0aa6bac2c08c05edc3",
+      "durationSeconds": 4.536,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_svarga-dvijasana_easy_1": {
+      "src": "coach_svarga-dvijasana_easy_1.mp3",
+      "sha256": "45d5ed04e909df17a7cbb066222f2c8eb9b53328abdb0f3cc3f9a486088d76e3",
+      "bytes": 19728,
+      "textSha256": "adcf8a9a4eb8514f4e8bab75aadd91cebd0a0b72f8fb0c08eab0ad59f9734308",
+      "durationSeconds": 3.288,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_svarga-dvijasana_easy_2": {
+      "src": "coach_svarga-dvijasana_easy_2.mp3",
+      "sha256": "1b49e277162d1e67da3dc32e44dd220488901fda91614f4c698d927ee5514139",
+      "bytes": 23616,
+      "textSha256": "65d3a8025924e9f5a08f3918d0a782d79d998351d8fce59171c71c4529d20c1a",
+      "durationSeconds": 3.936,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_svarga-dvijasana_easy_3": {
+      "src": "coach_svarga-dvijasana_easy_3.mp3",
+      "sha256": "01d3a1e89cefb4d9f8e7a998512249a9e288e617645224615eb1383222ab404b",
+      "bytes": 20592,
+      "textSha256": "cfb5c96decdd4ce75824a397f9a949a999dc32146d486fdd495a20bf3bd02864",
+      "durationSeconds": 3.432,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_svarga-dvijasana_full_0": {
+      "src": "coach_svarga-dvijasana_full_0.mp3",
+      "sha256": "50f2b3fddd4992ba4aec49c06aeacd17b56f09cdf169c68cd4bef0b090fc9aca",
+      "bytes": 32544,
+      "textSha256": "48a1bc4611e2689a048235185223d55a04fc26d67f58755cfdf29d1d1ad1054c",
+      "durationSeconds": 5.424,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_svarga-dvijasana_full_1": {
+      "src": "coach_svarga-dvijasana_full_1.mp3",
+      "sha256": "c201df3acfbca2766f2a434978b82af7a92ea6562258d5fd9fe073415197bf2a",
+      "bytes": 32112,
+      "textSha256": "8480f5119e11230afbb8da2170c6efd80c59c30baf7087016d914ab1bc4ce7a9",
+      "durationSeconds": 5.352,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_svarga-dvijasana_full_2": {
+      "src": "coach_svarga-dvijasana_full_2.mp3",
+      "sha256": "e7420f2271e8279804c6ec205be2e74de9d526c3a02c79831a813e86e81fc163",
+      "bytes": 26784,
+      "textSha256": "70519d3f634b1a5518ca9cbfcd3f6ba8c70ca859bd83bae916c11dc8c87d694b",
+      "durationSeconds": 4.464,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_svarga-dvijasana_full_3": {
+      "src": "coach_svarga-dvijasana_full_3.mp3",
+      "sha256": "d615e8aed5c32c7ec233e71c4d81eaa59d2ab20f37531130913ae25a9380b3e6",
+      "bytes": 29088,
+      "textSha256": "9cb3010ffbd93eddb64540d868c6ef977c3dd20e46d9421220938baad4f2aa48",
+      "durationSeconds": 4.848,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
     "coach_tadasana_easy_0": {
       "src": "coach_tadasana_easy_0.mp3",
       "sha256": "50b31101b861dbafe1be27c7e828a5e7cc76fc488ab893a67955238038bb2aa9",
@@ -1083,6 +1281,78 @@
       "bytes": 30816,
       "textSha256": "220dfe49702d7d5455f53310734b75aef3d48c446b9a0915f13e6459387e9a60",
       "durationSeconds": 5.136,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_utthita-parsvakonasana_easy_0": {
+      "src": "coach_utthita-parsvakonasana_easy_0.mp3",
+      "sha256": "fc4407940fa82ab5e2627cdd8b93461deccd37c8fbd17a14e88f89370463ef5f",
+      "bytes": 20016,
+      "textSha256": "3cc95452d8a33b440cabdf549c2d0af3ba579a68025f42ffc0e77287994ddf21",
+      "durationSeconds": 3.336,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_utthita-parsvakonasana_easy_1": {
+      "src": "coach_utthita-parsvakonasana_easy_1.mp3",
+      "sha256": "723a481b12e925eca90cf70423afc931350291239f21c42b438252cceeafd35b",
+      "bytes": 22320,
+      "textSha256": "dbd2247ba8456bedc74e59657ebd433ef9982826dd14daf403072525118132a3",
+      "durationSeconds": 3.72,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_utthita-parsvakonasana_easy_2": {
+      "src": "coach_utthita-parsvakonasana_easy_2.mp3",
+      "sha256": "fb20d604a6d2faf1adc7a881039c57e013fa7e0b079518ff3c2668e0b3cafcd8",
+      "bytes": 22608,
+      "textSha256": "1c3b54877d0401795be53b51bbc949e9858fa701f07a0fbbed35c51456653734",
+      "durationSeconds": 3.768,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_utthita-parsvakonasana_easy_3": {
+      "src": "coach_utthita-parsvakonasana_easy_3.mp3",
+      "sha256": "cc52b8f66a99b827486a07c16ac26f946fa02f59df20e69366c97060167111dc",
+      "bytes": 20304,
+      "textSha256": "121a1b0ce04fe4f94df8740818e424ee4ab860b994e011621e02f2fcd2d82e7a",
+      "durationSeconds": 3.384,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_utthita-parsvakonasana_full_0": {
+      "src": "coach_utthita-parsvakonasana_full_0.mp3",
+      "sha256": "f201fbe517a37a640e9c08e991644a13d4e27818966cc4cc3624d5431f8b1d3b",
+      "bytes": 21456,
+      "textSha256": "3a764d64c98c57e8c56caff7140a02c64df28ab00ebd5694d531c05e19c1ca9d",
+      "durationSeconds": 3.576,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_utthita-parsvakonasana_full_1": {
+      "src": "coach_utthita-parsvakonasana_full_1.mp3",
+      "sha256": "52f2e7f2b779dda6f6a9dd524b70a5441b6d2c6925a863039a534ffcff5d6f2c",
+      "bytes": 21600,
+      "textSha256": "0821b96feafabd8a3f09cf5e76478ea59f47b6eea74de5efbf71d6a261906c62",
+      "durationSeconds": 3.6,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_utthita-parsvakonasana_full_2": {
+      "src": "coach_utthita-parsvakonasana_full_2.mp3",
+      "sha256": "c84bdb9e744888ab5608473f0c46b36cecfc417f8f94bb5b9e7a4c60a4fe607d",
+      "bytes": 24048,
+      "textSha256": "44ba22eb9c48a30c89691a3c941405fc63110a6234cbface9dd048b84819af04",
+      "durationSeconds": 4.008,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "coach_utthita-parsvakonasana_full_3": {
+      "src": "coach_utthita-parsvakonasana_full_3.mp3",
+      "sha256": "ce9489ac5770a2bb68b2c510efa239908560648955d05f33ef3eb9943ad40704",
+      "bytes": 16848,
+      "textSha256": "bf71761b17774d09dd7f785d902bcdb5743e9c5fcf1d449c0c90b27d4b53b4e9",
+      "durationSeconds": 2.808,
       "kind": "yoga",
       "rate": "-22%"
     },
@@ -1257,6 +1527,15 @@
       "kind": "yoga",
       "rate": "-22%"
     },
+    "easy_baddha-parsvakonasana": {
+      "src": "easy_baddha-parsvakonasana.mp3",
+      "sha256": "0664630bacbf35d5b83c33f67c6d2b186cd72a50a79285897eb99c7bfdbeb9cc",
+      "bytes": 119664,
+      "textSha256": "10cb2c1b0c0c4e46195a1a89c7b9dff66d36d0bdd3833306c0d4c882695e4a30",
+      "durationSeconds": 19.944,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
     "easy_balasana": {
       "src": "easy_balasana.mp3",
       "sha256": "46fc225698599bd5f2f3ad786cbafe40567e69ceaa6fddd6772d4199af9ba4fd",
@@ -1320,12 +1599,30 @@
       "kind": "yoga",
       "rate": "-22%"
     },
+    "easy_svarga-dvijasana": {
+      "src": "easy_svarga-dvijasana.mp3",
+      "sha256": "761c1a183a7628fd63b24911b087195d32a3adc700bc014751eee5c5b3c638f5",
+      "bytes": 140544,
+      "textSha256": "4a9cb8dc5f3f35007076d112fefddd927276015b10101e84befeafa6098adbb4",
+      "durationSeconds": 23.424,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
     "easy_tadasana": {
       "src": "easy_tadasana.mp3",
       "sha256": "d933445adf447065cb455def15e2ac0d24c4ac66ee8cb0c6110fef8186c5769a",
       "bytes": 94464,
       "textSha256": "e230b89a2cb87a713e817dda651ba8e58db0ea9cdf3a4fa5d7596a86ab670d3e",
       "durationSeconds": 15.744,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "easy_utthita-parsvakonasana": {
+      "src": "easy_utthita-parsvakonasana.mp3",
+      "sha256": "348a7c4f1092a4f24d13607d5a507004298eed6f729ea03554c9f15365a37851",
+      "bytes": 115344,
+      "textSha256": "7dbce79e1aab7a478c17c29ed42a87bfe99a3c59623481d26771b0cf070dd4d5",
+      "durationSeconds": 19.224,
       "kind": "yoga",
       "rate": "-22%"
     },
@@ -1398,6 +1695,24 @@
       "bytes": 34272,
       "textSha256": "2890fd17665495d6932e7b95f6b92d19ec08ff0896b0fbbc3d555f7886810541",
       "durationSeconds": 5.712,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_baddha-parsvakonasana_easy": {
+      "src": "hold_baddha-parsvakonasana_easy.mp3",
+      "sha256": "01e8c835f5606484d17a54b9158458b51023e0eb1ea6ddc0d18ed0f57c22c7d1",
+      "bytes": 23328,
+      "textSha256": "ac5b3ea02ead6dbb07f87e48558ff1e94010bdaaeb340c885077eb95e451cdb0",
+      "durationSeconds": 3.888,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_baddha-parsvakonasana_full": {
+      "src": "hold_baddha-parsvakonasana_full.mp3",
+      "sha256": "0e0908b2f7207e12813ccef7bf5cb8f8607abb9f34fed1cf9222b644ff3fb92f",
+      "bytes": 18720,
+      "textSha256": "1f915dca85737e17aa10543e11c673a9b252b5f1b3d038518425019aa87b7eef",
+      "durationSeconds": 3.12,
       "kind": "yoga",
       "rate": "-22%"
     },
@@ -1527,6 +1842,24 @@
       "kind": "yoga",
       "rate": "-22%"
     },
+    "hold_svarga-dvijasana_easy": {
+      "src": "hold_svarga-dvijasana_easy.mp3",
+      "sha256": "a60fd1205e4f8068daa1c36c959601c72856b96368ad29b710e073f7c50038ad",
+      "bytes": 27216,
+      "textSha256": "8603dee08c05d3f7ccad1a7c5798fef404653fb149afbb0aa6bac2c08c05edc3",
+      "durationSeconds": 4.536,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_svarga-dvijasana_full": {
+      "src": "hold_svarga-dvijasana_full.mp3",
+      "sha256": "ab1d2ac01325881e9221afa0e0829192022808e318153d12890fa67a45b0ccc3",
+      "bytes": 32544,
+      "textSha256": "48a1bc4611e2689a048235185223d55a04fc26d67f58755cfdf29d1d1ad1054c",
+      "durationSeconds": 5.424,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
     "hold_tadasana_easy": {
       "src": "hold_tadasana_easy.mp3",
       "sha256": "bbf094dacde8ff5778f6d479b2e9298bcdb6708e880268d7e1852ed08ea91d40",
@@ -1542,6 +1875,24 @@
       "bytes": 34848,
       "textSha256": "87a2e787d8261979f110e75fa62198e985c676d1d9b47497b327d65a0fcc8907",
       "durationSeconds": 5.808,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_utthita-parsvakonasana_easy": {
+      "src": "hold_utthita-parsvakonasana_easy.mp3",
+      "sha256": "0ce0dd23adf5efc4b307d3253e3330ee5bc60988c396a5f89d0848e430e5ed74",
+      "bytes": 20016,
+      "textSha256": "3cc95452d8a33b440cabdf549c2d0af3ba579a68025f42ffc0e77287994ddf21",
+      "durationSeconds": 3.336,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "hold_utthita-parsvakonasana_full": {
+      "src": "hold_utthita-parsvakonasana_full.mp3",
+      "sha256": "8f4b9ae6a775f21f91f4e33b1d8ee4eba2dc15bfcc0bad0e14dd0f703c00b305",
+      "bytes": 21456,
+      "textSha256": "3a764d64c98c57e8c56caff7140a02c64df28ab00ebd5694d531c05e19c1ca9d",
+      "durationSeconds": 3.576,
       "kind": "yoga",
       "rate": "-22%"
     },
@@ -1851,6 +2202,15 @@
       "kind": "yoga",
       "rate": "-22%"
     },
+    "learn_full_baddha-parsvakonasana": {
+      "src": "learn_full_baddha-parsvakonasana.mp3",
+      "sha256": "7503fae4cc2398884e66c4c219966df447893c2894f1a9a0ee2f6ebb3ebef6d9",
+      "bytes": 288288,
+      "textSha256": "9b3df291623be6bc6f4726ffb373dcd299f6fe8b643c7b90300dfb425daafc14",
+      "durationSeconds": 48.048,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
     "learn_full_balasana": {
       "src": "learn_full_balasana.mp3",
       "sha256": "52dfaccee64cb3b1fcff7d200ebd4bebfb0f0d5e701e73d51c12d13aca60d2a0",
@@ -1914,12 +2274,30 @@
       "kind": "yoga",
       "rate": "-22%"
     },
+    "learn_full_svarga-dvijasana": {
+      "src": "learn_full_svarga-dvijasana.mp3",
+      "sha256": "41d583e440329591293fe43f8f38f65c6a09c355240080e5237e7697fcf0b9ca",
+      "bytes": 444240,
+      "textSha256": "6a03fbf094f8a0efbebe0e03bf3f30998d90a41093ad56095223bf120b8fddb9",
+      "durationSeconds": 74.04,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
     "learn_full_tadasana": {
       "src": "learn_full_tadasana.mp3",
       "sha256": "115ffc31a7e2fc5348a71dba06f15a10f75275c7c652e8cd44a8bc1d6d9b3c88",
       "bytes": 151200,
       "textSha256": "46de75f105ec117a2d2b06936a61dc1b83ea3a71998495c5c4cc848dcb4d793f",
       "durationSeconds": 25.2,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_full_utthita-parsvakonasana": {
+      "src": "learn_full_utthita-parsvakonasana.mp3",
+      "sha256": "17654cdec7794fa5bd2f5331f69d8282f3a361075732c8a8640615b8cc313a27",
+      "bytes": 251856,
+      "textSha256": "075852ba5e3d4b24613d742e6dd810649d096e79feed04a544c7111b59927f68",
+      "durationSeconds": 41.976,
       "kind": "yoga",
       "rate": "-22%"
     },
@@ -1938,6 +2316,141 @@
       "bytes": 138816,
       "textSha256": "854f8b300e96f9429a0c6be7f7bac4cd0bf1c64898669f337e8f4ef5f122c528",
       "durationSeconds": 23.136,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_stage_svarga-dvijasana_00": {
+      "src": "learn_stage_svarga-dvijasana_00.mp3",
+      "sha256": "4a06795dd5ba9f68e2dba30a2337eadaccb67c9e900162fa9c5e5622b8ebbad3",
+      "bytes": 63936,
+      "textSha256": "95f183e3e891d392c101f429be3a884f4c98e2c829f7de31b081bae24f682a6f",
+      "durationSeconds": 10.656,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_stage_svarga-dvijasana_01": {
+      "src": "learn_stage_svarga-dvijasana_01.mp3",
+      "sha256": "89182a1a3ce0da04f736d693c23851b8bb1b732b47d78865c4183b0a5196d395",
+      "bytes": 58896,
+      "textSha256": "526e0e589e974f8581fcbd454010860681ad653a658d8bf21c01e45ca553ac1c",
+      "durationSeconds": 9.816,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_stage_svarga-dvijasana_02": {
+      "src": "learn_stage_svarga-dvijasana_02.mp3",
+      "sha256": "e93d3c70c7bcbb9fdd7ed4703cc82ee8d77e955cc2bdbfde6bdbdb715af387f4",
+      "bytes": 64944,
+      "textSha256": "292d599d488b90d1195446ff57e06a66001fc46de73bee4582782769291bdec7",
+      "durationSeconds": 10.824,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_stage_svarga-dvijasana_03": {
+      "src": "learn_stage_svarga-dvijasana_03.mp3",
+      "sha256": "d9268fb8a74800d99adb912a3bdf7d553aeadb8e42775083bf6e196ee70e92fa",
+      "bytes": 63504,
+      "textSha256": "ddabe31dedd419559f8392e5c6c51a4b535456d0ee5051727ba940a03bc44a2a",
+      "durationSeconds": 10.584,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_stage_svarga-dvijasana_04": {
+      "src": "learn_stage_svarga-dvijasana_04.mp3",
+      "sha256": "10780b5b54751d5283a5cc4e4b56d2b561ad709ee8c6f413f624f14ab016dece",
+      "bytes": 86112,
+      "textSha256": "477e22d8e38d386fc4050b7cfc283012ddf2e8355488866e7c5b1dd2ff769189",
+      "durationSeconds": 14.352,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_stage_svarga-dvijasana_05": {
+      "src": "learn_stage_svarga-dvijasana_05.mp3",
+      "sha256": "07ba063a5ee278dc29165ecbb23456166009821a4b3ce8f985b9d50af839d6ad",
+      "bytes": 79920,
+      "textSha256": "ffcce919a1b02d514d9ae40887d22ea33e5ff9bc82382b8d31b8d8ae9c991ba3",
+      "durationSeconds": 13.32,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_stage_svarga-dvijasana_06": {
+      "src": "learn_stage_svarga-dvijasana_06.mp3",
+      "sha256": "cce3b2f2ca74d58116a5aa42f1c16fe3c7d26a0b0b0a96042d94ed5d5d519022",
+      "bytes": 76320,
+      "textSha256": "5ba4b6ca0f0fcbdb919a190f0b30c21bbd974ed106bd5e02763d683a17151333",
+      "durationSeconds": 12.72,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_stage_svarga-dvijasana_07": {
+      "src": "learn_stage_svarga-dvijasana_07.mp3",
+      "sha256": "f3666f1f2139d9163514d2ddf40755eb2852867250183db85c91f9de8d440c78",
+      "bytes": 71280,
+      "textSha256": "f8755a6f2e2c5875813c1c17b3a111d77b200ba264de72785ce93038dd785f7b",
+      "durationSeconds": 11.88,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_stage_svarga-dvijasana_08": {
+      "src": "learn_stage_svarga-dvijasana_08.mp3",
+      "sha256": "c9e8b482bc7678329241f72a1959a3254f9d6f12c843e5948057a7717a2b03e1",
+      "bytes": 64368,
+      "textSha256": "e5f5ba95fa757fb0e6f69248df3175fc0c5e887edd117f02d3d5e55b3ce429d3",
+      "durationSeconds": 10.728,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_stage_svarga-dvijasana_09": {
+      "src": "learn_stage_svarga-dvijasana_09.mp3",
+      "sha256": "2f06651156b085fc14c7dde64fa3726d2d55023b9426a9c1270ed0b76e793134",
+      "bytes": 63216,
+      "textSha256": "0a609d65c5144b1af5494864269547c395fd405ca3727950c82cdca9456c089e",
+      "durationSeconds": 10.536,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_stage_svarga-dvijasana_10": {
+      "src": "learn_stage_svarga-dvijasana_10.mp3",
+      "sha256": "0155555511ca07e747ae8a43c2da97fa445acfcccfff18ead24caaab8c68c6ce",
+      "bytes": 85968,
+      "textSha256": "259c9f5b802b8fbbd57d0cbebc1b8e39ee06c84c4c93b066fb2db0f84bee3a74",
+      "durationSeconds": 14.328,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_stage_svarga-dvijasana_11": {
+      "src": "learn_stage_svarga-dvijasana_11.mp3",
+      "sha256": "72948e82fe9592a6a8b9adbb2cc901d5c269cb40846b699155dcdeab1b2d8054",
+      "bytes": 79776,
+      "textSha256": "4f67a5877f1c576cb1a0dd64a59b1be8adcae892ffcff1add29dcd0fc2631668",
+      "durationSeconds": 13.296,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_stage_svarga-dvijasana_12": {
+      "src": "learn_stage_svarga-dvijasana_12.mp3",
+      "sha256": "21688763c231264eb475145ada487807b8ab67d8dce4de142c250296a464b7f7",
+      "bytes": 76032,
+      "textSha256": "ccf1b952d3256817b3b8f91f38337a99cfbbdae3602ce8544b93fcb1d09cba57",
+      "durationSeconds": 12.672,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_stage_svarga-dvijasana_13": {
+      "src": "learn_stage_svarga-dvijasana_13.mp3",
+      "sha256": "3ffb862e8e01cbd798fc05eb3222d57a7da4745ca07da9d979ae6d4f12dafe23",
+      "bytes": 71280,
+      "textSha256": "f8755a6f2e2c5875813c1c17b3a111d77b200ba264de72785ce93038dd785f7b",
+      "durationSeconds": 11.88,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "learn_stage_svarga-dvijasana_14": {
+      "src": "learn_stage_svarga-dvijasana_14.mp3",
+      "sha256": "42479c4ceb20134c0260e4ddab5b5e10f7562f775ec59aed32f8894875c43fb3",
+      "bytes": 62784,
+      "textSha256": "2107cabe48bf9a1a6360eade0e0253b98aae3b77a0da55aa023ca97be59df232",
+      "durationSeconds": 10.464,
       "kind": "yoga",
       "rate": "-22%"
     },
@@ -10653,6 +11166,15 @@
       "kind": "yoga",
       "rate": "-22%"
     },
+    "pose_baddha-parsvakonasana": {
+      "src": "pose_baddha-parsvakonasana.mp3",
+      "sha256": "1b06afda1444881e3d6e77262c469461416b2a616ac4f05754557b4269aa8987",
+      "bytes": 207504,
+      "textSha256": "77e7a8c566284236bde5e1582e0476d129e834a048d7bd65de34e843dde121a7",
+      "durationSeconds": 34.584,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
     "pose_balasana": {
       "src": "pose_balasana.mp3",
       "sha256": "7a5ce4e3b6b01a852c8c0a673082360fd659e57e0358579db5693f3bb1285988",
@@ -10752,6 +11274,15 @@
       "kind": "yoga",
       "rate": "-22%"
     },
+    "pose_svarga-dvijasana": {
+      "src": "pose_svarga-dvijasana.mp3",
+      "sha256": "571a0a00a8c7e2d70cf590b7346d8ac73059259990ac077cb99cd520b9b2cb08",
+      "bytes": 347904,
+      "textSha256": "b31a97a0e6bcb68f9ba7216f91810dc2cfa152c695b47f9097bbc8fc46b84e80",
+      "durationSeconds": 57.984,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
     "pose_tadasana": {
       "src": "pose_tadasana.mp3",
       "sha256": "7f1abbf54d695f20d0ba5eb2f2997ba660568cf5dfb43d286407ac8cdfb04d37",
@@ -10806,6 +11337,15 @@
       "kind": "yoga",
       "rate": "-22%"
     },
+    "pose_utthita-parsvakonasana": {
+      "src": "pose_utthita-parsvakonasana.mp3",
+      "sha256": "76b35cdeb6184b9424e14ec732dc84ad0b85f23c3952f1b83ef0a621d4039b49",
+      "bytes": 184752,
+      "textSha256": "81b0949195467129f3c52e75d96672c324e0bc40b7027f8553a880b8e32ad33d",
+      "durationSeconds": 30.792,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
     "pose_utthita-tadasana": {
       "src": "pose_utthita-tadasana.mp3",
       "sha256": "9baad96c5b3420b1ee6664d45e426aba355601784dc1e332304f6bbb9127430c",
@@ -10857,6 +11397,15 @@
       "bytes": 69264,
       "textSha256": "d5bd201ed99898abae6ed5fff3b2e85fab2830109552d19db2164767b890ed3d",
       "durationSeconds": 11.544,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "prepare_baddha-parsvakonasana": {
+      "src": "prepare_baddha-parsvakonasana.mp3",
+      "sha256": "4eb212bbee4979d91327cdefc4bddb99f84e6e22d17948b36c69f8aaa003e1c3",
+      "bytes": 128016,
+      "textSha256": "1f4ee8624106f5056f28e45d2538ff5d0d50598dc346654af51556273d743f76",
+      "durationSeconds": 21.336,
       "kind": "yoga",
       "rate": "-22%"
     },
@@ -10923,12 +11472,30 @@
       "kind": "yoga",
       "rate": "-22%"
     },
+    "prepare_svarga-dvijasana": {
+      "src": "prepare_svarga-dvijasana.mp3",
+      "sha256": "5de93393f197fc890c5af9ca1b53613901e6aaf2a0408c59cde7d7c55380aace",
+      "bytes": 128736,
+      "textSha256": "b31d0889817d061d8f21247428759ea592e3d510aebeebf2f7fcf6082f34d2b8",
+      "durationSeconds": 21.456,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
     "prepare_tadasana": {
       "src": "prepare_tadasana.mp3",
       "sha256": "5c960c9c74367f4624e7769f98902cdca10dda7d334c36a5551b36044fb29f3a",
       "bytes": 72288,
       "textSha256": "6cbce10bef73fb7770200f70742e2e4b05c0d3f39eb510972e9cc64d19326edd",
       "durationSeconds": 12.048,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "prepare_utthita-parsvakonasana": {
+      "src": "prepare_utthita-parsvakonasana.mp3",
+      "sha256": "429b59a6d3585fc5cc9a1f9cfe2087888c300773392ebbc8cca50186bdcead5b",
+      "bytes": 115632,
+      "textSha256": "4da72f9f34ac47ce902edb94cf49b087654e38b5aa356316acf86d37222a76a8",
+      "durationSeconds": 19.272,
       "kind": "yoga",
       "rate": "-22%"
     },
@@ -11073,6 +11640,330 @@
       "bytes": 60624,
       "textSha256": "443fe6fa8b5c0b6932e1f9479ca819a921c7940a53b68a3ae9ee13bb6cc418f0",
       "durationSeconds": 10.104,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_00_easy": {
+      "src": "salutation_envol-oiseau-paradis_00_easy.mp3",
+      "sha256": "0e142c9dad3bbee7a30a679e5dafa3cbb3457e743d67d5a9fd73f5d155f62818",
+      "bytes": 66816,
+      "textSha256": "8c2ffecdb922fb5a99c8b7255d50cf8cb0d0a474e21582bc401926b64324fdc9",
+      "durationSeconds": 11.136,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_00_full": {
+      "src": "salutation_envol-oiseau-paradis_00_full.mp3",
+      "sha256": "f4524f74149cfc72f696edf58899b51f1e1d7f415d4d4c16a3a4d41081cf8721",
+      "bytes": 73584,
+      "textSha256": "e29c8972edfc377cf65e5b0fafde666a0aedfcf6425d5394786e0fc086cd6297",
+      "durationSeconds": 12.264,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_01_easy": {
+      "src": "salutation_envol-oiseau-paradis_01_easy.mp3",
+      "sha256": "f72eefc43c907caeddc4106e2741ecaa35cb5dc6ba7570cd2316c8971c0c02cb",
+      "bytes": 79200,
+      "textSha256": "0ab3682d9948dbb4fb8b088e237a5f8e543a7c0517b1d72db87abb0c0bc9544a",
+      "durationSeconds": 13.2,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_01_full": {
+      "src": "salutation_envol-oiseau-paradis_01_full.mp3",
+      "sha256": "9079effa8d86b89d02b5f3467f670848e0d37c57c3bd7d2580d0dcd7ee6f6d63",
+      "bytes": 79056,
+      "textSha256": "89aa5abdb3857099b88f067d1b305d1d0798f4be1b320171a7f69099a94ddb2f",
+      "durationSeconds": 13.176,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_02_easy": {
+      "src": "salutation_envol-oiseau-paradis_02_easy.mp3",
+      "sha256": "7e6df65c086d8b493bcbb1580c673bc69542e652aa2201705d49b6d7ed0e8721",
+      "bytes": 70128,
+      "textSha256": "bd02d9ee95f2e1816302cf0c24fd35fcfd51d29820824edfc15ffc946445a7b6",
+      "durationSeconds": 11.688,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_02_full": {
+      "src": "salutation_envol-oiseau-paradis_02_full.mp3",
+      "sha256": "a9e306838c8853514d418c67e0fb788c4c1ed784bdf3fc52c2ad9b811da47e73",
+      "bytes": 73440,
+      "textSha256": "ede252eede2bebf3474afbc40c58bd247b2938bc6b13d0b40588af2ccb25c103",
+      "durationSeconds": 12.24,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_03_easy": {
+      "src": "salutation_envol-oiseau-paradis_03_easy.mp3",
+      "sha256": "b91879998a7dd6463434dc9d9efaa230fdd2e36b5d0337fcbdb1bf730904c4f5",
+      "bytes": 63648,
+      "textSha256": "59bba7136d30187548282702850f6c1cb7362ffb61c98cdbe21df33c28ebce21",
+      "durationSeconds": 10.608,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_03_full": {
+      "src": "salutation_envol-oiseau-paradis_03_full.mp3",
+      "sha256": "6203721e3d20efafe2ecdd425d7d1b0e0b92cce70dbd0aacaf8ce05386f402f4",
+      "bytes": 71856,
+      "textSha256": "07b800da61f9a5ea68c78d6ce599580f0429712e6a50369d022487f3228e666e",
+      "durationSeconds": 11.976,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_04_easy": {
+      "src": "salutation_envol-oiseau-paradis_04_easy.mp3",
+      "sha256": "613d64b252d1fe37b0f8143fe265be4ccf36ac60a03d2752cc470c48aae9a871",
+      "bytes": 71856,
+      "textSha256": "a922e64b5d09776edbb3f868b0d89278cf320057dd65d2ffe68781577bbbdb1c",
+      "durationSeconds": 11.976,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_04_full": {
+      "src": "salutation_envol-oiseau-paradis_04_full.mp3",
+      "sha256": "7862101d15f1bbd857314bde0bac59cbc8ada96c9092b1d26de39927f6342075",
+      "bytes": 75312,
+      "textSha256": "426ce7a904aa0ff74ef5c36ce75c58af4be3c8f4cd2383e80d60b24fcc14d81b",
+      "durationSeconds": 12.552,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_05_easy": {
+      "src": "salutation_envol-oiseau-paradis_05_easy.mp3",
+      "sha256": "4d18d08a2641d01c069dc35fae011234da2bc8f014eec4c09ae2bb9706ec7f9d",
+      "bytes": 75312,
+      "textSha256": "e0f13a76bec709d7ab3ff888dc4f7d8b9cc59cf9a238f11e9679f6ebc4accc6f",
+      "durationSeconds": 12.552,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_05_full": {
+      "src": "salutation_envol-oiseau-paradis_05_full.mp3",
+      "sha256": "0d0cb61b7685b8c9ef9f57e2f1273cbd942aa9811d367266b7f2b4f80fd4a710",
+      "bytes": 67536,
+      "textSha256": "8ef457001d45e6bd11604ba9e252414ac41d085423ff85c2c4f26f38008f9f7d",
+      "durationSeconds": 11.256,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_06_easy": {
+      "src": "salutation_envol-oiseau-paradis_06_easy.mp3",
+      "sha256": "8c93dc8ba1f1268e3e8e0833a7e38df7d86ce91d5b7ab374bd8ce16bd9295bcc",
+      "bytes": 84960,
+      "textSha256": "e072995620273d58f5488ed9e9f0085bf9e4ffcd46d432b552b458103cae98ee",
+      "durationSeconds": 14.16,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_06_full": {
+      "src": "salutation_envol-oiseau-paradis_06_full.mp3",
+      "sha256": "0f3affc5338b15f70c0413466519c323bac996157c887d223486575ad8c8c284",
+      "bytes": 73152,
+      "textSha256": "ad6d0da462216f2f3c9e7072893e7fda0400eac08b6f95ceea26e6d76e969b69",
+      "durationSeconds": 12.192,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_07_easy": {
+      "src": "salutation_envol-oiseau-paradis_07_easy.mp3",
+      "sha256": "f664327ebdd27372d81d2f8d905f9b838f938cafef740c74efd7c9bb2d02eb2c",
+      "bytes": 92016,
+      "textSha256": "e33758168a49e8833a220d2d76788333ef8ef373dbba59cae048d648cfcfe2eb",
+      "durationSeconds": 15.336,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_07_full": {
+      "src": "salutation_envol-oiseau-paradis_07_full.mp3",
+      "sha256": "b65ebb122d92584a61a26aea6389c1d06ee56ab3356e3f2ced008024652ba4c6",
+      "bytes": 91008,
+      "textSha256": "f5db589dd378da0b757c82037b806e32053502f1cef5dfd1e0228acd8688ca2b",
+      "durationSeconds": 15.168,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_08_easy": {
+      "src": "salutation_envol-oiseau-paradis_08_easy.mp3",
+      "sha256": "31ce7862e47fbde64a689ff0a6d0f654b137b39923153c20b11558f2f6be3a0c",
+      "bytes": 126288,
+      "textSha256": "03557f2a3fc29b7fcd9ac3b6716d35d5177be1de041d3e6bd2bb26f68cdf7506",
+      "durationSeconds": 21.048,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_08_full": {
+      "src": "salutation_envol-oiseau-paradis_08_full.mp3",
+      "sha256": "394d6b475d9e38db22a83c91469d21e0e9b0c2ff9df19965b1a49fae3afa7f2e",
+      "bytes": 127728,
+      "textSha256": "708194b413ef864965876d9dc812fa4fd9d6e78af3083c4e16f12c9736e18d87",
+      "durationSeconds": 21.288,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_09_easy": {
+      "src": "salutation_envol-oiseau-paradis_09_easy.mp3",
+      "sha256": "14a3e9f280f99ec236adca55bd1e260771c6547768c6a1d5ee3de68ef006470e",
+      "bytes": 68688,
+      "textSha256": "926318ff3587325e4b1e5eb24b9fb9a0e1ee19c25b75c5c33a9ea5d470d205f7",
+      "durationSeconds": 11.448,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_09_full": {
+      "src": "salutation_envol-oiseau-paradis_09_full.mp3",
+      "sha256": "70daf2caed21d19d43108c17eb4c0b25bb0ab58a25f4f437d8455149032e2938",
+      "bytes": 63360,
+      "textSha256": "732ac56e5de0632ee6ed4b7691ea0752e019c8cfc6f5758da98ba932f6979efd",
+      "durationSeconds": 10.56,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_10_easy": {
+      "src": "salutation_envol-oiseau-paradis_10_easy.mp3",
+      "sha256": "ca952e3a8b455423a51e7a7d00cf96bd5d030e8631747a808758ab3e8808e905",
+      "bytes": 72144,
+      "textSha256": "b0a428839849bad0eb8d4b699c8dde3ea15deaa958b97852d6b00c648f6a77a2",
+      "durationSeconds": 12.024,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_10_full": {
+      "src": "salutation_envol-oiseau-paradis_10_full.mp3",
+      "sha256": "d9f1def68b95014ce886267229a73fc2b304045a3668d2fe2bb714938291a69b",
+      "bytes": 75456,
+      "textSha256": "c02a108bb48e6c4f0279b11ffd0e3fee32f3f98562b274c138973861b7d8d855",
+      "durationSeconds": 12.576,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_11_easy": {
+      "src": "salutation_envol-oiseau-paradis_11_easy.mp3",
+      "sha256": "3d7792a31a30c1ef89a23ebb092252b4c7f64d126c9b84c22228715037e6ee9e",
+      "bytes": 75312,
+      "textSha256": "e0f13a76bec709d7ab3ff888dc4f7d8b9cc59cf9a238f11e9679f6ebc4accc6f",
+      "durationSeconds": 12.552,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_11_full": {
+      "src": "salutation_envol-oiseau-paradis_11_full.mp3",
+      "sha256": "5708d6437fd6e388b9ac9ee7769fd6b6a44d4a26a6643fe766a678de5d431fe0",
+      "bytes": 66384,
+      "textSha256": "e73fd1fed9e6025ca3b3737419492b653a51fa209d777c2f984a6fc2fb264257",
+      "durationSeconds": 11.064,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_12_easy": {
+      "src": "salutation_envol-oiseau-paradis_12_easy.mp3",
+      "sha256": "ce50db188c4516c303835198f2b7dab4697b273f5ae21e08b8dcc95808e00339",
+      "bytes": 84960,
+      "textSha256": "e072995620273d58f5488ed9e9f0085bf9e4ffcd46d432b552b458103cae98ee",
+      "durationSeconds": 14.16,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_12_full": {
+      "src": "salutation_envol-oiseau-paradis_12_full.mp3",
+      "sha256": "26e1202eb63b91bdef0b4604f1392a8459bdac22ff04bb3d120e9fb3be2f48db",
+      "bytes": 73152,
+      "textSha256": "ad6d0da462216f2f3c9e7072893e7fda0400eac08b6f95ceea26e6d76e969b69",
+      "durationSeconds": 12.192,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_13_easy": {
+      "src": "salutation_envol-oiseau-paradis_13_easy.mp3",
+      "sha256": "4fe3291502059e9670239499eb216e07033b851fa94445ebe00142ba7385c3d9",
+      "bytes": 92016,
+      "textSha256": "e33758168a49e8833a220d2d76788333ef8ef373dbba59cae048d648cfcfe2eb",
+      "durationSeconds": 15.336,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_13_full": {
+      "src": "salutation_envol-oiseau-paradis_13_full.mp3",
+      "sha256": "a3be8ee31bb32c523b21bc39d7596a953ead74515c564dcf21dd34e80c09ecf8",
+      "bytes": 91008,
+      "textSha256": "f5db589dd378da0b757c82037b806e32053502f1cef5dfd1e0228acd8688ca2b",
+      "durationSeconds": 15.168,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_14_easy": {
+      "src": "salutation_envol-oiseau-paradis_14_easy.mp3",
+      "sha256": "4582372dfebcea510cf8480f49fa52578e363daf313231847e15c506e011f806",
+      "bytes": 126288,
+      "textSha256": "03557f2a3fc29b7fcd9ac3b6716d35d5177be1de041d3e6bd2bb26f68cdf7506",
+      "durationSeconds": 21.048,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_14_full": {
+      "src": "salutation_envol-oiseau-paradis_14_full.mp3",
+      "sha256": "dd921f0fc45517d553c08e56e5c6fb0ad5debfeb064b78c4638cfed91b2331ca",
+      "bytes": 127008,
+      "textSha256": "1bdae5bb3a5fc318acd1a0017eabf357f884719389e1838659ab7178b2bdde00",
+      "durationSeconds": 21.168,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_15_easy": {
+      "src": "salutation_envol-oiseau-paradis_15_easy.mp3",
+      "sha256": "0938bbc324d4539ad410faeceba882f3255cdcf5b00684b495717c9fb606c8b4",
+      "bytes": 68688,
+      "textSha256": "926318ff3587325e4b1e5eb24b9fb9a0e1ee19c25b75c5c33a9ea5d470d205f7",
+      "durationSeconds": 11.448,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_15_full": {
+      "src": "salutation_envol-oiseau-paradis_15_full.mp3",
+      "sha256": "4ce07ebc0e2883093a1dcf73bead773985fc2f7fbdc627cbdc37cc07a1792d06",
+      "bytes": 63360,
+      "textSha256": "732ac56e5de0632ee6ed4b7691ea0752e019c8cfc6f5758da98ba932f6979efd",
+      "durationSeconds": 10.56,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_16_easy": {
+      "src": "salutation_envol-oiseau-paradis_16_easy.mp3",
+      "sha256": "50f37d55b723d837d65e01c0da193f2ce855ce4c3c7ecb51a4aa1e12ce5dd5fb",
+      "bytes": 77040,
+      "textSha256": "9f21d97e29783c2294f80862e5c18d39c53e169f54a16e9ecc3352e59dac1422",
+      "durationSeconds": 12.84,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_16_full": {
+      "src": "salutation_envol-oiseau-paradis_16_full.mp3",
+      "sha256": "3ce6c8d1580e9738696827c9c999e216c60870361c29dd3846d11c0978bb70e5",
+      "bytes": 78048,
+      "textSha256": "14732b0c3df799856e8406969bc0ac7e482bf2c1b2404601fe2c4b410efc8c9f",
+      "durationSeconds": 13.008,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_17_easy": {
+      "src": "salutation_envol-oiseau-paradis_17_easy.mp3",
+      "sha256": "adab405fd9066e7dbe46311e843fec95e10c4d78f281fc6d7647c3009cdd3a5d",
+      "bytes": 84672,
+      "textSha256": "423b488626ba0932f5a1524c5de8daebbcfa63466c84d90964903e2873a51b39",
+      "durationSeconds": 14.112,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "salutation_envol-oiseau-paradis_17_full": {
+      "src": "salutation_envol-oiseau-paradis_17_full.mp3",
+      "sha256": "be5acd1f37b368556292b3738e0df757709f9b8edcbee386271bc42c19b553ea",
+      "bytes": 85536,
+      "textSha256": "d98144ca1435b054d3dab50f7da383b1e6625a078cc30de53607db65e8738d2d",
+      "durationSeconds": 14.256,
       "kind": "yoga",
       "rate": "-22%"
     },
