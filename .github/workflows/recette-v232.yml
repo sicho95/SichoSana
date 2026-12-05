@@ -92,7 +92,7 @@ jobs:
           set -eu
           mkdir -p screenshots
           for engine in chromium webkit; do
-          for suite in legacy candidate; do
+          for suite in legacy candidate audio-regression; do
             export SICHOSANA_TEST_MODE=1 SICHOSANA_HOST=127.0.0.1
             export SICHOSANA_PUBLIC_URL=http://127.0.0.1:8080
             export SICHOSANA_DATA_DIR="${RUNNER_TEMP}/sichosana-${engine}-${suite}"
@@ -111,8 +111,10 @@ jobs:
             curl -fsS http://127.0.0.1:8080/api/health
             if [ "$suite" = legacy ]; then
               npx playwright test tests/ui.spec.cjs --browser="$engine" --grep-invert "v231:" --reporter=line --workers=1
+            elif [ "$suite" = candidate ]; then
+              npx playwright test tests/ui.spec.cjs --browser="$engine" --grep "v231:" --grep-invert "résolution tardive de play" --reporter=line --workers=1
             else
-              npx playwright test tests/ui.spec.cjs --browser="$engine" --grep "v231:" --reporter=line --workers=1
+              npx playwright test tests/ui.spec.cjs --browser="$engine" --grep "résolution tardive de play" --reporter=line --workers=1
             fi
             mkdir -p "recette-${engine}-${suite}"
             cp -r screenshots "recette-${engine}-${suite}/"
