@@ -556,11 +556,11 @@ function playReadyClip(clip,pack){
  if($('#audio-label'))$('#audio-label').textContent=voiceStatus;
  const promise=audio.play();
  if(promise?.then)promise.then(()=>{
-  if(playId!==voicePlayId)return;
+  if(playId!==voicePlayId||session?.closing?.done)return;
   voiceStatus='Voix guidée active';
   if($('#audio-label'))$('#audio-label').textContent=voiceStatus;
  }).catch(err=>{
-  if(playId!==voicePlayId)return;
+  if(playId!==voicePlayId||session?.closing?.done)return;
   voiceStatus=err?.name==='NotAllowedError'
    ?'Appuie sur « Écouter la consigne » pour autoriser la lecture.'
    :err?.name==='NotSupportedError'
@@ -630,7 +630,7 @@ function stepBoundary(s,idx){
  return s.duration*s.steps.slice(0,idx+1).reduce((n,x)=>n+x.weight,0)/total;
 }
 function completeClosing(success){
- if(!session?.closing)return;
+ if(!session?.closing||session.closing.done)return;
  session.closing.done=true;session.closing.success=success;session.running=false;releaseAwake();
  voiceStatus=success?'Guidage terminé.': 'La voix de fin est indisponible. Tu peux lire ou réécouter la consigne.';
  render();

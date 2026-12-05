@@ -638,3 +638,25 @@ test('v231: clôtures yoga, enfants et sommeil, relecture et écran noir',async(
  await page.locator('[data-action="close-completed"]').click();
  });
 });
+
+test('v231: résolution tardive de play ne réactive pas une clôture terminée',async({page})=>{
+ await page.setViewportSize({width:390,height:844});
+ await page.addInitScript(()=>{
+  HTMLMediaElement.prototype.play=function(){
+   if(this.src.endsWith('/closing_yoga.mp3')){
+    window.__lateClosingAudio=this;
+    return new Promise(resolve=>{window.__resolveLateClosing=resolve;});
+   }
+   return Promise.resolve();
+  };
+ });
+ await signIn(page);
+ await page.locator('.hero [data-action="start-yoga"]').click();
+ await page.locator('[data-action="finish"]').click();
+ await expect.poll(()=>page.evaluate(()=>Boolean(window.__resolveLateClosing))).toBe(true);
+ await page.evaluate(()=>window.__lateClosingAudio.dispatchEvent(new Event('ended')));
+ await expect(page.locator('#audio-label')).toContainText('Guidage terminé');
+ await page.evaluate(async()=>{window.__resolveLateClosing();await Promise.resolve();});
+ await expect(page.locator('#audio-label')).toContainText('Guidage terminé');
+ await page.locator('[data-action="close-completed"]').click();
+});
