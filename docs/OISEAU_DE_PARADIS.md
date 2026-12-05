@@ -8,3 +8,6 @@ Sources pédagogiques : https://learn.yoga.org/poses/bird-of-paradise et https:/
 
 ## Intégration du pack visuel r8
 Le manifeste contient les empreintes des six PNG et six JPEG candidats. Déposer `SichoSana_r8_advanced_art.zip` à la racine de cette branche : le workflow vérifie les empreintes, extrait exclusivement les fichiers attendus et refuse la recette de livraison si le pack manque. Le pack vocal peut être publié séparément après vérification de son intégrité. La recette de déploiement contrôle le pack visuel avant toute modification du NAS. Revue anatomique et contrôle physique du son toujours nécessaires.
+
+## r9 — progression accessible et voix
+11 étapes préparatoires répétables (mobilité épaules, dos, hanches, ischio-jambiers), 7 étapes sans liaison, puis 11 étapes avancées facultatives. Trois modes indépendants. Sangle ouverte, jamais nouée, liaison testée sur deux pieds et libérable. Variante douce sans liaison, arbre assisté et angle latéral simple. Les images historiques sont réutilisées ; les mouvements de mobilité et la liaison avec sangle sont indiqués comme repères, sans prétendre être des illustrations exactes de chaque micro-mouvement. Les nouveaux textes commencent en français, même voix Vivienne et mêmes paramètres. Les anciens MP3 inchangés restent réutilisés. Écoute humaine et revue anatomique encore requises.

@@ -22,7 +22,11 @@ def spoken_title(pose, variant=None):
     sanskrit = pose.get("sanskrit", "").replace(" / ", " et ")
     sanskrit = "".join(c for c in unicodedata.normalize("NFD", sanskrit) if not unicodedata.combining(c))
     sanskrit = sanskrit.replace(" II", " deux")
-    title = (sanskrit + ", " if sanskrit else "") + name
+    if pose.get("advanced"):
+        # French-led sentence before Sanskrit reduces multilingual language switching.
+        title = name + (", appelée " + sanskrit if sanskrit else "")
+    else:
+        title = (sanskrit + ", " if sanskrit else "") + name
     return "Maintenant, nous allons pratiquer " + title + (", en version douce" if variant == "easy" else "") + ". "
 
 def clips(catalog, yoga, guidance, salutations, transitions):
@@ -99,6 +103,9 @@ def clips(catalog, yoga, guidance, salutations, transitions):
                 pose = pose_index[pose_id]
                 text = (spoken_title(pose, variant if pose_id != step["poseId"] or step.get("adaptWithVariant") else None)+cue).strip()
                 found.append(("salutation_"+routine["id"]+"_"+str(i).zfill(2)+"_"+variant, text, "yoga"))
+    # Targeted natural French introductions; do not regenerate established clips.
+    advanced_ids = {p["id"] for p in yoga.get("advancedPoses", [])}
+    found = [(key, ("Tout doucement, " + text[0].lower() + text[1:]) if (key.startswith(("hold_", "coach_")) and not key.startswith("coach_setup_") and any(id in key for id in advanced_ids)) else text, kind) for key,text,kind in found]
     if len(set(k for k, _, _ in found)) != len(found):
         raise ValueError("Segments vocaux en doublon")
     return found

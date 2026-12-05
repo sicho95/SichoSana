@@ -457,11 +457,11 @@
       }
     },
     "baddha-parsvakonasana": {
-      "preparation": "Installe un angle latéral étendu, puis explore doucement la mobilité des épaules. Prépare une sangle si les mains ne se rejoignent pas.",
-      "facile": "Garde l’avant-bras sur la cuisse et place seulement la main supérieure derrière le dos, ou sur la hanche. Ne cherche pas à fermer la liaison.",
+      "preparation": "Prépare d’abord les épaules avec des mouvements confortables, puis pratique l’angle latéral sans liaison. Une sangle ouverte peut prolonger la portée des bras, sans traction.",
+      "facile": "Garde l’avant-bras sur la cuisse et la main supérieure sur la hanche. Si c’est confortable, glisse seulement cette main derrière le bassin, puis ramène-la. Aucune liaison nécessaire.",
       "respiration": "Respire librement dans le haut du thorax ; relâche la liaison si le souffle se bloque.",
       "alignement": "Conserve les deux pieds au sol, le genou dans l’axe et les épaules sans tension.",
-      "prudence": "Ne force jamais la liaison. Reviens à l’angle latéral simple si l’épaule, le dos ou le genou deviennent sensibles.",
+      "prudence": "Ne force jamais la liaison. Utilise une sangle ouverte et facile à lâcher si nécessaire, sans l’enrouler autour des poignets. Relâche dès que le dos, le genou ou l’épaule deviennent sensibles.",
       "apiPose": null,
       "hold": {
         "full": "Ne tire pas sur tes épaules.",
@@ -489,20 +489,20 @@
       }
     },
     "svarga-dvijasana": {
-      "preparation": "Échauffe les hanches, les épaules et les jambes. Pratique l’arbre, le guerrier deux et l’angle latéral lié des deux côtés avant de tenter l’équilibre.",
-      "facile": "Conserve le genou levé plié, sans chercher à tendre la jambe. Si la liaison ou l’équilibre sont difficiles, relâche les mains et garde les orteils au sol, ou choisis un arbre près d’un mur.",
+      "preparation": "Travaille d’abord la mobilité des épaules, du thorax et des hanches, la souplesse de l’arrière des jambes et l’équilibre. Répète la préparation seule aussi souvent que nécessaire. La liaison avec une sangle est facultative.",
+      "facile": "Sans liaison ni sangle, pratique l’équilibre près d’un mur : garde les orteils du pied libre au sol, ouvre légèrement le genou sur le côté, sans pression sur le genou d’appui. La variante genou levé avec liaison vient seulement ensuite.",
       "respiration": "Respire régulièrement ; relâche la posture dès que le souffle devient difficile.",
       "alignement": "Fixe un point immobile, garde le genou d’appui souple et le buste grand. Ne tire pas sur les bras ou la jambe.",
-      "prudence": "Pratique près d’un appui stable, sur un sol dégagé. Garde la jambe levée pliée si nécessaire. Tiens seulement quelques respirations puis repose le pied. Arrête en cas de douleur, vertige ou instabilité ; évite la posture en cas de blessure ou douleur active au dos, à l’épaule, à la hanche ou au genou.",
+      "prudence": "Pratique sur un sol dégagé, près d’un appui stable. Ne force pas la liaison, ne noue pas la sangle et garde une prise facile à libérer. Reste sur deux pieds si la stabilité manque. Arrête en cas de douleur, vertige ou instabilité. En cas de douleur active ou d’antécédent de blessure, demande un avis professionnel avant la posture complète.",
       "apiPose": null,
       "hold": {
         "full": "Quelques respirations suffisent ; repose le pied à tout moment.",
-        "easy": "Tu peux rester sur deux pieds, près d’un appui."
+        "easy": "Tu peux garder les deux pieds au sol, une main au mur. Respire sans chercher à lever la jambe."
       },
       "coach": {
         "setup": {
           "full": "Redresse-toi genou plié ; tends un peu la jambe seulement si tu es stable.",
-          "easy": "Garde le genou plié ou les orteils au sol, sans forcer la liaison."
+          "easy": "Prends appui près du mur, sans lier les mains. Garde les orteils au sol et ouvre légèrement le genou libre."
         },
         "prompts": {
           "full": [
@@ -512,123 +512,263 @@
             "Prépare doucement la suite, les deux pieds au sol."
           ],
           "easy": [
-            "Tu peux rester sur deux pieds, près d’un appui.",
-            "Ne cherche pas à tendre la jambe.",
-            "Repose le pied et détends les épaules.",
-            "Retrouve tranquillement tes deux appuis."
+            "Tu peux garder une main sur le mur et les orteils au sol.",
+            "Laisse le genou libre s’ouvrir doucement, sans le pousser.",
+            "Relâche les épaules et respire tranquillement.",
+            "Retrouve tes deux appuis, sans te presser."
           ]
         }
       },
       "learningSteps": [
         {
-          "title": "Préparer les hanches et les épaules",
-          "text": "En montagne, mobilise doucement les épaules, puis fléchis légèrement les genoux. Respire et prépare un appui stable.",
+          "phase": "prep",
+          "title": "Épaules · mobilité douce",
           "poseId": "tadasana",
-          "seconds": 50,
+          "seconds": 55,
+          "text": "Installe-toi debout, les genoux souples. Fais de petits cercles d’épaules vers l’arrière, puis ouvre et referme doucement les bras devant toi. Reste dans une amplitude confortable.",
+          "variant": "easy",
+          "imageNote": "Position de départ · mouvements des épaules"
+        },
+        {
+          "phase": "prep",
+          "title": "Bras derrière le dos · sans liaison",
+          "poseId": "tadasana",
+          "seconds": 55,
+          "text": "Garde le buste droit. Amène une main derrière le bassin, puis reviens. Alterne les côtés, sans chercher à joindre les mains. Si tu as une sangle, tiens-la largement derrière le bassin, sans tirer ni lever les bras de force.",
+          "variant": "easy",
+          "imageNote": "Position de départ · mobilité des bras"
+        },
+        {
+          "phase": "prep",
+          "title": "Dos · chat et vache",
+          "poseId": "marjaryasana",
+          "seconds": 60,
+          "text": "Installe-toi à quatre pattes. Alterne un dos légèrement arrondi et un retour vers le dos neutre, au rythme du souffle. Garde des mouvements petits et confortables.",
+          "variant": "full"
+        },
+        {
+          "phase": "prep",
+          "title": "Épaules et flancs · chien au mur",
+          "poseId": "adho-mukha",
+          "seconds": 60,
+          "text": "Pose les mains contre un mur stable. Recule un peu les pieds et incline le buste depuis les hanches, les genoux souples. Allonge doucement le dos, puis reviens debout dès que tu en as envie.",
           "variant": "easy"
         },
         {
-          "title": "Préparer l’équilibre",
-          "text": "Pratique l’arbre près d’un mur, quelques respirations de chaque côté. Le pied libre ne presse jamais le genou.",
+          "phase": "prep",
+          "title": "Hanches · papillon",
+          "poseId": "baddha-konasana",
+          "seconds": 75,
+          "text": "Assieds-toi sur un coussin, les plantes des pieds rapprochées. Laisse les genoux s’ouvrir à leur rythme. Tu peux les soutenir avec des coussins, sans jamais les pousser.",
+          "variant": "easy"
+        },
+        {
+          "phase": "prep",
+          "title": "Hanches · fente basse droite",
+          "poseId": "anjaneyasana",
+          "seconds": 55,
+          "text": "Place le pied droit devant, le genou arrière soutenu si besoin. Garde le buste haut et avance très légèrement le bassin, sans creuser le dos. Reviens dès que tu le souhaites.",
+          "variant": "easy"
+        },
+        {
+          "phase": "prep",
+          "title": "Hanches · fente basse gauche",
+          "poseId": "anjaneyasana",
+          "seconds": 55,
+          "text": "Change tranquillement de côté. Place le pied gauche devant. Respire en gardant le bassin stable, sans chercher à aller plus loin.",
+          "variant": "easy",
+          "imageNote": "Repère de posture · côté gauche"
+        },
+        {
+          "phase": "prep",
+          "title": "Arrière des jambes · pince assise adaptée",
+          "poseId": "paschimottanasana",
+          "seconds": 65,
+          "text": "Assieds-toi, les genoux pliés et le dos long. Penche-toi seulement un peu depuis les hanches, ou reste assis droit. Laisse le souffle relâcher l’arrière des jambes, sans arrondir ni tirer sur le dos.",
+          "variant": "easy"
+        },
+        {
+          "phase": "prep",
+          "title": "Poitrine · guerrier deux à droite",
+          "poseId": "virabhadrasana2",
+          "seconds": 55,
+          "text": "Redresse-toi avec un appui si nécessaire. Place le pied droit devant dans une fente courte. Ouvre les bras à hauteur confortable, sans hausser les épaules. Garde le genou dans l’axe du pied.",
+          "variant": "easy"
+        },
+        {
+          "phase": "prep",
+          "title": "Poitrine · guerrier deux à gauche",
+          "poseId": "virabhadrasana2",
+          "seconds": 55,
+          "text": "Change de côté et retrouve une fente courte. Laisse les bras s’ouvrir sans effort. Respire dans les côtes, puis relâche les épaules.",
+          "variant": "easy",
+          "imageNote": "Repère de posture · côté gauche"
+        },
+        {
+          "phase": "prep",
+          "title": "Retour debout",
+          "poseId": "tadasana",
+          "seconds": 40,
+          "text": "Retrouve tes deux pieds sous le bassin. Respire tranquillement. Tu peux t’arrêter ici et répéter cette préparation un autre jour. Il n’y a aucune obligation de poursuivre.",
+          "variant": "easy"
+        },
+        {
+          "phase": "access",
+          "title": "Angle latéral sans liaison · droite",
+          "poseId": "utthita-parsvakonasana",
+          "seconds": 55,
+          "text": "Place le pied droit devant. Pose l’avant-bras sur la cuisse, l’autre main sur la hanche. Allonge le flanc sans t’effondrer sur le bras. Garde les deux pieds au sol.",
+          "variant": "easy"
+        },
+        {
+          "phase": "access",
+          "title": "Demi-liaison facultative · droite",
+          "poseId": "baddha-parsvakonasana",
+          "seconds": 50,
+          "text": "Depuis cette position, garde l’avant-bras sur la cuisse. Si ton épaule est à l’aise, glisse la main libre derrière le bassin, puis ramène-la sur la hanche. Ne cherche pas à attraper l’autre main.",
+          "variant": "easy",
+          "imageNote": "Repère de l’angle latéral · aucune prise imposée"
+        },
+        {
+          "phase": "access",
+          "title": "Équilibre sans liaison · droite",
           "poseId": "vrksasana",
+          "seconds": 55,
+          "text": "Reviens debout près d’un mur stable. Prends appui sur le pied gauche, garde les orteils du pied droit au sol et ouvre légèrement le genou libre sur le côté. Une main peut rester au mur. Ne cherche pas à lever haut la jambe.",
+          "variant": "easy"
+        },
+        {
+          "phase": "access",
+          "title": "Angle latéral sans liaison · gauche",
+          "poseId": "utthita-parsvakonasana",
+          "seconds": 55,
+          "text": "Place le pied gauche devant. Pose l’avant-bras sur la cuisse, l’autre main sur la hanche. Allonge le flanc sans t’effondrer sur le bras. Garde les deux pieds au sol.",
+          "variant": "easy"
+        },
+        {
+          "phase": "access",
+          "title": "Demi-liaison facultative · gauche",
+          "poseId": "baddha-parsvakonasana",
           "seconds": 50,
+          "text": "Depuis cette position, garde l’avant-bras sur la cuisse. Si ton épaule est à l’aise, glisse la main libre derrière le bassin, puis ramène-la sur la hanche. Ne cherche pas à attraper l’autre main.",
+          "variant": "easy",
+          "imageNote": "Repère de l’angle latéral · aucune prise imposée"
+        },
+        {
+          "phase": "access",
+          "title": "Équilibre sans liaison · gauche",
+          "poseId": "vrksasana",
+          "seconds": 55,
+          "text": "Reviens debout près d’un mur stable. Prends appui sur le pied droit, garde les orteils du pied gauche au sol et ouvre légèrement le genou libre sur le côté. Une main peut rester au mur. Ne cherche pas à lever haut la jambe.",
           "variant": "easy"
         },
         {
-          "title": "Angle latéral · jambe droite",
-          "text": "Depuis le guerrier deux, jambe droite devant, pose l’avant-bras sur la cuisse ou la main sur une brique. Allonge doucement le flanc.",
-          "poseId": "utthita-parsvakonasana",
+          "phase": "access",
+          "title": "Pause · les deux pieds au sol",
+          "poseId": "tadasana",
           "seconds": 40,
+          "text": "Relâche les bras et retrouve un appui stable. Tu peux terminer ici. La préparation et l’équilibre sans liaison constituent déjà une pratique complète.",
           "variant": "easy"
         },
         {
-          "title": "Liaison · jambe droite",
-          "text": "Passe le bras inférieur sous la cuisse droite et l’autre derrière le dos. Rapproche les mains avec une sangle si besoin, sans forcer.",
+          "phase": "advanced",
+          "title": "Liaison avec sangle facultative · droite",
           "poseId": "baddha-parsvakonasana",
-          "seconds": 45,
-          "variant": "full"
+          "seconds": 60,
+          "text": "Si tu es à l’aise dans l’angle latéral, place le pied droit devant. Garde les deux pieds au sol. Tu peux tenir une sangle ouverte entre les mains derrière le dos, avec beaucoup de longueur. Ne l’enroule pas autour des poignets. Si la prise gêne, relâche-la.",
+          "variant": "full",
+          "imageNote": "Illustration de la posture cible · sangle facultative, deux pieds au sol"
         },
         {
+          "phase": "advanced",
           "title": "Rapprocher les pieds · droite",
-          "text": "Regarde le sol. Rapproche le pied gauche du pied droite par petits pas. Reste penché, genoux souples. Si la liaison gêne, relâche-la.",
           "poseId": "baddha-parsvakonasana",
-          "seconds": 40,
-          "variant": "full"
+          "seconds": 50,
+          "text": "Uniquement si la liaison est confortable, rapproche le pied gauche par petits pas. Garde les genoux souples et les deux pieds au sol. Relâche la prise si ton dos ou tes épaules tirent.",
+          "variant": "full",
+          "imageNote": "Posture de départ · rapprochement des pieds"
         },
         {
-          "title": "Redressement · genou droite plié",
-          "text": "Transfère le poids sur la jambe gauche. Redresse-toi lentement, genou droite plié. Reste ici quelques respirations, ou garde les orteils au sol.",
+          "phase": "advanced",
+          "title": "Redressement facultatif · droite",
           "poseId": "svarga-dvijasana",
-          "seconds": 45,
-          "variant": "easy"
+          "seconds": 55,
+          "text": "Si tu es stable et que la liaison est facile à libérer, transfère le poids vers la jambe gauche. Redresse-toi lentement, le genou de la jambe libre plié. Garde les orteils au sol si nécessaire. Repose le pied après quelques respirations. Sinon, reste debout sans liaison.",
+          "variant": "assisted",
+          "imageNote": "Variante genou plié · seulement si accessible"
         },
         {
+          "phase": "advanced",
           "title": "Extension facultative · droite",
-          "text": "Si ton équilibre est stable, tends progressivement la jambe droite sans tirer. Quelques respirations suffisent. Sinon garde le genou plié.",
           "poseId": "svarga-dvijasana",
-          "seconds": 35,
+          "seconds": 40,
+          "text": "Si tu es déjà stable, tu peux tendre un peu la jambe levée, sans tirer sur les bras. Quelques respirations suffisent. Garde le genou plié, ou repose le pied, dès que tu en as besoin.",
           "variant": "full"
         },
         {
+          "phase": "advanced",
           "title": "Sortie contrôlée · droite",
-          "text": "Replie le genou, incline-toi légèrement, repose doucement le pied. Libère la liaison et retrouve la montagne, les deux pieds au sol.",
           "poseId": "tadasana",
-          "seconds": 40,
-          "variant": "full"
-        },
-        {
-          "title": "Angle latéral · jambe gauche",
-          "text": "Depuis le guerrier deux, jambe gauche devant, pose l’avant-bras sur la cuisse ou la main sur une brique. Allonge doucement le flanc.",
-          "poseId": "utthita-parsvakonasana",
-          "seconds": 40,
+          "seconds": 45,
+          "text": "Replie la jambe si elle est levée, repose le pied et libère la liaison. Redresse-toi tranquillement. Si tu n’as pas tenté la posture, reste simplement debout et respire.",
           "variant": "easy"
         },
         {
-          "title": "Liaison · jambe gauche",
-          "text": "Passe le bras inférieur sous la cuisse gauche et l’autre derrière le dos. Rapproche les mains avec une sangle si besoin, sans forcer.",
+          "phase": "advanced",
+          "title": "Liaison avec sangle facultative · gauche",
           "poseId": "baddha-parsvakonasana",
-          "seconds": 45,
-          "variant": "full"
+          "seconds": 60,
+          "text": "Si tu es à l’aise dans l’angle latéral, place le pied gauche devant. Garde les deux pieds au sol. Tu peux tenir une sangle ouverte entre les mains derrière le dos, avec beaucoup de longueur. Ne l’enroule pas autour des poignets. Si la prise gêne, relâche-la.",
+          "variant": "full",
+          "imageNote": "Illustration de la posture cible · sangle facultative, deux pieds au sol"
         },
         {
+          "phase": "advanced",
           "title": "Rapprocher les pieds · gauche",
-          "text": "Regarde le sol. Rapproche le pied droite du pied gauche par petits pas. Reste penché, genoux souples. Si la liaison gêne, relâche-la.",
           "poseId": "baddha-parsvakonasana",
+          "seconds": 50,
+          "text": "Uniquement si la liaison est confortable, rapproche le pied droit par petits pas. Garde les genoux souples et les deux pieds au sol. Relâche la prise si ton dos ou tes épaules tirent.",
+          "variant": "full",
+          "imageNote": "Posture de départ · rapprochement des pieds"
+        },
+        {
+          "phase": "advanced",
+          "title": "Redressement facultatif · gauche",
+          "poseId": "svarga-dvijasana",
+          "seconds": 55,
+          "text": "Si tu es stable et que la liaison est facile à libérer, transfère le poids vers la jambe droite. Redresse-toi lentement, le genou de la jambe libre plié. Garde les orteils au sol si nécessaire. Repose le pied après quelques respirations. Sinon, reste debout sans liaison.",
+          "variant": "assisted",
+          "imageNote": "Variante genou plié · seulement si accessible"
+        },
+        {
+          "phase": "advanced",
+          "title": "Extension facultative · gauche",
+          "poseId": "svarga-dvijasana",
           "seconds": 40,
+          "text": "Si tu es déjà stable, tu peux tendre un peu la jambe levée, sans tirer sur les bras. Quelques respirations suffisent. Garde le genou plié, ou repose le pied, dès que tu en as besoin.",
           "variant": "full"
         },
         {
-          "title": "Redressement · genou gauche plié",
-          "text": "Transfère le poids sur la jambe droite. Redresse-toi lentement, genou gauche plié. Reste ici quelques respirations, ou garde les orteils au sol.",
-          "poseId": "svarga-dvijasana",
+          "phase": "advanced",
+          "title": "Sortie contrôlée · gauche",
+          "poseId": "tadasana",
           "seconds": 45,
+          "text": "Replie la jambe si elle est levée, repose le pied et libère la liaison. Redresse-toi tranquillement. Si tu n’as pas tenté la posture, reste simplement debout et respire.",
           "variant": "easy"
         },
         {
-          "title": "Extension facultative · gauche",
-          "text": "Si ton équilibre est stable, tends progressivement la jambe gauche sans tirer. Quelques respirations suffisent. Sinon garde le genou plié.",
-          "poseId": "svarga-dvijasana",
-          "seconds": 35,
-          "variant": "full"
-        },
-        {
-          "title": "Sortie contrôlée · gauche",
-          "text": "Replie le genou, incline-toi légèrement, repose doucement le pied. Libère la liaison et retrouve la montagne, les deux pieds au sol.",
-          "poseId": "tadasana",
-          "seconds": 40,
-          "variant": "full"
-        },
-        {
+          "phase": "advanced",
           "title": "Retour au calme",
-          "text": "Retrouve tes deux appuis, relâche les bras et remercie-toi pour ce moment. La stabilité compte davantage que l’amplitude.",
           "poseId": "tadasana",
-          "seconds": 35,
+          "seconds": 45,
+          "text": "Retrouve tes deux appuis et relâche tes épaules. Remercie-toi pour ce temps de pratique. Ta stabilité et ton confort comptent davantage que l’amplitude.",
           "variant": "easy"
         }
       ],
       "sources": [
-        "https://learn.yoga.org/poses/bird-of-paradise",
-        "https://www.yogamatters.com/blogs/poses/bird-of-paradise-pose-svarga-dvijasana"
+        "https://www.yogajournal.com/practice/yoga-sequences/paradise-found-2/",
+        "https://yogainternational.com/article/view/bird-of-paradise/",
+        "https://www.yogajournal.com/poses/bird-of-paradise-5-steps-to-master-this-standing-pose/"
       ]
     }
   }

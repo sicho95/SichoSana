@@ -3,7 +3,7 @@
 'use strict';
 import * as Accounts from './auth.js';
 const $ = (s) => document.querySelector(s);
-const APP_VERSION='2.3.2', UI_BUILD='20261205-r8';
+const APP_VERSION='2.3.2', UI_BUILD='20261205-r9';
 let serverVersion=null, serverBuild=null, versionChecked=false;
 function versionPanel(){return '<section class="card version-panel"><h2>À propos de SichoSana</h2><p id="ui-version">Application : '+APP_VERSION+' · '+UI_BUILD+'</p><p id="server-version">Serveur : '+escapeHTML((serverVersion?(serverVersion+(serverBuild?' · '+serverBuild:'')):(versionChecked?'indisponible':'vérification…')))+'</p>'+(serverVersion&&(serverVersion!==APP_VERSION||(serverBuild&&serverBuild!==UI_BUILD))?'<p class="attention">Versions différentes. Actualise l’application avant de poursuivre.</p>':'')+'<button class="secondary" data-action="check-version">Vérifier la version</button></section>';}
 async function checkVersion(){try{const r=await fetch('/api/health',{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();serverVersion=typeof d.version==='string'?d.version:null;serverBuild=typeof d.build==='string'?d.build:null;}catch(_){serverVersion=null;}versionChecked=true;if(!session&&(page==='profile'||page==='admin')&&Accounts.loggedIn()&&!Accounts.mustChangePassword())render();}
@@ -226,7 +226,8 @@ function yogaApiImage(id){
 }
 function posePicture(id,kind='thumb',variant='full'){
  const v=variant==='easy'?variantArt.easy?.[id]:null;
- if(yoga.poses.find(p=>p.id===id)?.advanced){const asset=id+(variant==='easy'?'-easy':'');if(advancedArt.files?.[asset])return compatibleImage('/media/advanced/'+asset+'.png',yoga.poses.find(p=>p.id===id)?.nom||id,'pose-photo '+kind,'data-pose-image="'+escapeHTML(id)+'"');return '<span class="pose-missing">Illustration exacte à compléter</span>';}
+ if(id==='svarga-dvijasana'&&variant==='easy')return posePicture('vrksasana',kind,'easy');
+ if(yoga.poses.find(p=>p.id===id)?.advanced){const asset=id+(['easy','assisted'].includes(variant)?'-easy':'');if(advancedArt.files?.[asset])return compatibleImage('/media/advanced/'+asset+'.png',yoga.poses.find(p=>p.id===id)?.nom||id,'pose-photo '+kind,'data-pose-image="'+escapeHTML(id)+'"');return '<span class="pose-missing">Illustration exacte à compléter</span>';}
  if(v)return variantPicture(v,kind,yoga.poses.find(p=>p.id===id)?.nom||id);
 
  const media=yogaApiImage(id),photo=poseMedia.photos?.find(x=>x.id===id);
@@ -339,7 +340,7 @@ function poseModal(id){
  '<section><h3>Respiration</h3><p>'+escapeHTML(guidance.respiration)+'</p><h3>Alignement</h3><p>'+escapeHTML(guidance.alignement)+'</p></section></div>':
  '<h3>Installation</h3><p>'+escapeHTML(p.instructions)+'</p>')+
   '<h3>À respecter</h3><p class="attention">'+escapeHTML(guidance?.prudence||p.prudence||'Adapte la posture à ton confort.')+'</p>'+
-  (guidance?'<button class="primary learn-pose" data-action="learn-pose" data-value="'+escapeHTML(id)+'">Apprendre cette posture</button>':'')+
+  (guidance?.learningSteps?.some(s=>s.phase==='prep')?'<div class="closing-actions"><button class="primary learn-pose" data-action="learn-prep" data-value="'+escapeHTML(id)+'">Préparation souplesse · '+Math.round(guidance.learningSteps.filter(s=>s.phase==='prep').reduce((n,s)=>n+s.seconds,0)/60)+' min</button><button class="secondary learn-pose" data-action="learn-access" data-value="'+escapeHTML(id)+'">Préparation et équilibre sans liaison</button><button class="secondary learn-pose" data-action="learn-pose" data-value="'+escapeHTML(id)+'">Progression complète · liaison facultative</button></div>':guidance?'<button class="primary learn-pose" data-action="learn-pose" data-value="'+escapeHTML(id)+'">Apprendre cette posture</button>':'')+
   '<div class="mastery-control"><button type="button" class="'+(isMastered(p.id)?'secondary':'primary')+'" data-action="toggle-mastery" data-value="'+escapeHTML(p.id)+'" aria-pressed="'+isMastered(p.id)+'">'+(isMastered(p.id)?'À retravailler':'Je maîtrise cette posture')+'</button><p class="muted">Auto-évaluation personnelle, pas une validation médicale.</p></div></div>';
  renderModal();
 }
@@ -399,7 +400,7 @@ function sessionPage(){
  const phase=stepPhase(session,i),transition=phase==='transition'?transitionFor(session,i):null,phaseText=session.timedCoaching?(phase==='transition'||phase==='adaptation'?transitionFor(session,i).text:coachedCue(session,i).text):transition?transition.text:((i>0||session.variantSetup?.index===i)&&phase==='hold'&&session.type==='yoga'&&step.holdText?step.holdText:session.type==='kids'&&phase==='hold'?step.holdText:step.text);
  return '<div class="session immersive'+(session.type==='kids'?' kids-session':'')+'"><header class="practice-heading"><div class="eyebrow">'+(session.type==='yoga'?'Yoga guidé':session.type==='learning'?'Apprentissage guidé':session.type==='kids'?'Yoga des petits':'Méditation guidée')+'</div><h1>'+escapeHTML(session.name)+'</h1><span class="pill">Étape '+(i+1)+' sur '+session.steps.length+'</span></header>'+
  (session.type==='kids'?'<p class="muted kids-session-hint">On se prépare, puis 30 secondes pour jouer. Avance quand tu veux.</p><div class="practice-clocks"><div><span>'+(phase==='transition'?'On se prépare':'Temps du jeu')+'</span><div class="session-clock" id="step-countdown">'+formatTime(kidsPhaseRemaining(session,i))+'</div></div><div><span>Temps ensemble</span><div class="session-clock" id="countdown">'+formatTime(session.elapsed)+'</div></div></div>':'<div class="practice-clocks"><div><span>'+(session.timedCoaching?(phase==='transition'||phase==='adaptation'?'Transition':'Posture'):'Posture / étape')+'</span><div class="session-clock" id="step-countdown">'+formatTime(session.timedCoaching?coachedRemaining(session,i):stepBoundary(session,i)-session.elapsed)+'</div></div><div><span>Séance</span><div class="session-clock" id="countdown">'+formatTime(remaining)+'</div></div></div>')+
- '<div class="session-stage '+(step.imageId?'has-pose':'no-pose')+'">'+(step.imageId?'<div class="practice-visual"><div class="session-pose-image">'+(step.childImage?compatibleImage('/media/experience/kid-'+step.childImage+'.webp',step.title,'pose-photo session-photo'):posePicture(step.imageId,'session-photo',step.imageVariant||'full'))+'</div>'+(target?'<span class="target-caption">Posture cible · préparation</span>':'')+'</div>':'')+
+ '<div class="session-stage '+(step.imageId?'has-pose':'no-pose')+'">'+(step.imageId?'<div class="practice-visual"><div class="session-pose-image">'+(step.childImage?compatibleImage('/media/experience/kid-'+step.childImage+'.webp',step.title,'pose-photo session-photo'):posePicture(step.imageId,'session-photo',step.imageVariant||'full'))+'</div>'+(step.imageNote?'<span class="target-caption">'+escapeHTML(step.imageNote)+'</span>':target?'<span class="target-caption">Posture cible · préparation</span>':'')+'</div>':'')+
  '<div class="practice-instructions">'+(transition||phase==='adaptation'?'<div class="transition-label" role="status">'+(phase==='adaptation'?'Adaptation · installe-toi doucement':session.type==='kids'?'On se prépare ensemble':'Transition · installe-toi doucement')+'</div>':'')+'<h2>'+escapeHTML(step.title)+'</h2>'+(step.sanskrit?'<div class="pose-sanskrit" lang="sa-Latn">'+escapeHTML(step.sanskrit)+'</div>':'')+(step.breath?'<div class="breath-indicator">'+(step.breath==='inspiration'?'Inspire':'Expire')+'</div>':'')+'<p>'+escapeHTML(phaseText)+'</p>'+(step.canAdapt&&(step.variant!=='easy'||step.canReturnFull)?'<button class="secondary variant-toggle" data-action="switch-variant">'+(step.variant==='easy'?'Passer en version normale':'Adapter en version douce')+'</button>':'')+'</div><div class="audio-panel"><p class="muted" id="audio-label" role="status">'+escapeHTML(voiceStatus||'Voix guidée disponible')+'</p><button class="secondary audio-replay" data-action="replay-voice" type="button">Réécouter la consigne</button></div></div>'+
  (session.type==='kids'?'':previewMarkup(session,i))+'<div class="progress-track" aria-label="Progression"><span id="session-progress" style="width:'+progress+'%"></span></div><div class="session-controls"><button class="secondary" data-action="previous-step" '+(i===0?'disabled':'')+'>Précédente</button><button class="primary" data-action="pause">'+(session.running?'Pause':'Reprendre')+'</button><button class="secondary" data-action="next-step">'+(session.type==='kids'?(i===session.steps.length-1?'Finir le jeu':'Je suis prêt, on continue'):'Suivante')+'</button><button class="secondary" data-action="finish">Terminer</button><button class="secondary" data-action="cancel-session">Quitter sans enregistrer</button></div><p class="practice-safety muted">'+(session.type==='kids'?'Avec un adulte. Aucun mouvement forcé. Arrête si tu n’as plus envie.':session.type==='meditate'?'Tu peux garder les yeux ouverts et arrêter à tout moment.':'Interromps toute posture douloureuse. Écoute ton corps.')+'</p></div>';
 }
@@ -449,7 +450,7 @@ function saluteStep(r,item,i,variant){
  const canReturnFull=r.fullPrerequisites.every(isMastered);
  const sameVariant=Boolean(item.adaptWithVariant&&poseGuidance.poses?.[id]?.facile&&easyId===item.poseId);
  return {poseId:item.poseId,sanskrit:pose?.sanskrit||'',title:(pose?.nom||id)+(item.side?' · '+item.side:'')+(variant==='easy'&&(easyId!==item.poseId||sameVariant)?' · version douce':''),
-  text:(variant==='easy'?item.easyCue:item.fullCue)||item.cue,weight:item.weight||1,imageId:id,imageVariant:variant==='easy'&&sameVariant?'easy':'full',breath:item.breath||'',variant,
+  text:(variant==='easy'?item.easyCue:item.fullCue)||item.cue,weight:item.weight||1,imageId:id,imageVariant:variant==='easy'?(item.easyImageVariant||(sameVariant?'easy':'full')):'full',breath:item.breath||'',variant,
   canAdapt:easyId!==item.poseId||sameVariant,canReturnFull,
   clip:'salutation_'+r.id+'_'+String(i).padStart(2,'0')+'_'+variant,salutationIndex:i};
 }
@@ -474,18 +475,18 @@ function switchStepVariant(){
  if(session.running)announceStep();else $('#main').innerHTML=sessionPage();
  notice(variant==='easy'?'Version douce mémorisée pour cette posture.':'Version normale mémorisée pour cette posture.');
 }
-function startLearning(id){
+function startLearning(id,mode='full'){
  if(session)return;
  const p=yoga.poses.find(x=>x.id===id),g=poseGuidance.poses?.[id];if(!p||!g)return;
  closeModal();
  profile().learningPoseStatus||={};profile().learningPoseStatus[id]={at:Date.now()};touch();
- const custom=g.learningSteps;
- const steps=custom?.length?custom.map((s,i)=>({title:s.title,text:s.text,clip:'learn_stage_'+id+'_'+String(i).padStart(2,'0'),imageId:s.poseId,imageVariant:s.variant||'full',weight:s.seconds})): [
+ const custom=g.learningSteps?.map((s,i)=>({...s,originalIndex:i})).filter(s=>mode==='full'||s.phase==='prep'||(mode==='access'&&s.phase==='access'));
+ const steps=custom?.length?custom.map(s=>({title:s.title,text:s.text,clip:'learn_stage_'+id+'_'+String(s.originalIndex).padStart(2,'0'),imageId:s.poseId,imageVariant:s.variant||'full',imageNote:s.imageNote||'',weight:s.seconds})): [
   {title:'Préparation',sanskrit:p.sanskrit,text:g.preparation,clip:'prepare_'+id,phase:'preparation',imageId:id,weight:1},
   {title:'Version douce',sanskrit:p.sanskrit,text:g.facile,clip:'easy_'+id,phase:'facile',imageId:id,imageVariant:'easy',weight:1},
   {title:'Posture complète',sanskrit:p.sanskrit,text:p.instructions+' '+g.respiration+' '+g.alignement+' '+g.prudence,clip:'learn_full_'+id,imageId:id,weight:2}
  ];
- session={id,type:'learning',name:'Apprendre · '+p.nom,duration:custom?.length?custom.reduce((sum,s)=>sum+s.seconds,0):180,elapsed:0,running:true,last:Date.now(),steps,spoken:-1};
+ session={id,type:'learning',name:(mode==='prep'?'Préparer · ':mode==='access'?'Équilibre sans liaison · ':'Apprendre · ')+p.nom,duration:custom?.length?custom.reduce((sum,s)=>sum+s.seconds,0):180,elapsed:0,running:true,last:Date.now(),steps,spoken:-1};
  voiceStatus='';keepAwake();page='yoga';render();announceStep();clearInterval(timer);timer=setInterval(tick,300);
 }
 function startSession(type,id){
@@ -850,6 +851,8 @@ async function handle(action,value){
  if(action==='theme'){profile().theme=value;touch();render();return;}
  if(action==='select-program'){profile().selectedProgram=value;touch();render();return;}
  if(action==='favorite'){const list=profile().favorites;profile().favorites=list.includes(value)?list.filter(x=>x!==value):[...list,value];touch();render();return;}
+ if(action==='learn-prep')return startLearning(value,'prep');
+ if(action==='learn-access')return startLearning(value,'access');
  if(action==='learn-pose')return startLearning(value);
  if(action==='switch-variant')return switchStepVariant();
  if(action==='start-yoga')return startSession('yoga',value);
