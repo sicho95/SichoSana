@@ -24,7 +24,7 @@ def spoken_title(pose, variant=None):
     sanskrit = sanskrit.replace(" II", " deux")
     if pose.get("advanced"):
         # French-led sentence before Sanskrit reduces multilingual language switching.
-        title = name + (", appelée " + sanskrit if sanskrit else "")
+        title = name + (", en sanskrit " + sanskrit if sanskrit else "")
     else:
         title = (sanskrit + ", " if sanskrit else "") + name
     return "Maintenant, nous allons pratiquer " + title + (", en version douce" if variant == "easy" else "") + ". "

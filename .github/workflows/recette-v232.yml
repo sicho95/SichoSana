@@ -112,9 +112,9 @@ jobs:
             if [ "$suite" = legacy ]; then
               npx playwright test tests/ui.spec.cjs --browser="$engine" --grep-invert "v231:" --reporter=line --workers=1
             elif [ "$suite" = candidate ]; then
-              npx playwright test tests/ui.spec.cjs --browser="$engine" --grep "v231:" --grep-invert "résolution tardive de play" --reporter=line --workers=1
+              npx playwright test tests/ui.spec.cjs --browser="$engine" --grep "v231:" --grep-invert "résolution tardive de play|oiseau de paradis, préparation indépendante" --reporter=line --workers=1
             else
-              npx playwright test tests/ui.spec.cjs --browser="$engine" --grep "résolution tardive de play" --reporter=line --workers=1
+              npx playwright test tests/ui.spec.cjs --browser="$engine" --grep "résolution tardive de play|oiseau de paradis, préparation indépendante" --reporter=line --workers=1
             fi
             mkdir -p "recette-${engine}-${suite}"
             cp -r screenshots "recette-${engine}-${suite}/"

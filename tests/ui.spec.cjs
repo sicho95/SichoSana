@@ -660,3 +660,23 @@ test('v231: résolution tardive de play ne réactive pas une clôture terminée'
  await expect(page.locator('#audio-label')).toContainText('Guidage terminé');
  await page.locator('[data-action="close-completed"]').click();
 });
+
+test('v231: oiseau de paradis, préparation indépendante et équilibre sans liaison',async({page})=>{
+ await page.setViewportSize({width:390,height:844});
+ await signIn(page);
+ await page.locator('#bottomnav [data-value="yoga"]').click();
+ await page.locator('[data-action="yoga-tab"][data-value="postures"]').click();
+ await page.locator('[data-action="pose"][data-value="svarga-dvijasana"]').first().click();
+ await expect(page.locator('.pose-modal [data-action="learn-prep"]')).toBeVisible();
+ await expect(page.locator('.pose-modal [data-action="learn-access"]')).toBeVisible();
+ await expect(page.locator('.pose-variant-visual img').first()).toHaveAttribute('src','/media/variants/vrksasana-easy.png');
+ await page.locator('.pose-modal [data-action="learn-prep"]').click();
+ await expect(page.locator('.session')).toContainText('Étape 1 sur 11');
+ await expect(page.locator('.session')).toContainText('Préparer · Oiseau de paradis');
+ await page.locator('[data-action="cancel-session"]').click();
+ await page.locator('[data-action="pose"][data-value="svarga-dvijasana"]').first().click();
+ await page.locator('.pose-modal [data-action="learn-access"]').click();
+ await expect(page.locator('.session')).toContainText('Étape 1 sur 18');
+ await expect(page.locator('.session')).toContainText('Équilibre sans liaison');
+ await page.locator('[data-action="cancel-session"]').click();
+});
