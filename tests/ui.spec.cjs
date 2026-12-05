@@ -458,7 +458,8 @@ test('v231: couvertures uniques sans diamant et deux séries enfants illustrées
  await page.setViewportSize({width:390,height:844});await signIn(page);
  await page.locator('#bottomnav [data-value="yoga"]').click();
  const covers=await page.locator('.session-cover img').evaluateAll(ns=>ns.map(n=>n.getAttribute('src')));
- expect(covers.length).toBe(10);expect(new Set(covers).size).toBe(10);
+ expect(covers.length).toBe(11);expect(new Set(covers).size).toBe(11);
+ expect(covers).toContain('/media/advanced/svarga-dvijasana.png');
  await expect(page.locator('.routine-visual span')).toHaveCount(0);
  for(const path of covers){const response=await page.request.get(new URL(path,url).href);expect(response.ok()).toBe(true);}
  await page.locator('[data-action="yoga-tab"][data-value="enfants"]').click();
