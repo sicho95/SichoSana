@@ -22,13 +22,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Verify variant art before audio generation
-        run: python scripts/verify-variant-art.py --extract
-      - name: Verify new experience images
-        run: |
-          python -m pip install 'Pillow>=11,<13' 'pywebpush==2.5.0' tzdata
-          python scripts/verify-experience-art.py --prepare
-          python scripts/prepare-compatible-art.py --prepare
       - name: Reuse validated yoga audio
         run: |
           mkdir -p static/voice/vivienne-fr-v11
@@ -49,6 +42,24 @@ jobs:
           command -v ffprobe || (sudo apt-get update && sudo apt-get install -y ffmpeg)
           python scripts/generate-voice-pack.py --jobs 3
           python scripts/verify-v232-voice.py
+      - name: Publish independently verified audio candidate
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add static/voice/vivienne-fr-v11/
+          if ! git diff --cached --quiet; then
+            git commit -m "assets: Vivienne v11 — audio vérifié, recette complète en attente"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
+      - name: Verify historical variant art
+        run: python scripts/verify-variant-art.py --extract
+      - name: Verify new experience images
+        run: |
+          python -m pip install 'Pillow>=11,<13' 'pywebpush==2.5.0' tzdata
+          python scripts/verify-experience-art.py --prepare
+          python scripts/prepare-compatible-art.py --prepare
+      - name: Verify advanced illustrations (blocking release gate)
+        run: python scripts/verify-advanced-art.py --extract
       - name: Diagnostic live horoscope (no secrets)
         continue-on-error: true
         run: |
@@ -129,7 +140,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add static/voice/vivienne-fr-v11/ static/media/experience/ static/data/experience-art.json static/media/compat/ static/data/compat-art.json
+          git add static/voice/vivienne-fr-v11/ static/media/advanced/ static/media/experience/ static/data/experience-art.json static/media/compat/ static/data/compat-art.json static/data/advanced-art.json
           if ! git diff --cached --quiet; then
             git commit -m "assets: Vivienne v11 — recette automatisée passée"
             git push origin "HEAD:$GITHUB_REF_NAME"

@@ -5,7 +5,9 @@ from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 manifest=json.loads((root/'static/data/variant-art.json').read_text())
 guidance=json.loads((root/'static/data/pose-guidance.json').read_text())
-assert set(manifest['easy'])==set(guidance['poses'])
+yoga=json.loads((root/'static/data/yoga.json').read_text())
+advanced={p['id'] for p in yoga.get('advancedPoses',[])}
+assert set(manifest['easy'])==set(guidance['poses'])-advanced
 files=manifest['files']; assert len(files)==14
 assert set(manifest['easy'].values())|{v['image'] for items in manifest['alternatives'].values() for v in items}==set(files)
 folder=root/'static/media/variants'

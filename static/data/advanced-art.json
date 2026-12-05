@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate",
+  "files": {
+    "utthita-parsvakonasana": {
+      "pngSha256": "8a7f3f43ea2a0371ea22137ec367ba78c5221e7c827bd9190d2f2857f8b75535",
+      "jpgSha256": "1fbeddf1ab98af105d06f03f9a5a049835267007e52bdac13b7b7d3f295f8cc1",
+      "width": 1200,
+      "height": 900
+    },
+    "baddha-parsvakonasana": {
+      "pngSha256": "66848e4f1ff13fbe101a69561c3803e5afc1e5f1bb7344e0659b152b63c7356e",
+      "jpgSha256": "3762c541b454cf50fc74f535f82df535c2857470e5e34a6a46262c14072a8248",
+      "width": 1200,
+      "height": 900
+    },
+    "svarga-dvijasana": {
+      "pngSha256": "84a61fcff0bf94b66c8e2ec861934cf375c8f82e92b1095089785f816c5153ad",
+      "jpgSha256": "324df87b54dd7c447f3affa2f17473de19d281d4034c13a34fe2734e5456d6fd",
+      "width": 1200,
+      "height": 900
+    },
+    "utthita-parsvakonasana-easy": {
+      "pngSha256": "4febcd41641200c80637bb1d8d9f2eb60142ee775bc32ae256f6a1c7427b5dd6",
+      "jpgSha256": "9b49a7d4cf892a3fdba57020ca43f35c5d5a067d543857eec779e63e94ac8560",
+      "width": 1200,
+      "height": 900
+    },
+    "baddha-parsvakonasana-easy": {
+      "pngSha256": "0f9a181725fe53b2b0341b5575757c937d93e1f956cdac41e7fbd21ee63abef5",
+      "jpgSha256": "b354e6c5b4a378d1dbf18f99839ce1f9f4797cbe02e01cafd5d993e463b73e2b",
+      "width": 1200,
+      "height": 900
+    },
+    "svarga-dvijasana-easy": {
+      "pngSha256": "2c99bbe2b438cb9b5cadd3814fa281401def0dc901fdb56b04f270e62cb75328",
+      "jpgSha256": "5e3c12318d07739717ce52ddad3eff16f85a3c4f413927511434eee9933ad3c6",
+      "width": 1200,
+      "height": 900
+    }
+  },
+  "source": "Illustrations originales SichoSana, générées 2026-12-05; contrôle anatomique humain requis."
+}

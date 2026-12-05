@@ -26,7 +26,7 @@ const iconPaths={
 };
 function uiIcon(key){return '<svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">'+(iconPaths[key]||iconPaths.lotus)+'</svg>';}
 const signs = ['Bélier','Taureau','Gémeaux','Cancer','Lion','Vierge','Balance','Scorpion','Sagittaire','Capricorne','Verseau','Poissons'];
-let variantArt={easy:{},files:{},alternatives:{}}, transitions={routes:{}}, reflections={reflections:[]}, poseMedia={photos:[]}, poseGuidance={poses:{}}, originalArt={files:[]}, originalBundleReady=false, donationUrl=null, salutations={routines:[],extraPoses:[]}, astrologyLive=null, astroPeriod='daily', yogaTab='seances';
+let advancedArt={files:{}}, variantArt={easy:{},files:{},alternatives:{}}, transitions={routes:{}}, reflections={reflections:[]}, poseMedia={photos:[]}, poseGuidance={poses:{}}, originalArt={files:[]}, originalBundleReady=false, donationUrl=null, salutations={routines:[],extraPoses:[]}, astrologyLive=null, astroPeriod='daily', yogaTab='seances';
 const defaultProfile = () => ({id:uid(),name:'Mon espace',theme:'linen',meditationStyle:'equilibree',practiceMode:'initiation',dailyGoal:'varie',dailyDuration:20,zodiac:'',favorites:[],history:[],masteredPoseStatus:{},poseVariantStatus:{},learningPoseStatus:{},createdAt:Date.now(),modifiedAt:Date.now()});
 const initialState = () => { const p=defaultProfile(); return {schemaVersion:1,profiles:[p],activeProfileId:p.id,revision:0}; };
 let db, state, yoga={poses:[],routines:[]}, meditations={sessions:[]}, programs={programs:[]}, page='home', routineFilter='Tous', poseFilter='Essentielles', meditationFilter='Toutes', modal='', session=null, timer=null, audio=null, manifest=null, voiceStatus='', syncBusy=false, conflict=null, syncTimer=null, syncStatus='';
@@ -82,7 +82,7 @@ function salutationSection(){
  '<div class="cards salutations-grid">'+[...salutations.routines,...(yoga.sequences||[])].map(saluteCard).join('')+'</div></section>';
 }
 function compatibleImage(src,alt='',classes='',attributes=''){
- const match=src.match(/^\/media\/(original|variants|experience)\/([a-z0-9_-]+)\.(?:png|webp)$/);
+ const match=src.match(/^\/media\/(original|variants|experience|advanced)\/([a-z0-9_-]+)\.(?:png|webp)$/);
  const standard=match?'/media/compat/'+match[1]+'/'+match[2]+'.jpg':src;
  return '<img class="'+escapeHTML(classes)+'" src="'+escapeHTML(src)+'" alt="'+escapeHTML(alt)+'"'+(match?' data-fallback="'+escapeHTML(standard)+'"':'')+' data-compatible-image="1" '+attributes+'>';
 }
@@ -226,7 +226,7 @@ function yogaApiImage(id){
 }
 function posePicture(id,kind='thumb',variant='full'){
  const v=variant==='easy'?variantArt.easy?.[id]:null;
- if(variant==='easy'&&!v&&yoga.poses.find(p=>p.id===id)?.advanced)return '<span class="pose-missing">Illustration de la variante à compléter</span>';
+ if(yoga.poses.find(p=>p.id===id)?.advanced){const asset=id+(variant==='easy'?'-easy':'');if(advancedArt.files?.[asset])return compatibleImage('/media/advanced/'+asset+'.png',yoga.poses.find(p=>p.id===id)?.nom||id,'pose-photo '+kind,'data-pose-image="'+escapeHTML(id)+'"');return '<span class="pose-missing">Illustration exacte à compléter</span>';}
  if(v)return variantPicture(v,kind,yoga.poses.find(p=>p.id===id)?.nom||id);
 
  const media=yogaApiImage(id),photo=poseMedia.photos?.find(x=>x.id===id);
@@ -328,7 +328,7 @@ function poseModal(id){
  '<button class="icon-btn modal-close" data-action="close" aria-label="Fermer">×</button>'+
  '<div class="eyebrow">'+escapeHTML(p.niveau)+'</div><h2>'+escapeHTML(p.nom)+'</h2>'+
  '<p class="muted">'+escapeHTML(p.sanskrit)+'</p><div class="pose-modal-visual">'+posePicture(p.id,'large')+'</div>'+
- (originalBundleReady&&originalArt.files?.includes(id)?
+ ((originalBundleReady&&originalArt.files?.includes(id))||advancedArt.files?.[id]?
  '<p class="image-credit">Illustration originale SichoSana.</p>':
  image?'<p class="image-credit">Image de référence : <a target="_blank" rel="noopener noreferrer" href="'+escapeHTML(image.source)+'">Yoga API</a> · conditions et crédits dans le Profil</p>':
  poseMedia.photos?.some(x=>x.id===id)?'<p class="image-credit">Illustration de référence : source et licence indiquées dans le Profil.</p>':
@@ -751,9 +751,11 @@ async function cacheVoicePack(){
   const experience=[...yoga.routines.filter(r=>!r.coverPose).map(r=>'yoga-'+r.id),...new Set(meditations.sessions.map(r=>'med-'+(r.coverTheme||r.id))),...(meditations.kids?.poses||[]).map(p=>'kid-'+p.id)];
   for(const id of experience){const url='/media/experience/'+encodeURIComponent(id)+'.webp';if(!await cache.match(url)){const r=await fetch(url);if(!r.ok)throw Error('Illustration absente : '+id);await cache.put(url,r.clone());}}
   for(const r of yoga.sequences||[]){const photo=poseMedia.photos?.find(p=>p.id===r.coverPose);if(photo&&!await cache.match(photo.src)){const res=await fetch(photo.src);if(res.ok)await cache.put(photo.src,res.clone());}}
-  const compatible=[...artIds.map(id=>'original/'+id),...variants.map(id=>'variants/'+id),...experience.map(id=>'experience/'+id)];
+  const advancedIds=Object.keys(advancedArt.files||{});if(advancedIds.length!==6)throw Error('Illustrations avancées incomplètes');
+  for(const id of advancedIds){const url='/media/advanced/'+id+'.png';if(!await cache.match(url)){const r=await fetch(url);if(!r.ok)throw Error('Illustration avancée absente : '+id);await cache.put(url,r.clone());}}
+  const compatible=[...advancedIds.map(id=>'advanced/'+id),...artIds.map(id=>'original/'+id),...variants.map(id=>'variants/'+id),...experience.map(id=>'experience/'+id)];
   for(const id of compatible){const url='/media/compat/'+id+'.jpg';if(!await cache.match(url)){const r=await fetch(url);if(!r.ok)throw Error('Illustration compatible absente : '+id);await cache.put(url,r.clone());}}
-  voiceStatus=done+' fichiers audio et '+(artIds.length+variants.length+experience.length)+' illustrations disponibles hors ligne.';render();notice('Pack vocal installé.');
+  voiceStatus=done+' fichiers audio et '+(artIds.length+variants.length+experience.length+advancedIds.length)+' illustrations disponibles hors ligne.';render();notice('Pack vocal installé.');
  }catch(err){voiceStatus='Téléchargement hors ligne bloqué par Safari. Les consignes restent accessibles en ligne ; réessaie depuis l’écran d’accueil ou un autre navigateur.';render();notice('Téléchargement audio non autorisé sur cet appareil.');}
 }
 async function exportData(){
@@ -1005,6 +1007,7 @@ async function init(){
     // Hors ligne, conserver les originaux déjà mis en cache, sans réintroduire les anciens dessins.
     originalBundleReady=originalArt.status==='published-58-canonical-assets-73-references'&&originalArt.files?.length===73&&originalArt.expectedPhysicalFiles===58;
   }
+   try{const q=await fetch('/data/advanced-art.json');if(q.ok){const d=await q.json();if(d.schemaVersion===1&&d.files)advancedArt=d;}}catch(_){}
    try{const q=await fetch('/data/variant-art.json');if(q.ok)variantArt=await q.json();}catch(_){}
    try{const q=await fetch('/data/pose-media.json');if(q.ok){const d=await q.json();if(Array.isArray(d.photos))poseMedia=d;}}catch(e){}
   try{const q=await fetch('/data/transitions.json');if(q.ok)transitions=await q.json();}catch(_){}

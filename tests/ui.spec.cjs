@@ -187,7 +187,7 @@ test('salutations: noms corrects, déverrouillage après maîtrise déclarée, v
  await page.setViewportSize({width:390,height:844});
  await signIn(page);
  await page.locator('.bottom-nav [data-value="yoga"]').click();
- await expect(page.locator('.salutation-card')).toHaveCount(4);
+ await expect(page.locator('.salutation-card')).toHaveCount(5);
  const sun=page.locator('.salutation-card').filter({hasText:'Salutation au soleil A'});
  const moon=page.locator('.salutation-card').filter({hasText:'Salutation à la lune'});
  await expect(sun).toContainText('0 / 7 postures');

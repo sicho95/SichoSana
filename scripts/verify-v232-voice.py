@@ -37,6 +37,9 @@ def verify():
             assert item['durationSeconds']<20,key
         elif key.startswith('coach_'):
             assert item['durationSeconds']<29,key
+    stages=load(data/'pose-guidance.json')['poses']['svarga-dvijasana']['learningSteps']
+    for i,stage in enumerate(stages):
+        assert m['files']['learn_stage_svarga-dvijasana_'+str(i).zfill(2)]['durationSeconds'] <= stage['seconds']-1, stage['title']
     catalog=load(data/'meditations.json')
     assert set(catalog['closings'])=={'yoga','kids','learning','awake','sleep'}
     for key in catalog['closings']:

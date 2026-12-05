@@ -6,7 +6,7 @@ const VERSION='sichosana-static-v232-r8-20261205';
 const ESSENTIAL=['/','/index.html','/styles.css','/app.js','/styles.css?v=20261205-r8','/app.js?v=20261205-r8','/auth.js','/icon.svg',
   '/manifest.webmanifest','/data/yoga.json','/data/yoga-api-library.json',
   '/data/pose-guidance.json','/data/salutations.json','/data/meditations.json','/data/programs.json',
-  '/data/transitions.json','/data/reflections.json','/data/pose-media.json','/data/original-art.json','/data/variant-art.json','/media/yoga-hero.png'];
+  '/data/transitions.json','/data/reflections.json','/data/pose-media.json','/data/original-art.json','/data/variant-art.json','/data/advanced-art.json','/media/yoga-hero.png'];
 
 self.addEventListener('install',event=>{
  event.waitUntil(caches.open(VERSION).then(cache=>cache.addAll(ESSENTIAL.map(path=>new Request(path,{cache:'reload'})))).then(()=>self.skipWaiting()));
