@@ -666,6 +666,7 @@ test('v231: oiseau de paradis, préparation indépendante et équilibre sans lia
  await signIn(page);
  await page.locator('#bottomnav [data-value="yoga"]').click();
  await page.locator('[data-action="yoga-tab"][data-value="postures"]').click();
+ await page.locator('[data-action="pose-filter"][data-value="Progression avancée"]').click();
  await page.locator('[data-action="pose"][data-value="svarga-dvijasana"]').first().click();
  await expect(page.locator('.pose-modal [data-action="learn-prep"]')).toBeVisible();
  await expect(page.locator('.pose-modal [data-action="learn-access"]')).toBeVisible();
