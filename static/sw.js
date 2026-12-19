@@ -2,18 +2,18 @@
    Une réponse HTTP 206 ne peut pas être stockée dans CacheStorage.
    Hors ligne, servir un fragment 206 depuis le fichier complet (200) en cache.
    Ne jamais mettre en cache l'API ni les données de compte. */
-const VERSION='sichosana-static-v232-r9-20261205';
-const ESSENTIAL=['/','/index.html','/styles.css','/app.js','/styles.css?v=20261205-r9','/app.js?v=20261205-r9','/auth.js','/icon.svg',
+const VERSION='sichosana-static-v232-r10-20261219';
+const ESSENTIAL=['/','/index.html','/styles.css','/app.js','/styles.css?v=20261219-r10','/app.js?v=20261219-r10','/auth.js','/icon.svg',
   '/manifest.webmanifest','/data/yoga.json','/data/yoga-api-library.json',
   '/data/pose-guidance.json','/data/salutations.json','/data/meditations.json','/data/programs.json',
-  '/data/transitions.json','/data/reflections.json','/data/pose-media.json','/data/original-art.json','/data/variant-art.json','/data/advanced-art.json','/media/yoga-hero.png'];
+  '/data/transitions.json','/data/reflections.json','/data/pose-media.json','/data/original-art.json','/data/variant-art.json','/data/advanced-art.json','/media/original/vrksasana.png','/media/original/virabhadrasana2.png'];
 
 self.addEventListener('install',event=>{
  event.waitUntil(caches.open(VERSION).then(cache=>cache.addAll(ESSENTIAL.map(path=>new Request(path,{cache:'reload'})))).then(()=>self.skipWaiting()));
 });
 self.addEventListener('activate',event=>{
  event.waitUntil(caches.keys().then(keys=>Promise.all(
-   keys.filter(k=>k.startsWith('sichosana-static-')&&k!==VERSION).map(k=>caches.delete(k))
+   keys.filter(k=>(k.startsWith('sichosana-static-')&&k!==VERSION)||k==='sichosana-vivienne-vivienne-fr-v11').map(k=>caches.delete(k))
  )).then(()=>self.clients.claim()));
 });
 

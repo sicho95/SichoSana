@@ -97,7 +97,7 @@
 .auth-photo{position:relative;min-height:560px;overflow:hidden;
  background:linear-gradient(150deg,#8ea997,#d0d4bc 55%,#e3cfb2)}
 .auth-photo::before{content:'';position:absolute;inset:0;
- background:linear-gradient(180deg,#1833250a,#1633248a),url('/media/yoga-hero.png') center 55%/cover no-repeat;
+ background:linear-gradient(180deg,#1833250a,#1633248a),url('/media/original/vrksasana.png') center 18%/auto 65% no-repeat;
  transition:transform 900ms ease;filter:saturate(.75) contrast(.96)}
 .auth-photo-copy{position:absolute;bottom:clamp(36px,7vw,96px);left:clamp(28px,5vw,90px);
  right:25px;z-index:1;color:white;text-shadow:0 2px 22px #263f3799}
@@ -167,7 +167,7 @@
 .hero{background:#d9e2d6;isolation:isolate;box-shadow:0 15px 38px #354b3621}
 .hero::before,.hero:before{
  content:"";position:absolute;inset:0;opacity:1;z-index:-1;
- background:url("/media/yoga-hero.png") center 42%/cover no-repeat}
+ background:url("/media/original/virabhadrasana2.png") right center/auto 90% no-repeat}
 :root[data-theme="horizon"] .hero{background:#dbe9e5}
 :root[data-theme="horizon"] .hero::before{background:url("/media/nature.png") center 54%/cover no-repeat}
 .hero::after{content:"";z-index:0;position:absolute;inset:0;
@@ -178,7 +178,7 @@
 .hero h2{color:#304d3e}
 .routine-visual,.routine-card:nth-child(3n+2) .routine-visual,
 .routine-card:nth-child(3n+3) .routine-visual{
- background:url("/media/yoga-hero.png") 50% 38%/cover no-repeat;
+ background:url("/media/original/vrksasana.png") center/contain no-repeat;
  color:#fff;text-shadow:0 2px 20px #253c2bba;min-height:145px}
 .routine-visual:before{display:none}
 .routine-card:nth-child(3n+2) .routine-visual{background-position:60% 60%}

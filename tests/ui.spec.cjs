@@ -458,7 +458,8 @@ test('v231: couvertures uniques sans diamant et deux séries enfants illustrées
  await page.setViewportSize({width:390,height:844});await signIn(page);
  await page.locator('#bottomnav [data-value="yoga"]').click();
  const covers=await page.locator('.session-cover img').evaluateAll(ns=>ns.map(n=>n.getAttribute('src')));
- expect(covers.length).toBe(11);expect(new Set(covers).size).toBe(11);
+ expect(covers.length).toBe(14);expect(new Set(covers).size).toBe(14);
+ expect(covers.every(src=>/^\/media\/(original|advanced|variants)\//.test(src))).toBe(true);
  expect(covers).toContain('/media/advanced/svarga-dvijasana.png');
  await expect(page.locator('.routine-visual span')).toHaveCount(0);
  for(const path of covers){const response=await page.request.get(new URL(path,url).href);expect(response.ok()).toBe(true);}
@@ -531,10 +532,10 @@ test('v231: originaux prioritaires et JPEG seulement en secours',async({page})=>
  await page.setViewportSize({width:390,height:844});await signIn(page);
  await page.locator('#bottomnav [data-value="yoga"]').click();
  const cover=page.locator('.session-cover img').first();
- await expect(cover).toHaveAttribute('src',/\/media\/experience\/.*\.webp$/);
+ await expect(cover).toHaveAttribute('src',/\/media\/original\/.*\.png$/);
  await expect.poll(()=>cover.evaluate(n=>n.complete&&n.naturalWidth>0)).toBe(true);
  await cover.evaluate(n=>n.dispatchEvent(new Event('error')));
- await expect(cover).toHaveAttribute('src',/\/media\/compat\/experience\/.*\.jpg$/);
+ await expect(cover).toHaveAttribute('src',/\/media\/compat\/original\/.*\.jpg$/);
  const imageUrl=await cover.getAttribute('src');
  const response=await page.request.get(new URL(imageUrl,url).href);
  expect(response.headers()['content-type']).toContain('image/jpeg');
@@ -602,7 +603,7 @@ test('v231: clôtures yoga, enfants et sommeil, relecture et écran noir',async(
  await expect(page.locator('.closing-session')).toBeVisible();
  await expect(page.locator('#audio-label')).toContainText('Guidage terminé');
  await page.locator('[data-action="replay-voice"]').click();
- await expect.poll(()=>page.evaluate(()=>window.__closingPlays.filter(x=>x.endsWith('/closing_yoga.mp3')).length)).toBe(2);
+ await expect.poll(()=>page.evaluate(()=>window.__closingPlays.filter(x=>new URL(x).pathname.endsWith('/closing_yoga.mp3')).length)).toBe(2);
  await page.locator('[data-action="close-completed"]').click();
  await page.locator('.bottom-nav [data-value="profile"]').click();
  await expect(page.locator('.history-list > div')).toHaveCount(1);
@@ -643,7 +644,7 @@ test('v231: résolution tardive de play ne réactive pas une clôture terminée'
  await page.setViewportSize({width:390,height:844});
  await page.addInitScript(()=>{
   HTMLMediaElement.prototype.play=function(){
-   if(this.src.endsWith('/closing_yoga.mp3')){
+   if(new URL(this.src).pathname.endsWith('/closing_yoga.mp3')){
     window.__lateClosingAudio=this;
     return new Promise(resolve=>{window.__resolveLateClosing=resolve;});
    }
@@ -680,4 +681,26 @@ test('v231: oiseau de paradis, préparation indépendante et équilibre sans lia
  await expect(page.locator('.session')).toContainText('Étape 1 sur 18');
  await expect(page.locator('.session')).toContainText('Équilibre sans liaison');
  await page.locator('[data-action="cancel-session"]').click();
+});
+
+test('v231: ateliers et passage de l’étoile au chat en deux temps',async({page})=>{
+ await page.setViewportSize({width:390,height:844});await signIn(page);
+ await page.locator('#bottomnav [data-value="yoga"]').click();
+ for(const id of ['chien','arbre','avantbras']){
+  await page.locator('[data-action="workshop"][data-value="'+id+'"]').click();
+  await expect(page.locator('.practice-heading .pill')).toHaveText('Étape 1 sur 6');
+  await page.locator('[data-action="next-step"]').click();
+  await expect(page.locator('.practice-heading .pill')).toHaveText('Étape 2 sur 6');
+  await page.locator('[data-action="cancel-session"]').click();
+ }
+ await page.locator('[data-action="yoga-tab"][data-value="enfants"]').click();
+ await page.clock.install();
+ await page.locator('[data-action="start-kids"][data-value="petit-explorateur"]').click();
+ for(let i=0;i<3;i++)await page.locator('[data-action="next-step"]').click();
+ await expect(page.locator('.transition-label')).toContainText('1 sur 2');
+ await page.clock.fastForward(16000);
+ await expect(page.locator('.transition-label')).toContainText('2 sur 2');
+ await page.clock.fastForward(15000);
+ await expect(page.locator('.transition-label')).toHaveCount(0);
+ await expect(page.locator('.practice-heading .pill')).toHaveText('Étape 4 sur 6');
 });

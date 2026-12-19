@@ -5,7 +5,6 @@ import asyncio
 import hashlib
 import json
 import re
-import unicodedata
 import subprocess
 from pathlib import Path
 
@@ -16,18 +15,9 @@ def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 def spoken_title(pose, variant=None):
-    # Translittération sans diacritiques pour le synthétiseur, graphie savante conservée à l'écran.
     name = pose.get("nom", "").lower()
     name = {"tadasana":"la ","balasana":"la ","marjaryasana":"le ","adho-mukha":"le ","virabhadrasana2":"le ","bhujangasana":"le ","baddha-konasana":"le ","vrksasana":"l’","anjaneyasana":"la ","paschimottanasana":"la ","supta-matsyendrasana":"la ","setu-bandha":"le ","savasana":"la ","urdhva-hastasana":"les ","uttanasana":"la ","ardha-uttanasana":"la ","phalakasana":"la ","chaturanga":"la ","urdhva-mukha":"le ","ardha-chandra-lateral":"l’","utthita-tadasana":"l’","utkata-konasana":"la ","trikonasana":"le ","parsvottanasana":"la ","skandasana":"la ","utthita-parsvakonasana":"l’","baddha-parsvakonasana":"l’","svarga-dvijasana":"l’"}.get(pose["id"], "") + name.replace(" ii", " deux")
-    sanskrit = pose.get("sanskrit", "").replace(" / ", " et ")
-    sanskrit = "".join(c for c in unicodedata.normalize("NFD", sanskrit) if not unicodedata.combining(c))
-    sanskrit = sanskrit.replace(" II", " deux")
-    if pose.get("advanced"):
-        # French-led sentence before Sanskrit reduces multilingual language switching.
-        title = name + (", en sanskrit " + sanskrit if sanskrit else "")
-    else:
-        title = (sanskrit + ", " if sanskrit else "") + name
-    return "Maintenant, nous allons pratiquer " + title + (", en version douce" if variant == "easy" else "") + ". "
+    return "Maintenant, on va faire " + name + (", en douceur" if variant == "easy" else "") + ". "
 
 def clips(catalog, yoga, guidance, salutations, transitions):
     found = []
@@ -103,6 +93,12 @@ def clips(catalog, yoga, guidance, salutations, transitions):
                 pose = pose_index[pose_id]
                 text = (spoken_title(pose, variant if pose_id != step["poseId"] or step.get("adaptWithVariant") else None)+cue).strip()
                 found.append(("salutation_"+routine["id"]+"_"+str(i).zfill(2)+"_"+variant, text, "yoga"))
+    for route, parts in guidance.get('kidsBridges', {}).items():
+        for i, text in enumerate(parts):
+            found.append((f"bridge_{route.replace('>', '_')}_{i}", text, "yoga"))
+    for workshop in guidance.get('workshops', []):
+        for step in workshop['steps']:
+            found.append((step['clip'], step['text'], 'yoga'))
     # Targeted natural French introductions; do not regenerate established clips.
     advanced_ids = {p["id"] for p in yoga.get("advancedPoses", [])}
     found = [(key, ("Tout doucement, " + text[0].lower() + text[1:]) if (key.startswith(("hold_", "coach_")) and not key.startswith("coach_setup_") and any(id in key for id in advanced_ids)) else text, kind) for key,text,kind in found]

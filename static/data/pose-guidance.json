@@ -771,5 +771,201 @@
         "https://www.yogajournal.com/poses/bird-of-paradise-5-steps-to-master-this-standing-pose/"
       ]
     }
-  }
+  },
+  "kidsBridges": {
+    "montagne>chat": [
+      "On rapproche les pieds. Donne la main à ton adulte. Plie les jambes et pose un genou, puis l’autre, sur le tapis.",
+      "Maintenant, pose une main devant toi, puis l’autre. Mets tes mains sous tes épaules. Arrondis un peu le dos, comme un chat."
+    ],
+    "etoile>chat": [
+      "On baisse les bras. Rapproche les pieds. Avec ton adulte, plie les jambes et pose un genou, puis l’autre.",
+      "Maintenant, pose une main devant toi, puis l’autre. Mets tes mains sous tes épaules. Arrondis un peu le dos, comme un chat."
+    ],
+    "chat>papillon": [
+      "On revient le dos tout plat. Garde tes mains au sol. Pose doucement tes fesses à côté de tes pieds.",
+      "Maintenant, passe tes jambes devant toi. Plie tes genoux. Rapproche tes pieds et laisse tes petites ailes s’ouvrir."
+    ],
+    "papillon>tortue": [
+      "On sépare les pieds. Pose les mains à côté de toi. Tourne les jambes sur le côté et passe à quatre pattes.",
+      "Maintenant, laisse les mains devant toi. Recule un peu les fesses vers les talons. Tu peux aussi rester à quatre pattes."
+    ],
+    "tortue>ballon": [
+      "On pousse doucement dans les mains. Reviens à quatre pattes. Pose tes fesses sur le côté et passe tes jambes devant toi.",
+      "Maintenant, assieds-toi comme tu veux. Pose les mains sur ton ventre. Sens ton petit ballon qui bouge."
+    ],
+    "ballon>dodo": [
+      "On pose les mains à côté de soi. Plie tes genoux. Pose un coude sur le tapis et couche-toi sur le côté.",
+      "Maintenant, roule doucement sur le dos si tu veux. Laisse tes bras se reposer. Tu peux aussi rester sur le côté."
+    ]
+  },
+  "workshops": [
+    {
+      "id": "arbre",
+      "name": "Trouver son équilibre dans l’arbre",
+      "summary": "Jambes et équilibre · un mur à portée de main",
+      "cover": "vrksasana",
+      "steps": [
+        {
+          "title": "Réveiller les pieds",
+          "imageId": "tadasana",
+          "imageVariant": "full",
+          "text": "Place-toi près du mur. Sens le talon et les deux bords de chaque avant-pied. Monte lentement sur les pointes puis redescends, trois fois si cela te convient.",
+          "weight": 40,
+          "clip": "atelier_arbre_0"
+        },
+        {
+          "title": "Renforcer les jambes",
+          "imageId": "tadasana",
+          "imageVariant": "easy",
+          "text": "Une main au mur, recule un peu les hanches comme pour t’asseoir. Plie à peine les genoux dans la direction des pieds. Repousse le sol. Recommence doucement trois fois.",
+          "weight": 40,
+          "clip": "atelier_arbre_1"
+        },
+        {
+          "title": "Déplacer le poids",
+          "imageId": "vrksasana",
+          "imageVariant": "easy",
+          "text": "Garde le regard sur un point fixe. Déplace le poids vers la gauche, le talon droit se soulève. Repose-le et change de côté. Garde toujours les orteils au sol.",
+          "weight": 40,
+          "clip": "atelier_arbre_2"
+        },
+        {
+          "title": "Arbre sur le pied gauche",
+          "imageId": "vrksasana",
+          "imageVariant": "full",
+          "text": "Appuie-toi sur la jambe gauche. Ouvre un peu le genou droit. Garde la pointe au sol ou pose le pied contre le mollet, jamais sur le genou. Après deux souffles, repose le pied.",
+          "weight": 40,
+          "clip": "atelier_arbre_3"
+        },
+        {
+          "title": "Retrouver les deux pieds",
+          "imageId": "tadasana",
+          "imageVariant": "full",
+          "text": "Replace tes pieds côte à côte. Relâche les épaules. Sens si tu peux respirer librement. Si tu vacilles, garde la main au mur pour la suite.",
+          "weight": 40,
+          "clip": "atelier_arbre_4"
+        },
+        {
+          "title": "Arbre sur le pied droit",
+          "imageId": "vrksasana",
+          "imageVariant": "full",
+          "text": "Transfère le poids à droite. Ouvre le genou gauche sans forcer. Garde les orteils au sol ou le pied contre le mollet. Après deux souffles, retrouve tes deux pieds et relâche les bras.",
+          "weight": 40,
+          "clip": "atelier_arbre_5"
+        }
+      ]
+    },
+    {
+      "id": "chien",
+      "name": "Vers le chien tête en bas",
+      "summary": "Poignets et épaules · du mur au tapis",
+      "cover": "adho-mukha",
+      "steps": [
+        {
+          "title": "Préparer les poignets",
+          "imageId": "tadasana",
+          "imageVariant": "full",
+          "text": "Debout, ouvre et ferme les mains. Dessine de petits cercles avec les poignets dans les deux sens. En cas de douleur, arrête. Tu peux faire tout cet atelier au mur.",
+          "weight": 40,
+          "clip": "atelier_chien_0"
+        },
+        {
+          "title": "Repousser le mur",
+          "imageId": "adho-mukha",
+          "imageVariant": "easy",
+          "text": "Face au mur, pose les paumes à hauteur des épaules. Recule à petits pas, genoux souples. Repousse le mur et allonge le dos. Pour sortir, marche vers le mur.",
+          "weight": 40,
+          "clip": "atelier_chien_1"
+        },
+        {
+          "title": "Descendre en douceur",
+          "imageId": "marjaryasana",
+          "imageVariant": "easy",
+          "text": "Reviens debout. Avec une chaise stable comme appui, pose un genou puis l’autre sur un tapis plié. Pose les mains sous les épaules. Si tes genoux sont sensibles, reste au mur.",
+          "weight": 40,
+          "clip": "atelier_chien_2"
+        },
+        {
+          "title": "Doser le poids",
+          "imageId": "marjaryasana",
+          "imageVariant": "full",
+          "text": "À quatre pattes, écarte les doigts. Repousse doucement le tapis. Recule les hanches puis reviens au-dessus des mains, trois fois. Si les poignets tirent, reviens au mur.",
+          "weight": 40,
+          "clip": "atelier_chien_3"
+        },
+        {
+          "title": "Essayer une courte inversion",
+          "imageId": "adho-mukha",
+          "imageVariant": "full",
+          "text": "Si tu es à l’aise, retourne les orteils et soulève doucement le bassin. Garde les genoux pliés et la nuque libre. Après deux respirations, repose les genoux. Tu peux rester au sol.",
+          "weight": 40,
+          "clip": "atelier_chien_4"
+        },
+        {
+          "title": "Relâcher les appuis",
+          "imageId": "marjaryasana",
+          "imageVariant": "easy",
+          "text": "Repose les genoux, un par un. Ramène les mains près des genoux et redresse doucement le buste. Détends les doigts. Reste au repos aussi longtemps que nécessaire.",
+          "weight": 40,
+          "clip": "atelier_chien_5"
+        }
+      ]
+    },
+    {
+      "id": "avantbras",
+      "name": "Préparer les inversions sur les avant-bras",
+      "summary": "Épaules et tronc · préparation à la posture sur la tête, sans appui sur le crâne",
+      "cover": "adho-mukha*",
+      "steps": [
+        {
+          "title": "Garder la tête libre",
+          "imageId": "tadasana",
+          "imageVariant": "full",
+          "text": "Cet atelier se fait sans poser la tête au sol. Garde les pieds au sol. Si tu ressens une douleur ou un vertige, arrête. Pour la posture sur la tête, pratique avec un professeur qualifié en personne.",
+          "weight": 40,
+          "clip": "atelier_avantbras_0"
+        },
+        {
+          "title": "Activer les épaules",
+          "imageId": "",
+          "imageVariant": "full",
+          "text": "Pose les avant-bras au mur, les coudes sous les épaules. Fais un petit pas en arrière. Repousse le mur en respirant librement, puis relâche. Répète deux fois.",
+          "weight": 40,
+          "clip": "atelier_avantbras_1"
+        },
+        {
+          "title": "Descendre en douceur",
+          "imageId": "marjaryasana",
+          "imageVariant": "easy",
+          "text": "Reviens debout. Avec une chaise stable comme appui, pose un genou puis l’autre sur un tapis plié. Pose les mains sous les épaules. Si tes genoux sont sensibles, reste au mur.",
+          "weight": 40,
+          "clip": "atelier_avantbras_2"
+        },
+        {
+          "title": "Stabiliser le tronc",
+          "imageId": "",
+          "imageVariant": "full",
+          "text": "À quatre pattes, dépose un avant-bras puis l’autre, coudes sous les épaules. Garde les genoux posés. Repousse le tapis, tête dégagée. Allonge une jambe, orteils au sol, puis ramène le genou. Change de côté.",
+          "weight": 40,
+          "clip": "atelier_avantbras_3"
+        },
+        {
+          "title": "Préparer le dauphin",
+          "imageId": "",
+          "imageVariant": "full",
+          "text": "Garde les genoux au sol et les avant-bras parallèles. Recule un peu le bassin vers les talons, puis reviens au-dessus des coudes. Garde la tête loin du sol. Repose-toi entre les essais.",
+          "weight": 40,
+          "clip": "atelier_avantbras_4"
+        },
+        {
+          "title": "Sortir sans élan",
+          "imageId": "",
+          "imageVariant": "full",
+          "text": "Garde les genoux posés. Recule le bassin, puis remonte sur une main et sur l’autre. Redresse-toi lentement et repose-toi. La séance se termine ici, sans bascule sur la tête.",
+          "weight": 40,
+          "clip": "atelier_avantbras_5"
+        }
+      ]
+    }
+  ]
 }
