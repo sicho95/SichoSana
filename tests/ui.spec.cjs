@@ -681,11 +681,11 @@ test('v231: oiseau de paradis, préparation indépendante et équilibre sans lia
  await expect(page.locator('.session')).toContainText('Étape 1 sur 18');
  await expect(page.locator('.session')).toContainText('Équilibre sans liaison');
  await page.locator('[data-action="cancel-session"]').click();
+ await page.locator('[data-action="yoga-tab"][data-value="seances"]').click();
+ await test.step('Ateliers et passage de l’étoile au chat',()=>checkWorkshopsAndBridges(page));
 });
 
-test('v231: ateliers et passage de l’étoile au chat en deux temps',async({page})=>{
- await page.setViewportSize({width:390,height:844});await signIn(page);
- await page.locator('#bottomnav [data-value="yoga"]').click();
+async function checkWorkshopsAndBridges(page){
  for(const id of ['chien','arbre','avantbras']){
   await page.locator('[data-action="workshop"][data-value="'+id+'"]').click();
   await expect(page.locator('.practice-heading .pill')).toHaveText('Étape 1 sur 6');
@@ -703,4 +703,6 @@ test('v231: ateliers et passage de l’étoile au chat en deux temps',async({pag
  await page.clock.fastForward(15000);
  await expect(page.locator('.transition-label')).toHaveCount(0);
  await expect(page.locator('.practice-heading .pill')).toHaveText('Étape 4 sur 6');
-});
+
+ await page.locator('[data-action="cancel-session"]').click();
+}
