@@ -5,6 +5,7 @@ import asyncio
 import hashlib
 import json
 import re
+import unicodedata
 import subprocess
 from pathlib import Path
 
@@ -15,9 +16,18 @@ def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 def spoken_title(pose, variant=None):
+    # Translittération sans diacritiques pour le synthétiseur, graphie savante conservée à l'écran.
     name = pose.get("nom", "").lower()
     name = {"tadasana":"la ","balasana":"la ","marjaryasana":"le ","adho-mukha":"le ","virabhadrasana2":"le ","bhujangasana":"le ","baddha-konasana":"le ","vrksasana":"l’","anjaneyasana":"la ","paschimottanasana":"la ","supta-matsyendrasana":"la ","setu-bandha":"le ","savasana":"la ","urdhva-hastasana":"les ","uttanasana":"la ","ardha-uttanasana":"la ","phalakasana":"la ","chaturanga":"la ","urdhva-mukha":"le ","ardha-chandra-lateral":"l’","utthita-tadasana":"l’","utkata-konasana":"la ","trikonasana":"le ","parsvottanasana":"la ","skandasana":"la ","utthita-parsvakonasana":"l’","baddha-parsvakonasana":"l’","svarga-dvijasana":"l’"}.get(pose["id"], "") + name.replace(" ii", " deux")
-    return "Maintenant, on va faire " + name + (", en douceur" if variant == "easy" else "") + ". "
+    sanskrit = pose.get("sanskrit", "").replace(" / ", " et ")
+    sanskrit = "".join(c for c in unicodedata.normalize("NFD", sanskrit) if not unicodedata.combining(c))
+    sanskrit = sanskrit.replace(" II", " deux")
+    if pose.get("advanced"):
+        # French-led sentence before Sanskrit reduces multilingual language switching.
+        title = name + (", en sanskrit " + sanskrit if sanskrit else "")
+    else:
+        title = (sanskrit + ", " if sanskrit else "") + name
+    return "Maintenant, nous allons pratiquer " + title + (", en version douce" if variant == "easy" else "") + ". "
 
 def clips(catalog, yoga, guidance, salutations, transitions):
     found = []

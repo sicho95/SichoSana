@@ -12,7 +12,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue dans ce moment pour toi. Tu peux t’installer comme tu le souhaites, les yeux ouverts ou fermés.",
+            "text": "Ce moment est pour toi. Tu peux t’installer comme tu le souhaites, les yeux ouverts ou fermés.",
             "clip": "med_respirer_00",
             "seconds": 50
           },
@@ -44,7 +44,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue dans ce moment pour toi. Tu peux t’installer comme tu le souhaites, les yeux ouverts ou fermés.",
+            "text": "Ce moment est pour toi. Tu peux t’installer comme tu le souhaites, les yeux ouverts ou fermés.",
             "clip": "med_respirer_00",
             "seconds": 30
           },
@@ -96,7 +96,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue dans ce moment pour toi. Tu peux t’installer comme tu le souhaites, les yeux ouverts ou fermés.",
+            "text": "Ce moment est pour toi. Tu peux t’installer comme tu le souhaites, les yeux ouverts ou fermés.",
             "clip": "med_respirer_00",
             "seconds": 20
           },
@@ -183,7 +183,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux prendre le temps de t’installer, dans une position où tu te sens suffisamment à l’aise.",
+            "text": "Tu peux prendre le temps de t’installer, dans une position où tu te sens suffisamment à l’aise.",
             "clip": "med_ancrage_00",
             "seconds": 48
           },
@@ -235,7 +235,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux prendre le temps de t’installer, dans une position où tu te sens suffisamment à l’aise.",
+            "text": "Tu peux prendre le temps de t’installer, dans une position où tu te sens suffisamment à l’aise.",
             "clip": "med_ancrage_00",
             "seconds": 30
           },
@@ -317,7 +317,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux prendre le temps de t’installer, dans une position où tu te sens suffisamment à l’aise.",
+            "text": "Tu peux prendre le temps de t’installer, dans une position où tu te sens suffisamment à l’aise.",
             "clip": "med_ancrage_00",
             "seconds": 20
           },
@@ -449,7 +449,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue dans ce moment de détente. Tu peux prendre le temps de trouver une position qui te convient.",
+            "text": "Prends un instant pour souffler. Tu peux prendre le temps de trouver une position qui te convient.",
             "clip": "med_detente_00",
             "seconds": 50
           },
@@ -511,7 +511,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue dans ce moment de détente. Tu peux prendre le temps de trouver une position qui te convient.",
+            "text": "Prends un instant pour souffler. Tu peux prendre le temps de trouver une position qui te convient.",
             "clip": "med_detente_00",
             "seconds": 30
           },
@@ -613,7 +613,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue dans ce moment de détente. Tu peux prendre le temps de trouver une position qui te convient.",
+            "text": "Prends un instant pour souffler. Tu peux prendre le temps de trouver une position qui te convient.",
             "clip": "med_detente_00",
             "seconds": 20
           },
@@ -775,7 +775,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux t’accorder ce moment pour te reposer, sans chercher à t’endormir à tout prix.",
+            "text": "Tu peux t’accorder ce moment pour te reposer, sans chercher à t’endormir à tout prix.",
             "clip": "med_sommeil_00",
             "seconds": 48
           },
@@ -852,7 +852,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux t’accorder ce moment pour te reposer, sans chercher à t’endormir à tout prix.",
+            "text": "Tu peux t’accorder ce moment pour te reposer, sans chercher à t’endormir à tout prix.",
             "clip": "med_sommeil_00",
             "seconds": 30
           },
@@ -974,7 +974,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux t’accorder ce moment pour te reposer, sans chercher à t’endormir à tout prix.",
+            "text": "Tu peux t’accorder ce moment pour te reposer, sans chercher à t’endormir à tout prix.",
             "clip": "med_sommeil_00",
             "seconds": 20
           },
@@ -1166,7 +1166,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux t’installer pour un moment où tu n’as rien à prouver ni à réussir.",
+            "text": "Tu peux t’installer pour un moment où tu n’as rien à prouver ni à réussir.",
             "clip": "med_gratitude_00",
             "seconds": 47
           },
@@ -1213,7 +1213,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux t’installer pour un moment où tu n’as rien à prouver ni à réussir.",
+            "text": "Tu peux t’installer pour un moment où tu n’as rien à prouver ni à réussir.",
             "clip": "med_gratitude_00",
             "seconds": 30
           },
@@ -1285,7 +1285,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux t’installer pour un moment où tu n’as rien à prouver ni à réussir.",
+            "text": "Tu peux t’installer pour un moment où tu n’as rien à prouver ni à réussir.",
             "clip": "med_gratitude_00",
             "seconds": 20
           },
@@ -1402,12 +1402,12 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux t’installer dans un endroit où tu as quelques minutes pour toi.",
+            "text": "Tu peux t’installer dans un endroit où tu as quelques minutes pour toi.",
             "clip": "med_clarte_00",
             "seconds": 49
           },
           {
-            "text": "Tu peux porter ton attention vers ce repère, sans chercher à la fixer parfaitement.",
+            "text": "Tu peux porter ton attention vers ce repère, et la laisser revenir si elle se disperse.",
             "clip": "med_clarte_03",
             "seconds": 49
           },
@@ -1459,7 +1459,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux t’installer dans un endroit où tu as quelques minutes pour toi.",
+            "text": "Tu peux t’installer dans un endroit où tu as quelques minutes pour toi.",
             "clip": "med_clarte_00",
             "seconds": 30
           },
@@ -1469,7 +1469,7 @@
             "seconds": 30
           },
           {
-            "text": "Tu peux porter ton attention vers ce repère, sans chercher à la fixer parfaitement.",
+            "text": "Tu peux porter ton attention vers ce repère, et la laisser revenir si elle se disperse.",
             "clip": "med_clarte_03",
             "seconds": 30
           },
@@ -1551,7 +1551,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux t’installer dans un endroit où tu as quelques minutes pour toi.",
+            "text": "Tu peux t’installer dans un endroit où tu as quelques minutes pour toi.",
             "clip": "med_clarte_00",
             "seconds": 20
           },
@@ -1566,7 +1566,7 @@
             "seconds": 20
           },
           {
-            "text": "Tu peux porter ton attention vers ce repère, sans chercher à la fixer parfaitement.",
+            "text": "Tu peux porter ton attention vers ce repère, et la laisser revenir si elle se disperse.",
             "clip": "med_clarte_03",
             "seconds": 20
           },
@@ -1698,7 +1698,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue dans cette petite pause. Tu peux laisser de côté ce que tu faisais, juste un instant.",
+            "text": "On fait une petite pause. Tu peux laisser de côté ce que tu faisais, juste un instant.",
             "clip": "med_pause-minute_00",
             "seconds": 45
           },
@@ -1720,7 +1720,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue dans cette petite pause. Tu peux laisser de côté ce que tu faisais, juste un instant.",
+            "text": "On fait une petite pause. Tu peux laisser de côté ce que tu faisais, juste un instant.",
             "clip": "med_pause-minute_00",
             "seconds": 30
           },
@@ -1752,7 +1752,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue dans cette petite pause. Tu peux laisser de côté ce que tu faisais, juste un instant.",
+            "text": "On fait une petite pause. Tu peux laisser de côté ce que tu faisais, juste un instant.",
             "clip": "med_pause-minute_00",
             "seconds": 20
           },
@@ -1809,7 +1809,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Si ta journée a été chargée, tu peux t’accorder quelques instants sans obligation.",
+            "text": "Si ta journée a été chargée, tu peux t’accorder quelques instants sans obligation.",
             "clip": "med_pression_00",
             "seconds": 45
           },
@@ -1851,7 +1851,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Si ta journée a été chargée, tu peux t’accorder quelques instants sans obligation.",
+            "text": "Si ta journée a été chargée, tu peux t’accorder quelques instants sans obligation.",
             "clip": "med_pression_00",
             "seconds": 30
           },
@@ -1913,7 +1913,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Si ta journée a été chargée, tu peux t’accorder quelques instants sans obligation.",
+            "text": "Si ta journée a été chargée, tu peux t’accorder quelques instants sans obligation.",
             "clip": "med_pression_00",
             "seconds": 20
           },
@@ -2015,7 +2015,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux prendre quelques minutes pour être avec ce que tu ressens, sans avoir à l’expliquer.",
+            "text": "Tu peux prendre quelques minutes pour être avec ce que tu ressens, sans avoir à l’expliquer.",
             "clip": "med_emotions_00",
             "seconds": 48
           },
@@ -2067,7 +2067,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux prendre quelques minutes pour être avec ce que tu ressens, sans avoir à l’expliquer.",
+            "text": "Tu peux prendre quelques minutes pour être avec ce que tu ressens, sans avoir à l’expliquer.",
             "clip": "med_emotions_00",
             "seconds": 30
           },
@@ -2149,7 +2149,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux prendre quelques minutes pour être avec ce que tu ressens, sans avoir à l’expliquer.",
+            "text": "Tu peux prendre quelques minutes pour être avec ce que tu ressens, sans avoir à l’expliquer.",
             "clip": "med_emotions_00",
             "seconds": 20
           },
@@ -2281,7 +2281,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux t’installer pour un moment où il n’est pas nécessaire de te comparer aux autres.",
+            "text": "Tu peux t’installer pour un moment où il n’est pas nécessaire de te comparer aux autres.",
             "clip": "med_confiance_00",
             "seconds": 48
           },
@@ -2291,7 +2291,7 @@
             "seconds": 48
           },
           {
-            "text": "Et tu peux remarquer ce qui t’a aidé à avancer, sans chercher une réponse parfaite.",
+            "text": "Et tu peux remarquer ce qui t’a aidé à avancer, sans chercher la réponse idéale.",
             "clip": "med_confiance_05",
             "seconds": 48
           },
@@ -2333,7 +2333,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux t’installer pour un moment où il n’est pas nécessaire de te comparer aux autres.",
+            "text": "Tu peux t’installer pour un moment où il n’est pas nécessaire de te comparer aux autres.",
             "clip": "med_confiance_00",
             "seconds": 30
           },
@@ -2348,7 +2348,7 @@
             "seconds": 30
           },
           {
-            "text": "Et tu peux remarquer ce qui t’a aidé à avancer, sans chercher une réponse parfaite.",
+            "text": "Et tu peux remarquer ce qui t’a aidé à avancer, sans chercher la réponse idéale.",
             "clip": "med_confiance_05",
             "seconds": 30
           },
@@ -2415,7 +2415,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux t’installer pour un moment où il n’est pas nécessaire de te comparer aux autres.",
+            "text": "Tu peux t’installer pour un moment où il n’est pas nécessaire de te comparer aux autres.",
             "clip": "med_confiance_00",
             "seconds": 20
           },
@@ -2440,7 +2440,7 @@
             "seconds": 20
           },
           {
-            "text": "Et tu peux remarquer ce qui t’a aidé à avancer, sans chercher une réponse parfaite.",
+            "text": "Et tu peux remarquer ce qui t’a aidé à avancer, sans chercher la réponse idéale.",
             "clip": "med_confiance_05",
             "seconds": 20
           },
@@ -2547,7 +2547,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux t’offrir ces quelques minutes sans avoir besoin de mériter ce moment.",
+            "text": "Tu peux t’offrir ces quelques minutes sans avoir besoin de mériter ce moment.",
             "clip": "med_bienveillance_00",
             "seconds": 50
           },
@@ -2609,7 +2609,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux t’offrir ces quelques minutes sans avoir besoin de mériter ce moment.",
+            "text": "Tu peux t’offrir ces quelques minutes sans avoir besoin de mériter ce moment.",
             "clip": "med_bienveillance_00",
             "seconds": 30
           },
@@ -2684,7 +2684,7 @@
             "seconds": 30
           },
           {
-            "text": "Tu n’as pas à être parfait pour prendre soin de toi.",
+            "text": "Tu peux prendre soin de toi, tel que tu es aujourd’hui.",
             "clip": "med_bienveillance_23",
             "seconds": 30
           },
@@ -2711,7 +2711,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux t’offrir ces quelques minutes sans avoir besoin de mériter ce moment.",
+            "text": "Tu peux t’offrir ces quelques minutes sans avoir besoin de mériter ce moment.",
             "clip": "med_bienveillance_00",
             "seconds": 20
           },
@@ -2826,7 +2826,7 @@
             "seconds": 20
           },
           {
-            "text": "Tu n’as pas à être parfait pour prendre soin de toi.",
+            "text": "Tu peux prendre soin de toi, tel que tu es aujourd’hui.",
             "clip": "med_bienveillance_23",
             "seconds": 20
           },
@@ -2873,7 +2873,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux t’installer pour quelques instants où tu n’as rien à résoudre.",
+            "text": "Tu peux t’installer pour quelques instants où tu n’as rien à résoudre.",
             "clip": "med_lacher-prise_00",
             "seconds": 50
           },
@@ -2935,7 +2935,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux t’installer pour quelques instants où tu n’as rien à résoudre.",
+            "text": "Tu peux t’installer pour quelques instants où tu n’as rien à résoudre.",
             "clip": "med_lacher-prise_00",
             "seconds": 30
           },
@@ -3037,7 +3037,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux t’installer pour quelques instants où tu n’as rien à résoudre.",
+            "text": "Tu peux t’installer pour quelques instants où tu n’as rien à résoudre.",
             "clip": "med_lacher-prise_00",
             "seconds": 20
           },
@@ -3200,7 +3200,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux te donner quelques minutes pour revenir à toi, sans rien résoudre.",
+            "text": "Tu peux te donner quelques minutes pour revenir à toi, sans rien résoudre.",
             "clip": "med_recentrage_00",
             "seconds": 50
           },
@@ -3232,7 +3232,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux te donner quelques minutes pour revenir à toi, sans rien résoudre.",
+            "text": "Tu peux te donner quelques minutes pour revenir à toi, sans rien résoudre.",
             "clip": "med_recentrage_00",
             "seconds": 30
           },
@@ -3284,7 +3284,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux te donner quelques minutes pour revenir à toi, sans rien résoudre.",
+            "text": "Tu peux te donner quelques minutes pour revenir à toi, sans rien résoudre.",
             "clip": "med_recentrage_00",
             "seconds": 20
           },
@@ -3372,7 +3372,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue dans cette petite parenthèse. Tu peux laisser ton activité de côté, juste un instant.",
+            "text": "On va prendre un instant pour se recentrer. Tu peux laisser ton activité de côté, juste un instant.",
             "clip": "med_reconcentration_00",
             "seconds": 50
           },
@@ -3404,7 +3404,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue dans cette petite parenthèse. Tu peux laisser ton activité de côté, juste un instant.",
+            "text": "On va prendre un instant pour se recentrer. Tu peux laisser ton activité de côté, juste un instant.",
             "clip": "med_reconcentration_00",
             "seconds": 30
           },
@@ -3456,7 +3456,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue dans cette petite parenthèse. Tu peux laisser ton activité de côté, juste un instant.",
+            "text": "On va prendre un instant pour se recentrer. Tu peux laisser ton activité de côté, juste un instant.",
             "clip": "med_reconcentration_00",
             "seconds": 20
           },
@@ -3811,7 +3811,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux prendre ce moment pour observer une habitude que tu souhaites faire évoluer.",
+            "text": "Tu peux prendre ce moment pour observer une habitude que tu souhaites faire évoluer.",
             "clip": "med_habitude_00",
             "seconds": 46
           },
@@ -3841,7 +3841,7 @@
             "seconds": 47
           },
           {
-            "text": "Elle n’a pas besoin d’être parfaite pour t’aider à faire un choix.",
+            "text": "Même toute simple, elle peut t’aider à faire un choix.",
             "clip": "med_habitude_15",
             "seconds": 46
           },
@@ -3858,7 +3858,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux prendre ce moment pour observer une habitude que tu souhaites faire évoluer.",
+            "text": "Tu peux prendre ce moment pour observer une habitude que tu souhaites faire évoluer.",
             "clip": "med_habitude_00",
             "seconds": 30
           },
@@ -3908,7 +3908,7 @@
             "seconds": 30
           },
           {
-            "text": "Elle n’a pas besoin d’être parfaite pour t’aider à faire un choix.",
+            "text": "Même toute simple, elle peut t’aider à faire un choix.",
             "clip": "med_habitude_15",
             "seconds": 30
           },
@@ -3930,7 +3930,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux prendre ce moment pour observer une habitude que tu souhaites faire évoluer.",
+            "text": "Tu peux prendre ce moment pour observer une habitude que tu souhaites faire évoluer.",
             "clip": "med_habitude_00",
             "seconds": 20
           },
@@ -4005,7 +4005,7 @@
             "seconds": 20
           },
           {
-            "text": "Elle n’a pas besoin d’être parfaite pour t’aider à faire un choix.",
+            "text": "Même toute simple, elle peut t’aider à faire un choix.",
             "clip": "med_habitude_15",
             "seconds": 20
           },
@@ -4048,7 +4048,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux t’accorder quelques instants pour remarquer ce qui a de la valeur pour toi.",
+            "text": "Tu peux t’accorder quelques instants pour remarquer ce qui a de la valeur pour toi.",
             "clip": "med_gratitude-profonde_00",
             "seconds": 45
           },
@@ -4090,7 +4090,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux t’accorder quelques instants pour remarquer ce qui a de la valeur pour toi.",
+            "text": "Tu peux t’accorder quelques instants pour remarquer ce qui a de la valeur pour toi.",
             "clip": "med_gratitude-profonde_00",
             "seconds": 30
           },
@@ -4152,7 +4152,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux t’accorder quelques instants pour remarquer ce qui a de la valeur pour toi.",
+            "text": "Tu peux t’accorder quelques instants pour remarquer ce qui a de la valeur pour toi.",
             "clip": "med_gratitude-profonde_00",
             "seconds": 20
           },
@@ -4255,7 +4255,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux prendre ce moment pour toi, sans avoir à le mériter.",
+            "text": "Tu peux prendre ce moment pour toi, sans avoir à le mériter.",
             "clip": "med_amour-de-soi_00",
             "seconds": 48
           },
@@ -4307,7 +4307,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux prendre ce moment pour toi, sans avoir à le mériter.",
+            "text": "Tu peux prendre ce moment pour toi, sans avoir à le mériter.",
             "clip": "med_amour-de-soi_00",
             "seconds": 30
           },
@@ -4389,7 +4389,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux prendre ce moment pour toi, sans avoir à le mériter.",
+            "text": "Tu peux prendre ce moment pour toi, sans avoir à le mériter.",
             "clip": "med_amour-de-soi_00",
             "seconds": 20
           },
@@ -4522,7 +4522,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux prendre ces quelques minutes pour retrouver ton corps, tel qu’il est aujourd’hui.",
+            "text": "Tu peux prendre ces quelques minutes pour retrouver ton corps, tel qu’il est aujourd’hui.",
             "clip": "med_corps-esprit_00",
             "seconds": 48
           },
@@ -4574,7 +4574,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux prendre ces quelques minutes pour retrouver ton corps, tel qu’il est aujourd’hui.",
+            "text": "Tu peux prendre ces quelques minutes pour retrouver ton corps, tel qu’il est aujourd’hui.",
             "clip": "med_corps-esprit_00",
             "seconds": 30
           },
@@ -4656,7 +4656,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux prendre ces quelques minutes pour retrouver ton corps, tel qu’il est aujourd’hui.",
+            "text": "Tu peux prendre ces quelques minutes pour retrouver ton corps, tel qu’il est aujourd’hui.",
             "clip": "med_corps-esprit_00",
             "seconds": 20
           },
@@ -4789,7 +4789,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux t’installer assis ou allongé, dans une position confortable.",
+            "text": "Tu peux t’installer assis ou allongé, dans une position confortable.",
             "clip": "med_balayage-corporel_00",
             "seconds": 48
           },
@@ -4866,7 +4866,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux t’installer assis ou allongé, dans une position confortable.",
+            "text": "Tu peux t’installer assis ou allongé, dans une position confortable.",
             "clip": "med_balayage-corporel_00",
             "seconds": 30
           },
@@ -4988,7 +4988,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux t’installer assis ou allongé, dans une position confortable.",
+            "text": "Tu peux t’installer assis ou allongé, dans une position confortable.",
             "clip": "med_balayage-corporel_00",
             "seconds": 20
           },
@@ -5181,7 +5181,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux t’installer dans un endroit où tu te sens suffisamment à l’aise.",
+            "text": "Tu peux t’installer dans un endroit où tu te sens suffisamment à l’aise.",
             "clip": "med_metta_00",
             "seconds": 50
           },
@@ -5243,7 +5243,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux t’installer dans un endroit où tu te sens suffisamment à l’aise.",
+            "text": "Tu peux t’installer dans un endroit où tu te sens suffisamment à l’aise.",
             "clip": "med_metta_00",
             "seconds": 30
           },
@@ -5263,7 +5263,7 @@
             "seconds": 30
           },
           {
-            "text": "Il n’est pas nécessaire de croire parfaitement à ces mots.",
+            "text": "Tu peux laisser ces mots résonner, même si tu as des doutes.",
             "clip": "med_metta_06",
             "seconds": 30
           },
@@ -5345,7 +5345,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux t’installer dans un endroit où tu te sens suffisamment à l’aise.",
+            "text": "Tu peux t’installer dans un endroit où tu te sens suffisamment à l’aise.",
             "clip": "med_metta_00",
             "seconds": 20
           },
@@ -5375,7 +5375,7 @@
             "seconds": 20
           },
           {
-            "text": "Il n’est pas nécessaire de croire parfaitement à ces mots.",
+            "text": "Tu peux laisser ces mots résonner, même si tu as des doutes.",
             "clip": "med_metta_06",
             "seconds": 20
           },
@@ -5508,7 +5508,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Choisis pour cette marche un espace sûr, dégagé et sans circulation.",
+            "text": "Choisis pour cette marche un espace sûr, dégagé et sans circulation.",
             "clip": "med_marche-meditative_00",
             "seconds": 48
           },
@@ -5560,7 +5560,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Choisis pour cette marche un espace sûr, dégagé et sans circulation.",
+            "text": "Choisis pour cette marche un espace sûr, dégagé et sans circulation.",
             "clip": "med_marche-meditative_00",
             "seconds": 30
           },
@@ -5642,7 +5642,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Choisis pour cette marche un espace sûr, dégagé et sans circulation.",
+            "text": "Choisis pour cette marche un espace sûr, dégagé et sans circulation.",
             "clip": "med_marche-meditative_00",
             "seconds": 20
           },
@@ -5775,7 +5775,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux t’installer sans attendre que ton esprit soit calme.",
+            "text": "Tu peux t’installer sans attendre que ton esprit soit calme.",
             "clip": "med_observer-pensees_00",
             "seconds": 48
           },
@@ -5827,7 +5827,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux t’installer sans attendre que ton esprit soit calme.",
+            "text": "Tu peux t’installer sans attendre que ton esprit soit calme.",
             "clip": "med_observer-pensees_00",
             "seconds": 30
           },
@@ -5909,7 +5909,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux t’installer sans attendre que ton esprit soit calme.",
+            "text": "Tu peux t’installer sans attendre que ton esprit soit calme.",
             "clip": "med_observer-pensees_00",
             "seconds": 20
           },
@@ -6042,7 +6042,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue dans ce temps de repos guidé, inspiré du Yoga Nidra.",
+            "text": "Je vais te guider vers le repos, avec le Yoga Nidra.",
             "clip": "med_nidra_00",
             "seconds": 50
           },
@@ -6134,7 +6134,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue dans ce temps de repos guidé, inspiré du Yoga Nidra.",
+            "text": "Je vais te guider vers le repos, avec le Yoga Nidra.",
             "clip": "med_nidra_00",
             "seconds": 30
           },
@@ -6286,7 +6286,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue dans ce temps de repos guidé, inspiré du Yoga Nidra.",
+            "text": "Je vais te guider vers le repos, avec le Yoga Nidra.",
             "clip": "med_nidra_00",
             "seconds": 20
           },
@@ -6524,7 +6524,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux t’installer dans un endroit où tu as quelques minutes pour toi.",
+            "text": "Tu peux t’installer dans un endroit où tu as quelques minutes pour toi.",
             "clip": "med_refuge-interieur_00",
             "seconds": 48
           },
@@ -6576,7 +6576,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux t’installer dans un endroit où tu as quelques minutes pour toi.",
+            "text": "Tu peux t’installer dans un endroit où tu as quelques minutes pour toi.",
             "clip": "med_refuge-interieur_00",
             "seconds": 30
           },
@@ -6658,7 +6658,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux t’installer dans un endroit où tu as quelques minutes pour toi.",
+            "text": "Tu peux t’installer dans un endroit où tu as quelques minutes pour toi.",
             "clip": "med_refuge-interieur_00",
             "seconds": 20
           },
@@ -6796,7 +6796,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue dans ce nouveau moment. Tu peux t’installer assis, les yeux ouverts, dans une pièce éclairée.",
+            "text": "On va se réveiller en douceur. Tu peux t’installer assis, les yeux ouverts, dans une pièce éclairée.",
             "clip": "med_reveil-energie_00",
             "seconds": 75
           },
@@ -6818,7 +6818,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue dans ce nouveau moment. Tu peux t’installer assis, les yeux ouverts, dans une pièce éclairée.",
+            "text": "On va se réveiller en douceur. Tu peux t’installer assis, les yeux ouverts, dans une pièce éclairée.",
             "clip": "med_reveil-energie_00",
             "seconds": 42
           },
@@ -6855,7 +6855,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue dans ce nouveau moment. Tu peux t’installer assis, les yeux ouverts, dans une pièce éclairée.",
+            "text": "On va se réveiller en douceur. Tu peux t’installer assis, les yeux ouverts, dans une pièce éclairée.",
             "clip": "med_reveil-energie_00",
             "seconds": 30
           },
@@ -6923,7 +6923,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux t’installer assis dans un endroit où tu te sens suffisamment à l’aise.",
+            "text": "Tu peux t’installer assis dans un endroit où tu te sens suffisamment à l’aise.",
             "clip": "med_dynamisme_00",
             "seconds": 75
           },
@@ -6965,7 +6965,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux t’installer assis dans un endroit où tu te sens suffisamment à l’aise.",
+            "text": "Tu peux t’installer assis dans un endroit où tu te sens suffisamment à l’aise.",
             "clip": "med_dynamisme_00",
             "seconds": 50
           },
@@ -7027,7 +7027,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux t’installer assis dans un endroit où tu te sens suffisamment à l’aise.",
+            "text": "Tu peux t’installer assis dans un endroit où tu te sens suffisamment à l’aise.",
             "clip": "med_dynamisme_00",
             "seconds": 33
           },
@@ -7135,7 +7135,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux prendre ce temps sans te demander de produire un résultat.",
+            "text": "Tu peux prendre ce temps sans te demander de produire un résultat.",
             "clip": "med_motivation_00",
             "seconds": 68
           },
@@ -7172,7 +7172,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux prendre ce temps sans te demander de produire un résultat.",
+            "text": "Tu peux prendre ce temps sans te demander de produire un résultat.",
             "clip": "med_motivation_00",
             "seconds": 43
           },
@@ -7229,7 +7229,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux prendre ce temps sans te demander de produire un résultat.",
+            "text": "Tu peux prendre ce temps sans te demander de produire un résultat.",
             "clip": "med_motivation_00",
             "seconds": 30
           },
@@ -7327,7 +7327,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Prends ce moment avant ton entraînement, dans un espace sûr et au repos.",
+            "text": "Prends ce moment avant ton entraînement, dans un espace sûr et au repos.",
             "clip": "med_avant-sport_00",
             "seconds": 75
           },
@@ -7369,7 +7369,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Prends ce moment avant ton entraînement, dans un espace sûr et au repos.",
+            "text": "Prends ce moment avant ton entraînement, dans un espace sûr et au repos.",
             "clip": "med_avant-sport_00",
             "seconds": 50
           },
@@ -7431,7 +7431,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Prends ce moment avant ton entraînement, dans un espace sûr et au repos.",
+            "text": "Prends ce moment avant ton entraînement, dans un espace sûr et au repos.",
             "clip": "med_avant-sport_00",
             "seconds": 33
           },
@@ -7539,7 +7539,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Ce moment commence après ton retour au calme, lorsque tu peux respirer confortablement.",
+            "text": "Ce moment commence après ton retour au calme, lorsque tu peux respirer confortablement.",
             "clip": "med_apres-effort_00",
             "seconds": 68
           },
@@ -7576,7 +7576,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Ce moment commence après ton retour au calme, lorsque tu peux respirer confortablement.",
+            "text": "Ce moment commence après ton retour au calme, lorsque tu peux respirer confortablement.",
             "clip": "med_apres-effort_00",
             "seconds": 43
           },
@@ -7633,7 +7633,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Ce moment commence après ton retour au calme, lorsque tu peux respirer confortablement.",
+            "text": "Ce moment commence après ton retour au calme, lorsque tu peux respirer confortablement.",
             "clip": "med_apres-effort_00",
             "seconds": 30
           },
@@ -7731,7 +7731,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Installe-toi après ton retour au calme, lorsque ton souffle est redevenu confortable.",
+            "text": "Installe-toi après ton retour au calme, lorsque ton souffle est redevenu confortable.",
             "clip": "med_muscles-post-sport_00",
             "seconds": 81
           },
@@ -7788,7 +7788,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Installe-toi après ton retour au calme, lorsque ton souffle est redevenu confortable.",
+            "text": "Installe-toi après ton retour au calme, lorsque ton souffle est redevenu confortable.",
             "clip": "med_muscles-post-sport_00",
             "seconds": 50
           },
@@ -7880,7 +7880,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Installe-toi après ton retour au calme, lorsque ton souffle est redevenu confortable.",
+            "text": "Installe-toi après ton retour au calme, lorsque ton souffle est redevenu confortable.",
             "clip": "med_muscles-post-sport_00",
             "seconds": 34
           },
@@ -8028,7 +8028,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue dans ce temps de récupération. Tu peux t’installer au calme, après avoir retrouvé un souffle confortable.",
+            "text": "On va prendre le temps de récupérer. Tu peux t’installer au calme, après avoir retrouvé un souffle confortable.",
             "clip": "med_recuperation-profonde_00",
             "seconds": 136
           },
@@ -8058,7 +8058,7 @@
             "seconds": 137
           },
           {
-            "text": "Tu peux sentir tes épaules et tes bras, sans chercher une détente parfaite.",
+            "text": "Tu peux sentir tes épaules et tes bras, sans les obliger à se détendre.",
             "clip": "med_recuperation-profonde_15",
             "seconds": 136
           },
@@ -8085,7 +8085,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue dans ce temps de récupération. Tu peux t’installer au calme, après avoir retrouvé un souffle confortable.",
+            "text": "On va prendre le temps de récupérer. Tu peux t’installer au calme, après avoir retrouvé un souffle confortable.",
             "clip": "med_recuperation-profonde_00",
             "seconds": 83
           },
@@ -8135,7 +8135,7 @@
             "seconds": 83
           },
           {
-            "text": "Tu peux sentir tes épaules et tes bras, sans chercher une détente parfaite.",
+            "text": "Tu peux sentir tes épaules et tes bras, sans les obliger à se détendre.",
             "clip": "med_recuperation-profonde_15",
             "seconds": 83
           },
@@ -8177,7 +8177,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue dans ce temps de récupération. Tu peux t’installer au calme, après avoir retrouvé un souffle confortable.",
+            "text": "On va prendre le temps de récupérer. Tu peux t’installer au calme, après avoir retrouvé un souffle confortable.",
             "clip": "med_recuperation-profonde_00",
             "seconds": 57
           },
@@ -8252,7 +8252,7 @@
             "seconds": 58
           },
           {
-            "text": "Tu peux sentir tes épaules et tes bras, sans chercher une détente parfaite.",
+            "text": "Tu peux sentir tes épaules et tes bras, sans les obliger à se détendre.",
             "clip": "med_recuperation-profonde_15",
             "seconds": 58
           },
@@ -8325,7 +8325,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux t’installer confortablement, dans une position où ton corps est bien soutenu.",
+            "text": "Tu peux t’installer confortablement, dans une position où ton corps est bien soutenu.",
             "clip": "med_jacobson_00",
             "seconds": 109
           },
@@ -8382,7 +8382,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux t’installer confortablement, dans une position où ton corps est bien soutenu.",
+            "text": "Tu peux t’installer confortablement, dans une position où ton corps est bien soutenu.",
             "clip": "med_jacobson_00",
             "seconds": 66
           },
@@ -8474,7 +8474,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux t’installer confortablement, dans une position où ton corps est bien soutenu.",
+            "text": "Tu peux t’installer confortablement, dans une position où ton corps est bien soutenu.",
             "clip": "med_jacobson_00",
             "seconds": 46
           },
@@ -8622,7 +8622,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux choisir un endroit calme, assis ou allongé, où tu ne risques pas de t’endormir dans une situation dangereuse.",
+            "text": "Tu peux choisir un endroit calme, assis ou allongé, où tu ne risques pas de t’endormir dans une situation dangereuse.",
             "clip": "med_schultz_00",
             "seconds": 109
           },
@@ -8679,7 +8679,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux choisir un endroit calme, assis ou allongé, où tu ne risques pas de t’endormir dans une situation dangereuse.",
+            "text": "Tu peux choisir un endroit calme, assis ou allongé, où tu ne risques pas de t’endormir dans une situation dangereuse.",
             "clip": "med_schultz_00",
             "seconds": 66
           },
@@ -8771,7 +8771,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux choisir un endroit calme, assis ou allongé, où tu ne risques pas de t’endormir dans une situation dangereuse.",
+            "text": "Tu peux choisir un endroit calme, assis ou allongé, où tu ne risques pas de t’endormir dans une situation dangereuse.",
             "clip": "med_schultz_00",
             "seconds": 46
           },
@@ -8919,7 +8919,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Cette séance est un accompagnement de confort, et ne remplace pas un avis médical ni un traitement.",
+            "text": "Cette séance est un accompagnement de confort, et ne remplace pas un avis médical ni un traitement.",
             "clip": "med_douleur-apaisement_00",
             "seconds": 90
           },
@@ -8971,7 +8971,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Cette séance est un accompagnement de confort, et ne remplace pas un avis médical ni un traitement.",
+            "text": "Cette séance est un accompagnement de confort, et ne remplace pas un avis médical ni un traitement.",
             "clip": "med_douleur-apaisement_00",
             "seconds": 56
           },
@@ -9053,7 +9053,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Cette séance est un accompagnement de confort, et ne remplace pas un avis médical ni un traitement.",
+            "text": "Cette séance est un accompagnement de confort, et ne remplace pas un avis médical ni un traitement.",
             "clip": "med_douleur-apaisement_00",
             "seconds": 37
           },
@@ -9191,7 +9191,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Ce moment est destiné au confort lorsque tu vis avec une douleur déjà évaluée.",
+            "text": "Ce moment est destiné au confort lorsque tu vis avec une douleur déjà évaluée.",
             "clip": "med_douleur-persistante_00",
             "seconds": 136
           },
@@ -9248,7 +9248,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Ce moment est destiné au confort lorsque tu vis avec une douleur déjà évaluée.",
+            "text": "Ce moment est destiné au confort lorsque tu vis avec une douleur déjà évaluée.",
             "clip": "med_douleur-persistante_00",
             "seconds": 83
           },
@@ -9340,7 +9340,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Ce moment est destiné au confort lorsque tu vis avec une douleur déjà évaluée.",
+            "text": "Ce moment est destiné au confort lorsque tu vis avec une douleur déjà évaluée.",
             "clip": "med_douleur-persistante_00",
             "seconds": 57
           },
@@ -9488,7 +9488,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux t’accorder ce temps de repos dans un endroit sûr, où tu n’as pas à rester vigilant.",
+            "text": "Tu peux t’accorder ce temps de repos dans un endroit sûr, où tu n’as pas à rester vigilant.",
             "clip": "med_repos-profond_00",
             "seconds": 103
           },
@@ -9545,7 +9545,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux t’accorder ce temps de repos dans un endroit sûr, où tu n’as pas à rester vigilant.",
+            "text": "Tu peux t’accorder ce temps de repos dans un endroit sûr, où tu n’as pas à rester vigilant.",
             "clip": "med_repos-profond_00",
             "seconds": 63
           },
@@ -9637,7 +9637,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux t’accorder ce temps de repos dans un endroit sûr, où tu n’as pas à rester vigilant.",
+            "text": "Tu peux t’accorder ce temps de repos dans un endroit sûr, où tu n’as pas à rester vigilant.",
             "clip": "med_repos-profond_00",
             "seconds": 44
           },
@@ -9785,7 +9785,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux prendre ce moment pour une habitude quotidienne que tu souhaites faire évoluer.",
+            "text": "Tu peux prendre ce moment pour une habitude quotidienne que tu souhaites faire évoluer.",
             "clip": "med_habitude-profonde_00",
             "seconds": 90
           },
@@ -9837,7 +9837,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux prendre ce moment pour une habitude quotidienne que tu souhaites faire évoluer.",
+            "text": "Tu peux prendre ce moment pour une habitude quotidienne que tu souhaites faire évoluer.",
             "clip": "med_habitude-profonde_00",
             "seconds": 56
           },
@@ -9919,7 +9919,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux prendre ce moment pour une habitude quotidienne que tu souhaites faire évoluer.",
+            "text": "Tu peux prendre ce moment pour une habitude quotidienne que tu souhaites faire évoluer.",
             "clip": "med_habitude-profonde_00",
             "seconds": 37
           },
@@ -10057,7 +10057,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux t’installer confortablement, sans attendre de te sentir confiant.",
+            "text": "Tu peux t’installer confortablement, sans attendre de te sentir confiant.",
             "clip": "med_confiance-visualisation_00",
             "seconds": 80
           },
@@ -10082,7 +10082,7 @@
             "seconds": 80
           },
           {
-            "text": "Il n’est pas nécessaire de visualiser une réussite parfaite.",
+            "text": "Tu peux imaginer un petit pas qui te ferait déjà plaisir.",
             "clip": "med_confiance-visualisation_13",
             "seconds": 80
           },
@@ -10104,7 +10104,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux t’installer confortablement, sans attendre de te sentir confiant.",
+            "text": "Tu peux t’installer confortablement, sans attendre de te sentir confiant.",
             "clip": "med_confiance-visualisation_00",
             "seconds": 48
           },
@@ -10181,7 +10181,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux t’installer confortablement, sans attendre de te sentir confiant.",
+            "text": "Tu peux t’installer confortablement, sans attendre de te sentir confiant.",
             "clip": "med_confiance-visualisation_00",
             "seconds": 32
           },
@@ -10246,7 +10246,7 @@
             "seconds": 33
           },
           {
-            "text": "Il n’est pas nécessaire de visualiser une réussite parfaite.",
+            "text": "Tu peux imaginer un petit pas qui te ferait déjà plaisir.",
             "clip": "med_confiance-visualisation_13",
             "seconds": 33
           },
@@ -10309,7 +10309,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux prendre ces quelques minutes pour préparer une situation qui compte pour toi.",
+            "text": "Tu peux prendre ces quelques minutes pour préparer une situation qui compte pour toi.",
             "clip": "med_evenement_00",
             "seconds": 75
           },
@@ -10351,7 +10351,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux prendre ces quelques minutes pour préparer une situation qui compte pour toi.",
+            "text": "Tu peux prendre ces quelques minutes pour préparer une situation qui compte pour toi.",
             "clip": "med_evenement_00",
             "seconds": 50
           },
@@ -10413,7 +10413,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux prendre ces quelques minutes pour préparer une situation qui compte pour toi.",
+            "text": "Tu peux prendre ces quelques minutes pour préparer une situation qui compte pour toi.",
             "clip": "med_evenement_00",
             "seconds": 33
           },
@@ -10478,7 +10478,7 @@
             "seconds": 33
           },
           {
-            "text": "Tu n’as pas besoin d’être parfaitement calme pour être présent.",
+            "text": "Même si tu ressens un peu de tension, tu peux rester présent.",
             "clip": "med_evenement_13",
             "seconds": 33
           },
@@ -10521,7 +10521,7 @@
       "scripts": {
         "discrete": [
           {
-            "text": "Bienvenue. Tu peux t’installer pour ce moment de repos, sans attendre que le sommeil arrive tout de suite.",
+            "text": "Tu peux t’installer pour ce moment de repos, sans attendre que le sommeil arrive tout de suite.",
             "clip": "med_sommeil-long_00",
             "seconds": 96
           },
@@ -10588,7 +10588,7 @@
         ],
         "equilibree": [
           {
-            "text": "Bienvenue. Tu peux t’installer pour ce moment de repos, sans attendre que le sommeil arrive tout de suite.",
+            "text": "Tu peux t’installer pour ce moment de repos, sans attendre que le sommeil arrive tout de suite.",
             "clip": "med_sommeil-long_00",
             "seconds": 63
           },
@@ -10690,7 +10690,7 @@
         ],
         "enveloppante": [
           {
-            "text": "Bienvenue. Tu peux t’installer pour ce moment de repos, sans attendre que le sommeil arrive tout de suite.",
+            "text": "Tu peux t’installer pour ce moment de repos, sans attendre que le sommeil arrive tout de suite.",
             "clip": "med_sommeil-long_00",
             "seconds": 43
           },

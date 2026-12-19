@@ -3,7 +3,7 @@
 'use strict';
 import * as Accounts from './auth.js';
 const $ = (s) => document.querySelector(s);
-const APP_VERSION='2.3.2', UI_BUILD='20261219-r10';
+const APP_VERSION='2.3.2', UI_BUILD='20261219-r11';
 let serverVersion=null, serverBuild=null, versionChecked=false;
 function versionPanel(){return '<section class="card version-panel"><h2>À propos de SichoSana</h2><p id="ui-version">Application : '+APP_VERSION+' · '+UI_BUILD+'</p><p id="server-version">Serveur : '+escapeHTML((serverVersion?(serverVersion+(serverBuild?' · '+serverBuild:'')):(versionChecked?'indisponible':'vérification…')))+'</p>'+(serverVersion&&(serverVersion!==APP_VERSION||(serverBuild&&serverBuild!==UI_BUILD))?'<p class="attention">Versions différentes. Actualise l’application avant de poursuivre.</p>':'')+'<button class="secondary" data-action="check-version">Vérifier la version</button></section>';}
 async function checkVersion(){try{const r=await fetch('/api/health',{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();serverVersion=typeof d.version==='string'?d.version:null;serverBuild=typeof d.build==='string'?d.build:null;}catch(_){serverVersion=null;}versionChecked=true;if(!session&&(page==='profile'||page==='admin')&&Accounts.loggedIn()&&!Accounts.mustChangePassword())render();}
@@ -547,7 +547,7 @@ function stopAudio(){
 }
 async function voiceManifest(){
  if(manifest)return manifest;
- for(const path of ['/voice/vivienne-fr-v11/manifest.json?v=20261219-r10']){
+ for(const path of ['/voice/vivienne-fr-v11/manifest.json?v=20261219-r11']){
   const res=await fetch(path,{cache:'no-store'});
   if(!res.ok)continue;
   const obj=await res.json();
@@ -562,7 +562,7 @@ function playReadyClip(clip,pack){
  // Identique au lecteur qui fonctionne dans ResurGo Running :
  // Un seul élément audio pour conserver l'autorisation de lecture Safari.
  if(audio)audio.pause();
- const url='/voice/'+encodeURIComponent(pack.packId)+'/'+encodeURIComponent(record.src)+'?v=20261219-r10';
+ const url='/voice/'+encodeURIComponent(pack.packId)+'/'+encodeURIComponent(record.src)+'?v=20261219-r11';
  if(!audio)audio=new Audio();
  audio.onended=()=>{if(playId===voicePlayId&&session?.closing&&session.closing.clip===clip)completeClosing(true);};
  audio.onerror=()=>{if(playId===voicePlayId&&session?.closing&&session.closing.clip===clip)completeClosing(false);};
@@ -754,17 +754,17 @@ async function autoSync(pullFirst=true){
 async function cacheVoicePack(){
  try{
   if(!('caches' in window))throw Error('Cache non disponible.');
-  const m=await voiceManifest(),cache=await caches.open('sichosana-vivienne-'+m.packId+'-r10'),items=Object.values(m.files);
+  const m=await voiceManifest(),cache=await caches.open('sichosana-vivienne-'+m.packId+'-r11'),items=Object.values(m.files);
   if(!originalBundleReady)throw Error('Illustrations originales indisponibles.');
   const artIds=[...new Set(originalArt.files.map(id=>originalArt.aliases?.[id]||id))];
   let done=0;voiceStatus='Téléchargement : 0 / '+items.length;render();
   for(const x of items){
-   const url='/voice/'+encodeURIComponent(m.packId)+'/'+encodeURIComponent(x.src)+'?v=20261219-r10';
+   const url='/voice/'+encodeURIComponent(m.packId)+'/'+encodeURIComponent(x.src)+'?v=20261219-r11';
    if(!await cache.match(url)){const r=await fetch(url);if(!r.ok)throw Error('Fichier absent : '+x.src);await cache.put(url,r.clone());}
    done++;voiceStatus='Téléchargement : '+done+' / '+items.length;
    const e=$('#voice-status');if(e)e.textContent=voiceStatus;
   }
-  const mr=await fetch('/voice/'+encodeURIComponent(m.packId)+'/manifest.json?v=20261219-r10');if(!mr.ok)throw Error('Manifeste indisponible');await cache.put('/voice/'+encodeURIComponent(m.packId)+'/manifest.json?v=20261219-r10',mr);
+  const mr=await fetch('/voice/'+encodeURIComponent(m.packId)+'/manifest.json?v=20261219-r11');if(!mr.ok)throw Error('Manifeste indisponible');await cache.put('/voice/'+encodeURIComponent(m.packId)+'/manifest.json?v=20261219-r11',mr);
   for(const id of artIds){const url='/media/original/'+encodeURIComponent(id)+'.png';if(!await cache.match(url)){const r=await fetch(url);if(!r.ok)throw Error('Illustration absente : '+id);await cache.put(url,r.clone());}}
   if(artIds.length!==58)throw Error('Bibliothèque incomplète');
   const variants=Object.keys(variantArt.files||{});if(variants.length!==14)throw Error('Variantes incomplètes');
