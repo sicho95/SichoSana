@@ -703,6 +703,17 @@ async function checkWorkshopsAndBridges(page){
  await page.clock.fastForward(15000);
  await expect(page.locator('.transition-label')).toHaveCount(0);
  await expect(page.locator('.practice-heading .pill')).toHaveText('Étape 4 sur 6');
-
+ await page.locator('[data-action="previous-step"]').click();
+ const mark=page.locator('.voice-mark');
+ await expect(mark).toHaveAttribute('data-value','bridge_chat_etoile_0');
+ await mark.click();
+ await expect(mark).toHaveAttribute('aria-pressed','true');
+ await page.clock.fastForward(16000);
+ await expect(mark).toHaveAttribute('data-value','bridge_chat_etoile_1');
+ await expect(mark).toHaveAttribute('aria-pressed','false');
  await page.locator('[data-action="cancel-session"]').click();
+ await page.locator('#bottomnav [data-value="profile"]').click();
+ await expect(page.locator('.review-voice code')).toHaveText('bridge_chat_etoile_0');
+ await page.locator('.review-voice button').click();
+ await expect(page.locator('.review-voice')).toHaveCount(0);
 }

@@ -796,6 +796,42 @@
     "ballon>dodo": [
       "On pose les mains à côté de soi. Plie tes genoux. Pose un coude sur le tapis et couche-toi sur le côté.",
       "Maintenant, roule doucement sur le dos si tu veux. Laisse tes bras se reposer. Tu peux aussi rester sur le côté."
+    ],
+    "soleil>montagne": [
+      "On redescend les bras tout doucement. Laisse les mains se poser le long de tes jambes.",
+      "Maintenant, sens tes pieds sur le tapis. Regarde devant toi et grandis comme une montagne."
+    ],
+    "etoile>soleil": [
+      "On referme les branches de l’étoile. Baisse les bras et rapproche un peu les pieds.",
+      "Maintenant, lève les mains comme pour dire bonjour au soleil. Puis laisse les bras redescendre."
+    ],
+    "chat>montagne": [
+      "On recule un peu les fesses. Avec ton adulte, redresse-toi sur les genoux. Pose un pied devant toi, bien à plat.",
+      "Donne la main à ton adulte. Pousse dans ton pied pour te lever doucement. Pose tes deux pieds et grandis comme une montagne."
+    ],
+    "chat>etoile": [
+      "On recule un peu les fesses. Avec ton adulte, redresse-toi sur les genoux. Pose un pied devant toi, bien à plat.",
+      "Prends la main de ton adulte pour te lever doucement. Quand tu es bien debout, écarte les pieds et ouvre les bras."
+    ],
+    "papillon>chat": [
+      "On sépare les pieds. Pose les mains à côté de toi. Fais passer tes jambes sur le côté.",
+      "Maintenant, tourne-toi vers tes mains. Mets tes genoux sous toi. Arrondis un peu le dos, comme un chat."
+    ],
+    "salut>papillon": [
+      "On reste assis. Pose tes mains sur le tapis. Passe les jambes devant toi et plie les genoux.",
+      "Maintenant, rapproche les plantes des pieds. Laisse tes genoux s’ouvrir comme des ailes, sans pousser."
+    ],
+    "tortue>papillon": [
+      "On pousse doucement dans les mains. Reviens à quatre pattes. Pose tes fesses sur le côté.",
+      "Maintenant, passe tes jambes devant toi. Plie les genoux et rapproche les pieds pour faire le papillon."
+    ],
+    "ballon>tortue": [
+      "On pose les mains à côté de soi. Passe tes jambes sur le côté. Tourne-toi pour te mettre à quatre pattes.",
+      "Maintenant, garde les mains devant toi. Recule un peu les fesses vers les talons. Tu peux aussi rester à quatre pattes."
+    ],
+    "dodo>ballon": [
+      "On plie les genoux. Roule doucement sur le côté. Pose les mains devant toi, près de ta poitrine.",
+      "Avec ton adulte, pousse doucement dans tes mains pour t’asseoir. Pose tes mains sur ton ventre et sens ton petit ballon."
     ]
   },
   "workshops": [

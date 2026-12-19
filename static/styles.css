@@ -667,3 +667,10 @@ html,body,button,a,input,select,textarea{touch-action:pan-x pan-y}
 .sleep-blackout{position:fixed;inset:0;z-index:2147483647;width:100%;height:100%;height:100dvh;background:#000!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;cursor:default;animation:sleep-blackout-in 2s ease-out both;touch-action:manipulation}
 @keyframes sleep-blackout-in{from{opacity:0}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){.sleep-blackout{animation:none}}
+
+.voice-actions{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap}
+.voice-mark.secondary{font-size:12px;padding:5px 10px;min-height:36px}
+.voice-mark[aria-pressed=true]{background:var(--sage-light)}
+.voice-item{display:grid;gap:10px;margin-top:16px;justify-items:start}
+.voice-item code{overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
+.voice-item audio{width:100%;min-width:0}

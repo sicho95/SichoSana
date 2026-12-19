@@ -60,3 +60,12 @@ class ExperienceTests(unittest.TestCase):
 
         self.assertNotIn('bonne nuit',data['closings']['sleep']['text'].lower())
         self.assertIn('repose-toi bien',data['closings']['sleep']['text'].lower())
+
+    def test_kids_reverse_routes(self):
+        kids=json.loads((ROOT/'static/data/meditations.json').read_text())['kids']
+        parts=json.loads((ROOT/'static/data/pose-guidance.json').read_text())['kidsBridges']
+        for series in kids['series']:
+            for before,after in zip(series['steps'],series['steps'][1:]):
+                route=parts[after+'>'+before]
+                self.assertEqual(len(route),2)
+                self.assertTrue(all(text.strip() for text in route))

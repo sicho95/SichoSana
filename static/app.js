@@ -3,7 +3,7 @@
 'use strict';
 import * as Accounts from './auth.js';
 const $ = (s) => document.querySelector(s);
-const APP_VERSION='2.3.2', UI_BUILD='20261219-r11';
+const APP_VERSION='2.3.2', UI_BUILD='20261219-r12';
 let serverVersion=null, serverBuild=null, versionChecked=false;
 function versionPanel(){return '<section class="card version-panel"><h2>À propos de SichoSana</h2><p id="ui-version">Application : '+APP_VERSION+' · '+UI_BUILD+'</p><p id="server-version">Serveur : '+escapeHTML((serverVersion?(serverVersion+(serverBuild?' · '+serverBuild:'')):(versionChecked?'indisponible':'vérification…')))+'</p>'+(serverVersion&&(serverVersion!==APP_VERSION||(serverBuild&&serverBuild!==UI_BUILD))?'<p class="attention">Versions différentes. Actualise l’application avant de poursuivre.</p>':'')+'<button class="secondary" data-action="check-version">Vérifier la version</button></section>';}
 async function checkVersion(){try{const r=await fetch('/api/health',{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();serverVersion=typeof d.version==='string'?d.version:null;serverBuild=typeof d.build==='string'?d.build:null;}catch(_){serverVersion=null;}versionChecked=true;if(!session&&(page==='profile'||page==='admin')&&Accounts.loggedIn()&&!Accounts.mustChangePassword())render();}
@@ -320,10 +320,28 @@ function smallStats(){
  const h=profile().history,total=h.reduce((n,e)=>n+(e.duration||0),0);
  return '<div class="stats"><div class="stat"><strong>'+h.length+'</strong><span>séances</span></div><div class="stat"><strong>'+total+'</strong><span>minutes</span></div><div class="stat"><strong>'+new Set(h.map(x=>x.date)).size+'</strong><span>jours actifs</span></div></div>';
 }
+// Les repères de prononciation restent sur cet appareil, séparés par profil.
+function markKey(){return 'sichosana-voice-marks-'+profile().id;}
+function voiceMarks(){
+ try{
+  const ids=JSON.parse(localStorage.getItem(markKey())||'[]');
+  return Array.isArray(ids)?ids.filter(id=>typeof id==='string'&&/^[a-z0-9_-]+$/.test(id)):[];
+ }catch{return [];}
+}
+function markButton(id){
+ const marked=voiceMarks().includes(id);
+ return '<button class="secondary voice-mark" type="button" aria-pressed="'+marked+'" data-action="mark-voice" data-value="'+escapeHTML(id)+'">'+(marked?'Marqué ✓':'Accent ?')+'</button>';
+}
+function reviewVoice(){
+ const ids=voiceMarks();
+ if(!ids.length)return '';
+ return '<section class="card review-voice"><h2>Prononciations à revoir</h2><p class="muted">Sur cet appareil uniquement. Pour signaler un accent, copie la référence de la consigne.</p>'+
+ ids.map(id=>'<div class="voice-item"><code>'+escapeHTML(id)+'</code><audio controls preload="none" src="/voice/vivienne-fr-v11/'+encodeURIComponent(id)+'.mp3?v=20261219-r11"></audio><button type="button" class="small-btn" data-action="mark-voice" data-value="'+escapeHTML(id)+'">Retirer</button></div>').join('')+'</section>';
+}
 function profilePage(){
  const p=profile();
  return heading('Mon espace','Profil & progression','Retrouve tes séances et tes habitudes automatiquement sur tes appareils.')+
- '<div class="profile-layout"><div class="stack">'+Accounts.profilePanel()+versionPanel()+
+ '<div class="profile-layout"><div class="stack">'+Accounts.profilePanel()+versionPanel()+reviewVoice()+
  '<section class="card"><div class="section-heading"><h2>Profils de pratique</h2><button class="small-btn" data-action="add-profile">+ Ajouter</button></div><div class="profile-options">'+state.profiles.map(x=>'<button class="profile-option '+(x.id===p.id?'active':'')+'" data-action="select-profile" data-value="'+escapeHTML(x.id)+'"><strong>'+escapeHTML(x.name)+'</strong><br><small>'+ (x.id===p.id?'Profil actuel':'Ouvrir ce profil')+'</small></button>').join('')+'</div><div class="field"><label for="profile-name">Nom du profil actuel</label><input id="profile-name" maxlength="50" value="'+escapeHTML(p.name)+'"></div><button class="secondary" data-action="save-name">Enregistrer le nom</button></section>'+
  '<section class="card"><h2>Mes préférences</h2><div class="field"><label>Univers graphique</label><div class="segment">'+[['linen','Lin & Sauge'],['horizon','Horizon & Sauge']].map(([id,name])=>'<button data-action="theme" data-value="'+id+'" aria-pressed="'+(p.theme===id)+'">'+name+'</button>').join('')+'</div></div><div class="field"><label for="daily-goal">Intention de la séance du jour</label><select id="daily-goal">'+[['varie','Variée'],['detente','Détente'],['energie','Énergie'],['equilibre','Équilibre']].map(([id,label])=>'<option value="'+id+'" '+((p.dailyGoal||'varie')===id?'selected':'')+'>'+label+'</option>').join('')+'</select></div><div class="field"><label for="daily-duration">Durée souhaitée</label><select id="daily-duration">'+[10,15,20,30].map(n=>'<option value="'+n+'" '+((Number(p.dailyDuration)||20)===n?'selected':'')+'>'+n+' minutes</option>').join('')+'</select></div><div class="field"><label for="zodiac">Signe astrologique (facultatif)</label><select id="zodiac"><option value="">Aucun</option>'+signs.map(s=>'<option value="'+s+'" '+(p.zodiac===s?'selected':'')+'>'+s+'</option>').join('')+'</select></div><p class="muted">Aucune date de naissance nécessaire.</p></section>'+
  '<section class="card"><h2>Bibliothèque de yoga</h2><p>Préparation, version douce, posture finale, respiration et précautions sont détaillées dans les fiches.</p><button type="button" class="secondary" data-action="page" data-value="yoga">Explorer les postures</button>'+(!originalBundleReady?'<details class="yoga-credits"><summary>Sources et crédits des illustrations de référence</summary><p>Yoga API : <a href="https://github.com/alexcumplido/yoga-api" target="_blank" rel="noopener noreferrer">projet d’origine</a>.</p><p><a href="https://www.flaticon.com/free-icons/easy" target="_blank" rel="noopener noreferrer">monkik — Flaticon</a> · <a href="https://www.flaticon.com/free-icons/yoga" target="_blank" rel="noopener noreferrer">Dara — Flaticon</a>. Les autres photos affichées conservent leurs mentions de licences Creative Commons.</p></details>':'')+'</section>'+
@@ -409,7 +427,7 @@ function previewMarkup(s,i){
 function closingPage(s){
  const c=s.closing,sleep=c.key==='sleep';
  if(sleep&&c.automatic&&c.done&&c.success&&!c.revealed)return '<button class="sleep-blackout" data-action="reveal-sleep-end" aria-label="Afficher la fin de séance"></button>';
- return '<div class="session immersive closing-session"><header class="practice-heading"><div class="eyebrow">'+(c.automatic?'Séance terminée':'Fin de la pratique')+'</div><h1>'+escapeHTML(s.name)+'</h1><span class="pill">'+(c.done?'Merci pour ce moment':'Retour en douceur')+'</span></header><div class="closing-content"><div class="closing-symbol" aria-hidden="true">'+logo+'</div><h2>'+ (sleep?'Repose-toi bien':'Un instant pour toi')+'</h2><p>'+escapeHTML(c.text)+'</p><p id="audio-label" class="muted" role="status">'+escapeHTML(voiceStatus||'Consigne de fin')+'</p><div class="progress-track" aria-label="Séance terminée"><span style="width:100%"></span></div><div class="closing-actions"><button class="secondary" data-action="replay-voice">Réécouter la fin</button><button class="primary" data-action="close-completed">'+(sleep?'Fermer':'Revenir au menu')+'</button></div><p class="muted">'+(sleep?'Tu peux laisser ton écran s’éteindre et rester au repos.':'Tu peux prendre tout le temps dont tu as besoin avant de te relever.')+'</p></div></div>';
+ return '<div class="session immersive closing-session"><header class="practice-heading"><div class="eyebrow">'+(c.automatic?'Séance terminée':'Fin de la pratique')+'</div><h1>'+escapeHTML(s.name)+'</h1><span class="pill">'+(c.done?'Merci pour ce moment':'Retour en douceur')+'</span></header><div class="closing-content"><div class="closing-symbol" aria-hidden="true">'+logo+'</div><h2>'+ (sleep?'Repose-toi bien':'Un instant pour toi')+'</h2><p>'+escapeHTML(c.text)+'</p><p id="audio-label" class="muted" role="status">'+escapeHTML(voiceStatus||'Consigne de fin')+'</p><div class="progress-track" aria-label="Séance terminée"><span style="width:100%"></span></div><div class="closing-actions"><button class="secondary" data-action="replay-voice">Réécouter la fin</button>'+markButton(c.clip)+'<button class="primary" data-action="close-completed">'+(sleep?'Fermer':'Revenir au menu')+'</button></div><p class="muted">'+(sleep?'Tu peux laisser ton écran s’éteindre et rester au repos.':'Tu peux prendre tout le temps dont tu as besoin avant de te relever.')+'</p></div></div>';
 }
 function sessionPage(){
  if(!session)return home();
@@ -420,7 +438,7 @@ function sessionPage(){
  return '<div class="session immersive'+(session.type==='kids'?' kids-session':'')+'"><header class="practice-heading"><div class="eyebrow">'+(session.type==='yoga'?'Yoga guidé':session.type==='learning'?'Apprentissage guidé':session.type==='kids'?'Yoga des petits':'Méditation guidée')+'</div><h1>'+escapeHTML(session.name)+'</h1><span class="pill">Étape '+(i+1)+' sur '+session.steps.length+'</span></header>'+
  (session.type==='kids'?'<p class="muted kids-session-hint">On se prépare, puis 30 secondes pour jouer. Avance quand tu veux.</p><div class="practice-clocks"><div><span>'+(phase==='transition'?'On se prépare':'Temps du jeu')+'</span><div class="session-clock" id="step-countdown">'+formatTime(kidsPhaseRemaining(session,i))+'</div></div><div><span>Temps ensemble</span><div class="session-clock" id="countdown">'+formatTime(session.elapsed)+'</div></div></div>':'<div class="practice-clocks"><div><span>'+(session.timedCoaching?(phase==='transition'||phase==='adaptation'?'Transition':'Posture'):'Posture / étape')+'</span><div class="session-clock" id="step-countdown">'+formatTime(session.timedCoaching?coachedRemaining(session,i):stepBoundary(session,i)-session.elapsed)+'</div></div><div><span>Séance</span><div class="session-clock" id="countdown">'+formatTime(remaining)+'</div></div></div>')+
  '<div class="session-stage '+(step.imageId?'has-pose':'no-pose')+'">'+(step.imageId?'<div class="practice-visual"><div class="session-pose-image">'+(step.childImage?compatibleImage('/media/experience/kid-'+step.childImage+'.webp',step.title,'pose-photo session-photo'):posePicture(step.imageId,'session-photo',step.imageVariant||'full'))+'</div>'+(transition?.part===0?'<span class="target-caption">À venir · '+escapeHTML(step.title)+'</span>':step.imageNote?'<span class="target-caption">'+escapeHTML(step.imageNote)+'</span>':target?'<span class="target-caption">Posture cible · préparation</span>':'')+'</div>':'')+
- '<div class="practice-instructions">'+(transition||phase==='adaptation'?'<div class="transition-label" role="status">'+(phase==='adaptation'?'Adaptation · installe-toi doucement':session.type==='kids'?(transition?.part===undefined?'On se prépare ensemble':'Ensemble · '+(transition.part+1)+' sur 2'):'Transition · installe-toi doucement')+'</div>':'')+'<h2>'+escapeHTML(transition?.part===0?'On change de position':step.title)+'</h2>'+(step.sanskrit?'<div class="pose-sanskrit" lang="sa-Latn">'+escapeHTML(step.sanskrit)+'</div>':'')+(step.breath?'<div class="breath-indicator">'+(step.breath==='inspiration'?'Inspire':'Expire')+'</div>':'')+'<p>'+escapeHTML(phaseText)+'</p>'+(step.canAdapt&&(step.variant!=='easy'||step.canReturnFull)?'<button class="secondary variant-toggle" data-action="switch-variant">'+(step.variant==='easy'?'Passer en version normale':'Adapter en version douce')+'</button>':'')+'</div><div class="audio-panel"><p class="muted" id="audio-label" role="status">'+escapeHTML(voiceStatus||'Voix guidée disponible')+'</p><button class="secondary audio-replay" data-action="replay-voice" type="button">Réécouter la consigne</button></div></div>'+
+ '<div class="practice-instructions">'+(transition||phase==='adaptation'?'<div class="transition-label" role="status">'+(phase==='adaptation'?'Adaptation · installe-toi doucement':session.type==='kids'?(transition?.part===undefined?'On se prépare ensemble':'Ensemble · '+(transition.part+1)+' sur 2'):'Transition · installe-toi doucement')+'</div>':'')+'<h2>'+escapeHTML(transition?.part===0?'On change de position':step.title)+'</h2>'+(step.sanskrit?'<div class="pose-sanskrit" lang="sa-Latn">'+escapeHTML(step.sanskrit)+'</div>':'')+(step.breath?'<div class="breath-indicator">'+(step.breath==='inspiration'?'Inspire':'Expire')+'</div>':'')+'<p>'+escapeHTML(phaseText)+'</p>'+(step.canAdapt&&(step.variant!=='easy'||step.canReturnFull)?'<button class="secondary variant-toggle" data-action="switch-variant">'+(step.variant==='easy'?'Passer en version normale':'Adapter en version douce')+'</button>':'')+'</div><div class="audio-panel"><p class="muted" id="audio-label" role="status">'+escapeHTML(voiceStatus||'Voix guidée disponible')+'</p><div class="voice-actions"><button class="secondary audio-replay" data-action="replay-voice" type="button">Réécouter la consigne</button>'+markButton(activeClip(session,i))+'</div></div></div>'+
  (session.type==='kids'?'':previewMarkup(session,i))+'<div class="progress-track" aria-label="Progression"><span id="session-progress" style="width:'+progress+'%"></span></div><div class="session-controls"><button class="secondary" data-action="previous-step" '+(i===0?'disabled':'')+'>Précédente</button><button class="primary" data-action="pause">'+(session.running?'Pause':'Reprendre')+'</button><button class="secondary" data-action="next-step">'+(session.type==='kids'?(i===session.steps.length-1?'Finir le jeu':'Je suis prêt, on continue'):'Suivante')+'</button><button class="secondary" data-action="finish">Terminer</button><button class="secondary" data-action="cancel-session">Quitter sans enregistrer</button></div><p class="practice-safety muted">'+(session.type==='kids'?'Avec un adulte. Aucun mouvement forcé. Arrête si tu n’as plus envie.':session.type==='meditate'?'Tu peux garder les yeux ouverts et arrêter à tout moment.':'Interromps toute posture douloureuse. Écoute ton corps.')+'</p></div>';
 }
 function stepIndex(s){
@@ -547,7 +565,7 @@ function stopAudio(){
 }
 async function voiceManifest(){
  if(manifest)return manifest;
- for(const path of ['/voice/vivienne-fr-v11/manifest.json?v=20261219-r11']){
+ for(const path of ['/voice/vivienne-fr-v11/manifest.json?v=20261219-r12']){
   const res=await fetch(path,{cache:'no-store'});
   if(!res.ok)continue;
   const obj=await res.json();
@@ -764,7 +782,7 @@ async function cacheVoicePack(){
    done++;voiceStatus='Téléchargement : '+done+' / '+items.length;
    const e=$('#voice-status');if(e)e.textContent=voiceStatus;
   }
-  const mr=await fetch('/voice/'+encodeURIComponent(m.packId)+'/manifest.json?v=20261219-r11');if(!mr.ok)throw Error('Manifeste indisponible');await cache.put('/voice/'+encodeURIComponent(m.packId)+'/manifest.json?v=20261219-r11',mr);
+  const mr=await fetch('/voice/'+encodeURIComponent(m.packId)+'/manifest.json?v=20261219-r12');if(!mr.ok)throw Error('Manifeste indisponible');await cache.put('/voice/'+encodeURIComponent(m.packId)+'/manifest.json?v=20261219-r12',mr);
   for(const id of artIds){const url='/media/original/'+encodeURIComponent(id)+'.png';if(!await cache.match(url)){const r=await fetch(url);if(!r.ok)throw Error('Illustration absente : '+id);await cache.put(url,r.clone());}}
   if(artIds.length!==58)throw Error('Bibliothèque incomplète');
   const variants=Object.keys(variantArt.files||{});if(variants.length!==14)throw Error('Variantes incomplètes');
@@ -859,6 +877,17 @@ if('serviceWorker' in navigator)navigator.serviceWorker.addEventListener('messag
  openPushRoute();
 });
 async function handle(action,value){
+ if(action==='mark-voice'){
+  if(!/^[a-z0-9_-]+$/.test(value))return;
+  const ids=voiceMarks(),remove=ids.includes(value);
+  try{localStorage.setItem(markKey(),JSON.stringify(remove?ids.filter(id=>id!==value):[value,...ids]));}
+  catch{return notice('Impossible de conserver ce repère sur cet appareil.');}
+  if(session){
+   const btn=$('.voice-mark');
+   if(btn?.dataset.value===value)btn.outerHTML=markButton(value);
+  }else render();
+  return notice(remove?'Repère retiré.':'Consigne marquée dans Profil · Prononciations à revoir.');
+ }
  if(action==='check-version')return checkVersion();
  if(action==='page'){if(session)abortSession();page=value;render();if(page==='profile'||page==='admin')checkVersion();if(page==='admin')await Accounts.refreshAdmin();if(page==='astro'||page==='home'){astroPeriod=page==='home'?'daily':astroPeriod;refreshAstrology();}window.scrollTo(0,0);return;}
  if(action==='yoga-tab'){yogaTab=value;render();return;}
