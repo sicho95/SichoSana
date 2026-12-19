@@ -9,9 +9,9 @@
   "volume": "+0%",
   "sourceIdentity": "ResurGo_Fitness Running female coach v2",
   "status": "candidate-awaiting-damien-audition",
-  "catalogSha256": "4b96d0bdef703421a2b2ad8ac29d98c42ec4635e3d9323efc5881458310e4ee1",
+  "catalogSha256": "98ee61cbf988a75caa5f723668815c9f341a659056b16865bd21f9187e3d92f4",
   "yogaCatalogSha256": "ba30b9152e00d509d248c915f2537b3e5b33eb01c48e3acc7b6dc6e767786c60",
-  "guidanceSha256": "6c63b82db8bdb4614a7caedd200fd6af0834687cb17aa27b7105a24eea75d780",
+  "guidanceSha256": "88b56ee0df30dce3bc8f867cc398d337bb152a9936150654aef61e65ae7327c8",
   "salutationsSha256": "0c63738fb5a8071ddde143c07e2238cf4e870981eb297bcfd12154bd9a9d4369",
   "transitionsSha256": "08870336a46dbb02641989f4886ae5303279f72bc91e9df4afd702069dd15dc4",
   "files": {
@@ -2132,10 +2132,10 @@
     },
     "hold_tadasana_easy": {
       "src": "hold_tadasana_easy.mp3",
-      "sha256": "bbf094dacde8ff5778f6d479b2e9298bcdb6708e880268d7e1852ed08ea91d40",
-      "bytes": 35568,
-      "textSha256": "026b62d827eeb61c08bff6474591d2d799ea6e89f1e36f087b528bad23d0f9c3",
-      "durationSeconds": 5.928,
+      "sha256": "698cd26bd2082352145196ff6c878464d13754ac7907344045bf149b913e2944",
+      "bytes": 49680,
+      "textSha256": "adeff5f09320db6e14599cac59ff51a1649295f4c899bc58a935e4853bb626e9",
+      "durationSeconds": 8.28,
       "kind": "yoga",
       "rate": "-22%"
     },
@@ -2852,10 +2852,10 @@
     },
     "med_amour-de-soi_00": {
       "src": "med_amour-de-soi_00.mp3",
-      "sha256": "7e891bb8be02f98fc624cf907e451e61977bd9d32ec40a1493bed0c91ab10de1",
-      "bytes": 37728,
-      "textSha256": "ff3a0504bbdc77f199e817d319c2f3be13135a59e2dc6f3c7522e555d89453a1",
-      "durationSeconds": 6.288,
+      "sha256": "89a9b4b75467eb0a9650cb17a30a616a5629f642e5ee9a7038d91042599acc58",
+      "bytes": 36288,
+      "textSha256": "2a23aa66f3734ea468db2241a5573fe0cda6bd509d3d7b0927bb336e83d636ee",
+      "durationSeconds": 6.048,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -3068,10 +3068,10 @@
     },
     "med_ancrage_00": {
       "src": "med_ancrage_00.mp3",
-      "sha256": "863f3cc988b22475ba7750066c081d22ab70fff5cebf8f387c84ff88719d8e66",
-      "bytes": 48096,
-      "textSha256": "432a51399a1a0a048ab20119c94c1ff8dfc1ed60426245921418b1e120be44e9",
-      "durationSeconds": 8.016,
+      "sha256": "1d95e62e6936b3ebb379300e71ab93acb7ee6c98f093e0f93be5db428dc37816",
+      "bytes": 49248,
+      "textSha256": "562922eab7c644e02e921aea1a73019a775ab8daa9e9416366c13a77d49ec157",
+      "durationSeconds": 8.208,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -3284,10 +3284,10 @@
     },
     "med_apres-effort_00": {
       "src": "med_apres-effort_00.mp3",
-      "sha256": "8515676e21cee061b87ff9d1242cca7d1b1b8d3823e9e0a0ecfc6a36141ec3f3",
-      "bytes": 48240,
-      "textSha256": "3b483e00507b07a1ceda3e951e47a3970623b162d62a961615f447636bf12dc5",
-      "durationSeconds": 8.04,
+      "sha256": "392142fcd60bf7520d665634f94ada13861f46328fa80f92f6a9fd1bdf52a7d1",
+      "bytes": 49392,
+      "textSha256": "cb074fefe76fac94ce2b534ca2e865e10fbe90445a8845e0dad06dc50c6e0e10",
+      "durationSeconds": 8.232,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -3428,10 +3428,10 @@
     },
     "med_avant-sport_00": {
       "src": "med_avant-sport_00.mp3",
-      "sha256": "ec130b0c4ba439559a8066bdff40492b9886dc6c9363987a76b56fef63c0428f",
-      "bytes": 41040,
-      "textSha256": "ab8bf599ca0d5a7dd0955141fc14c2b1e44c489bb9d0e74cb0f5eeabed06bdf8",
-      "durationSeconds": 6.84,
+      "sha256": "e31777ba18f8602babfc1b045bb45b72c192119c96f46f29bf8dafaec72ff1a7",
+      "bytes": 41760,
+      "textSha256": "4f8f570d24c34c5d201b9ca1a1a69acf1aa03b38f1dbb1e9493d7690b6eb5aec",
+      "durationSeconds": 6.96,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -3590,10 +3590,10 @@
     },
     "med_balayage-corporel_00": {
       "src": "med_balayage-corporel_00.mp3",
-      "sha256": "ce02f222b7ec44b1c6e68426f77d1c5826631b8472db16ad86675f0f6cea94cb",
-      "bytes": 42624,
-      "textSha256": "8fa3e174d9ec385a0424c2c4631ec529d636ab2c79228f361258451b452cc8c6",
-      "durationSeconds": 7.104,
+      "sha256": "63110bd2d1932d2ff23f89d005b4b3a4a63d766f7af30cf6f29f41d2d6a648c7",
+      "bytes": 40464,
+      "textSha256": "7bff6863b26ff3e89524021ba2451be21e547842507ffeeb672a3d0bc382696a",
+      "durationSeconds": 6.744,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -3914,10 +3914,10 @@
     },
     "med_bienveillance_00": {
       "src": "med_bienveillance_00.mp3",
-      "sha256": "6e01c403fcc75c1a3062606d03c9de91b5e26c1a94291f9254bdfe685f7b5300",
-      "bytes": 38304,
-      "textSha256": "efdb825a7d297db175f2b2360c4eff5b8aa8018d17bb3967ddbcba92513fd884",
-      "durationSeconds": 6.384,
+      "sha256": "915c7294c76e6e7fd2d1f6aecf248288cd78a45153cc3ee5fa81c9848b72b1d6",
+      "bytes": 40752,
+      "textSha256": "17240659ddc41c65801ddda4a1a3998ebc0fc8008c9ab6124ed2a185cf3bb7d0",
+      "durationSeconds": 6.792,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -4121,10 +4121,10 @@
     },
     "med_bienveillance_23": {
       "src": "med_bienveillance_23.mp3",
-      "sha256": "03fc1cc86585b724adc543e52292ed69a3f0cc057f5d241faeeecb65c6c7ddda",
-      "bytes": 21600,
-      "textSha256": "e4583b75f4f120b9d9608f018bb3461886c8748c5368ec5072485152e8b18b90",
-      "durationSeconds": 3.6,
+      "sha256": "cef72739baaab92217bc7d2b117aaba9544e3c375baddb68196e4130c2c36e55",
+      "bytes": 35280,
+      "textSha256": "a4a8e89128026c5cc1f4763ae3aaea161c55490e0f5d022f03a29b4b80fc7ded",
+      "durationSeconds": 5.88,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -4184,10 +4184,10 @@
     },
     "med_clarte_00": {
       "src": "med_clarte_00.mp3",
-      "sha256": "a53dff952914b8677c4aeef34808689d8bb855677259d486b368363d04fc56dc",
-      "bytes": 36432,
-      "textSha256": "5bff448c4b133b5849458302111910d867505494dfffd35c98629f77f377577b",
-      "durationSeconds": 6.072,
+      "sha256": "527ab551339a67c71eae64779f9b6b86eac5f436af3c236d6e6e70a873912b1b",
+      "bytes": 38016,
+      "textSha256": "87758da731178869cab3cf6fbead049a4c2e2985a49a8c2bebd726bc9bccb79f",
+      "durationSeconds": 6.336,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -4211,10 +4211,10 @@
     },
     "med_clarte_03": {
       "src": "med_clarte_03.mp3",
-      "sha256": "34b509439552901fb614b1aa814fc46b0954ed08272bdd03745c77ed3410ce9f",
-      "bytes": 36000,
-      "textSha256": "fa139d761c779d74afedbb066b1c0ca4c015d48ce54225f8ab8c1617c741e5f3",
-      "durationSeconds": 6.0,
+      "sha256": "6fc75ed9ebdb24976d9d11c20d04f9b0164290b597cbb924390fd6297ed34806",
+      "bytes": 48528,
+      "textSha256": "39ead20335c3fb4c02d9caf9d3352b5c12ebc096cea6146882b8582b1813ce31",
+      "durationSeconds": 8.088,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -4427,10 +4427,10 @@
     },
     "med_confiance-visualisation_00": {
       "src": "med_confiance-visualisation_00.mp3",
-      "sha256": "448c226480bb939463e0d1cbda14579579ab1bfb631e8ee15153b97f6706334e",
-      "bytes": 42912,
-      "textSha256": "7ca0f7d2f34af99829084ebfc2b30955b35b45f5a4956990ae864efdb5abad23",
-      "durationSeconds": 7.152,
+      "sha256": "cce2fb0758e25eee66367794d93e2308eb06e82e11079ba3c8ef0fdedcf06b6b",
+      "bytes": 41616,
+      "textSha256": "e45a3ad49ac1a9b84ea8092a422104dfd7e9560c3cbce076688a5fb21e763b5c",
+      "durationSeconds": 6.936,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -4544,10 +4544,10 @@
     },
     "med_confiance-visualisation_13": {
       "src": "med_confiance-visualisation_13.mp3",
-      "sha256": "09242294c491af8460238a49a870b6c213bccb0917d60b7b5b9c8fd9c956267f",
-      "bytes": 27792,
-      "textSha256": "32a21ffb5915191916738d3f6bf04f8a7b56f31ef26ba4f3f5229360a2d694bb",
-      "durationSeconds": 4.632,
+      "sha256": "0a7fecc824a9817ddfbaa685eb79faa5021e868a00bdba3d6f86cfe865e8e9c6",
+      "bytes": 33408,
+      "textSha256": "75761b09dd15726fa289a937a0b36207b703db2834cdfc63bb2c085c1ffd3f1b",
+      "durationSeconds": 5.568,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -4625,10 +4625,10 @@
     },
     "med_confiance_00": {
       "src": "med_confiance_00.mp3",
-      "sha256": "b0831c2f1271d058be670ee2375107faaebcfa835b919da7dcf2a2c3c2ddcd34",
-      "bytes": 41760,
-      "textSha256": "7cf6d5b6cde5492873437df2791bb9293505fb3b90106285319bff16bacb45fe",
-      "durationSeconds": 6.96,
+      "sha256": "e43ee207e697df0820a762f6a840841d1bc00369d57f9cc811617cd2fdd2b6be",
+      "bytes": 42912,
+      "textSha256": "d1d3abe8918330f7899c1e84626d944938dcb67d918f6e19a2216c3292345efb",
+      "durationSeconds": 7.152,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -4670,10 +4670,10 @@
     },
     "med_confiance_05": {
       "src": "med_confiance_05.mp3",
-      "sha256": "2f23b2967b3787fd1662d9a778d29d9f26313be7132f8994d718def7f6a1fdf6",
-      "bytes": 37296,
-      "textSha256": "91b48ac3021de9e67337fce5ebc6633bd36841b97e903288a7bdb479446611c8",
-      "durationSeconds": 6.216,
+      "sha256": "b4ba243266d746e228b0ee93264082da3bfe7f777356d2e7bc3ee43f7120c55c",
+      "bytes": 45648,
+      "textSha256": "f286760cee97a78d0539af33b5a42a2bfd87e6ae9dca1d88240a83518c7bbdd8",
+      "durationSeconds": 7.608,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -4841,10 +4841,10 @@
     },
     "med_corps-esprit_00": {
       "src": "med_corps-esprit_00.mp3",
-      "sha256": "2fe4323ceee6c491fac9a79532850709e5408e4e629916cef7462caf0b0c495d",
-      "bytes": 43632,
-      "textSha256": "d4b1b210c8894ca4a033115dc3f86f5855258625a7e2983853470bf79266a77f",
-      "durationSeconds": 7.272,
+      "sha256": "7951689621d0888091bd0a63dbfdeb149ac75d770948f623066a7e87e7aebc06",
+      "bytes": 46800,
+      "textSha256": "baa9e3a1e9b455f7f0cc9c51105f88bac61fb4b11a8fc038e3b1bb4ff506a4dc",
+      "durationSeconds": 7.8,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -5273,10 +5273,10 @@
     },
     "med_detente_00": {
       "src": "med_detente_00.mp3",
-      "sha256": "49d6f04f8f302fb1204ca7c651ac28a7537cc839b5d75e49f52730c3bc28677a",
-      "bytes": 41760,
-      "textSha256": "bffc8adf3c59b1988fcf5222931ed46ddb57d26268e0f20b6a5083d0ed186bfb",
-      "durationSeconds": 6.96,
+      "sha256": "be54a9fa7a5b6785a3934edeb736673e848d7ee70238ba4216666e29ab7ee037",
+      "bytes": 54720,
+      "textSha256": "8dc97dd1c6ac225e48d947505420808c576b1a35c02c44c88e9f295bbdb8f15f",
+      "durationSeconds": 9.12,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -5543,9 +5543,9 @@
     },
     "med_douleur-apaisement_00": {
       "src": "med_douleur-apaisement_00.mp3",
-      "sha256": "2c680704a789afaf997d90984a5b2ac3eaded42c8a77e1203fa69207e0a0d7ed",
+      "sha256": "6456b9df12084a62a75f499875bc4e7b3305edef93f0a479bb99f5339ba7ac00",
       "bytes": 51552,
-      "textSha256": "7c793cb1f6f02b42d8f6cf56c975c4b7ef260d5d99beb4c3014eae277514d312",
+      "textSha256": "8a8ae1c7e603bc9347291ba22ddb82d10ad993b44852d417cc42ca9a84f842a6",
       "durationSeconds": 8.592,
       "kind": "meditation",
       "rate": "-32%"
@@ -5759,10 +5759,10 @@
     },
     "med_douleur-persistante_00": {
       "src": "med_douleur-persistante_00.mp3",
-      "sha256": "18671273e26a9362bb721c3665aae19eb943fadd193ea1b3e4c7c88abfde33af",
-      "bytes": 43632,
-      "textSha256": "1bd4ea40db7a159876df02936f4bb7d03ad08ef23f9076920a6a0516183cf16c",
-      "durationSeconds": 7.272,
+      "sha256": "fdb58b35437704c77b8148a675e10d858c7533d60bbaca652e91e3ed2328f4b7",
+      "bytes": 43776,
+      "textSha256": "18c290f1bfb0efa1a82c1b4e1f3ffce3933dc6ac062ada5411426ce5a52d27eb",
+      "durationSeconds": 7.296,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -5993,10 +5993,10 @@
     },
     "med_dynamisme_00": {
       "src": "med_dynamisme_00.mp3",
-      "sha256": "275e01bb282ff0625010452dbc613cd2e5e0a8712b68aac0be8e819c46d6146e",
-      "bytes": 40464,
-      "textSha256": "b6258dc7af56327063988de732dadd19e78527d914b49fcfb30a9a86a232f2f6",
-      "durationSeconds": 6.744,
+      "sha256": "ad7ce788845bd33765f6526588f65b6406ce0a309a0cb1a43c027a2418203754",
+      "bytes": 40032,
+      "textSha256": "bd40b3ee2de9c4a961fc8daccd4afa32a5809ebb3a5b679d50f6c5d5d67d27c0",
+      "durationSeconds": 6.672,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -6155,10 +6155,10 @@
     },
     "med_emotions_00": {
       "src": "med_emotions_00.mp3",
-      "sha256": "24a14d775d85712853e7e0886d1ecd04e3e71d8fa2196ad2976807c4d5c94058",
-      "bytes": 47520,
-      "textSha256": "8da88df492c107f1801db34b7518e519f961250fcf65ee0da9316f44330300c7",
-      "durationSeconds": 7.92,
+      "sha256": "4d92a5efea43fd5a68bfbd7ed93dfa89a319ea82cc3b344bd1be8b75bb65f290",
+      "bytes": 46800,
+      "textSha256": "a7f684ae33ac1dc1bb42f4ecb2d4187421eccc04e7e18fb59cb088cc50476cf2",
+      "durationSeconds": 7.8,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -6371,10 +6371,10 @@
     },
     "med_evenement_00": {
       "src": "med_evenement_00.mp3",
-      "sha256": "22ad51e0181e9a28c1a8d24758c64d8814164f8b48234efb759865dffb8eb540",
-      "bytes": 42192,
-      "textSha256": "9a73cb2b2e9a9e1da62614c2492a65150e5713bbbc4138e6d18775ec8dc560a8",
-      "durationSeconds": 7.032,
+      "sha256": "b536058eebc538a9bd16b76969216132f89f075bdae6b765cc31ed8d4b2b861e",
+      "bytes": 45072,
+      "textSha256": "7c6ca4dd5d143937052a0d593fbf67ad77d925963711b12c46c5bbb638884919",
+      "durationSeconds": 7.512,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -6488,10 +6488,10 @@
     },
     "med_evenement_13": {
       "src": "med_evenement_13.mp3",
-      "sha256": "2cf4e1309ae6ca5ab989bd506a42b8d665e5dcc61e4c06a198e2677b4617b317",
-      "bytes": 27360,
-      "textSha256": "2c52b225ba93e567d5859c963f655459a5780b0f5f3d49ab95ff36a9d4d5e543",
-      "durationSeconds": 4.56,
+      "sha256": "5a7d3c6fcaf9139a435429d5cee1a1a2f5b547c8b59d667bae0cc11f99a9c55b",
+      "bytes": 35568,
+      "textSha256": "c7e4034da765cb043d27e136d01b060707a7c10174a9af9cc84fc9608ae3d3ef",
+      "durationSeconds": 5.928,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -6533,10 +6533,10 @@
     },
     "med_gratitude-profonde_00": {
       "src": "med_gratitude-profonde_00.mp3",
-      "sha256": "62030fc3dee8db2214765ce4bf09265189090c4c1f553bb437548269519b426b",
-      "bytes": 39888,
-      "textSha256": "d86d1cb9ba574c68b5489a81dfeff1cc9a08a5b82a6cfba2d6b71584c6f819cf",
-      "durationSeconds": 6.648,
+      "sha256": "e87a454466c96ad27fa0658efbd6d22f00b7227bec5a09953c03dcf78dc2247e",
+      "bytes": 42912,
+      "textSha256": "bfea8f53b2e81fb7ac81dd9d4bb67fff8ebf45610f643c8090119f2ac0244751",
+      "durationSeconds": 7.152,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -6695,10 +6695,10 @@
     },
     "med_gratitude_00": {
       "src": "med_gratitude_00.mp3",
-      "sha256": "869b571b4cbab9992f4b9e7a7d5ce6c7426829fe81c118f592d627adbf9b6a6f",
-      "bytes": 38448,
-      "textSha256": "6ca83e359d2bc751f01cbf2f46e246baaa5116f11dffe37d71ecb9a285cda2bb",
-      "durationSeconds": 6.408,
+      "sha256": "647e5360cda2600e33f2fc90172cb17a701a7399bd386e175d63c1141a2e650d",
+      "bytes": 40464,
+      "textSha256": "356dd755fe6863f573483f04ed8a060ad6145935439c5c1a0080c646f4b19f26",
+      "durationSeconds": 6.744,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -6884,10 +6884,10 @@
     },
     "med_habitude-profonde_00": {
       "src": "med_habitude-profonde_00.mp3",
-      "sha256": "8bcbe668b7cdbd357e8ebd168d21e588e4f871d8c2afe833db1f5371803b8c59",
-      "bytes": 42192,
-      "textSha256": "061d96388a836a9f405b16e1a345a9e6bf74812f198f3d4bbbe810d7bba847d5",
-      "durationSeconds": 7.032,
+      "sha256": "7bcc2c636ad4e5f148abcd8cb9bf3b6b5918f0130aa002d1071124f99915aaa3",
+      "bytes": 43488,
+      "textSha256": "6a3584f30e3f85c878029897a7324b693dc990bcab2b136677919db54351f25e",
+      "durationSeconds": 7.248,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -7100,10 +7100,10 @@
     },
     "med_habitude_00": {
       "src": "med_habitude_00.mp3",
-      "sha256": "c7a65739d0d0bd9f201d94ed9da8b2459681cb115ba5f9bf48ae829622623fac",
-      "bytes": 41760,
-      "textSha256": "e9166c49b9c11a1aa4c183afef917c356e6fb61faf2cab95ae8885186697fc70",
-      "durationSeconds": 6.96,
+      "sha256": "7cded0e8c5237b6907a4f9372933f9eb2c3b22d4691ba1fda3063eb5de1f0f66",
+      "bytes": 43344,
+      "textSha256": "3f7484848068d09153d577ddd9907011f2c30c4e53c9c2e7ec274943667bedae",
+      "durationSeconds": 7.224,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -7235,10 +7235,10 @@
     },
     "med_habitude_15": {
       "src": "med_habitude_15.mp3",
-      "sha256": "5896f55d95f9820869828d03ffee1898388bfe73c1c1a4a4cd520eb7a94c7718",
-      "bytes": 25344,
-      "textSha256": "8b40527d966368b938685beb9632b023892131376af44fd9e7603be8b5935ba3",
-      "durationSeconds": 4.224,
+      "sha256": "7eaf4eb889168ea3983429cc87cc2b6f67271e9c238d12dfa026b4c7c47a5868",
+      "bytes": 30384,
+      "textSha256": "100a0a83d2226be7c65a2f1e0f4b5028c1a15c5b8f91110a5f6c0b6b68d45018",
+      "durationSeconds": 5.064,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -7289,10 +7289,10 @@
     },
     "med_jacobson_00": {
       "src": "med_jacobson_00.mp3",
-      "sha256": "96086704b148bcd49b006385072193142cff44f98394cd7b8fa7643544ad3565",
-      "bytes": 45648,
-      "textSha256": "97a5051fb920ee6a6058c3d3d132bd62a644f48d1af2c8f5fd2460dc0635d53f",
-      "durationSeconds": 7.608,
+      "sha256": "abe9fba178c9b7d4189fa7f2862793fc8dac69bc5d942d1fca4e354ad32983b9",
+      "bytes": 44640,
+      "textSha256": "8008fe29c3dcb34684d1b9ced6db69a7cd9f80ff7f4ffff9e62b35f6a77487c1",
+      "durationSeconds": 7.44,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -7523,10 +7523,10 @@
     },
     "med_lacher-prise_00": {
       "src": "med_lacher-prise_00.mp3",
-      "sha256": "2be09c0ef70e69002c4efc5657a44363160ef07ffbca62f2025a7e53d07d7bbb",
-      "bytes": 36576,
-      "textSha256": "90b3978bc396b072bc37fb9c62521bf09a350419fb5f591ed95460d9db64fb16",
-      "durationSeconds": 6.096,
+      "sha256": "76617003d1be283eff19a8cd273f4c288e5c7a66fcea6d001be2d577b4a9977a",
+      "bytes": 36864,
+      "textSha256": "f761b686ce587c42fdcd188bd69f01112e088de9ae127cf7138b6fef3eb0f97d",
+      "durationSeconds": 6.144,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -7793,10 +7793,10 @@
     },
     "med_marche-meditative_00": {
       "src": "med_marche-meditative_00.mp3",
-      "sha256": "8274059eb3f76f4aeecea7b8d7f88af8729d9d0b241228282988b4e3530d6b4e",
-      "bytes": 45216,
-      "textSha256": "27cd195894061eebdc8bd9c0ecbb93506910c07b6ad3f77d883f20d2826763e3",
-      "durationSeconds": 7.536,
+      "sha256": "754eee293c6e89149d0e4495e2c753cb5ebc188e6e862713e91734fe710c7904",
+      "bytes": 41904,
+      "textSha256": "b36a68e17199add80720be8da27286a9256ac7e4c045d1680d7ef223be76a938",
+      "durationSeconds": 6.984,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -8009,10 +8009,10 @@
     },
     "med_metta_00": {
       "src": "med_metta_00.mp3",
-      "sha256": "56079ddeb7009eb83541105b5c491f0d81030a31ed6f38d39320eadb12fee5fa",
-      "bytes": 37728,
-      "textSha256": "b27bd917afe7f04b2a49409176a457cfc66c17def21319f72ab4642ed7593f9f",
-      "durationSeconds": 6.288,
+      "sha256": "0a23c68d3f42f440f58df4209d19bc83b4d150774ae916c584e1388af4830175",
+      "bytes": 38592,
+      "textSha256": "c5189088764297c5b455d14efc0909435b1bde3df0c56be26f1fd164fcfb1325",
+      "durationSeconds": 6.432,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -8063,10 +8063,10 @@
     },
     "med_metta_06": {
       "src": "med_metta_06.mp3",
-      "sha256": "4d607efe0189315f028d04969dce10257fbc07f508b904d44aced21bdc569935",
-      "bytes": 23904,
-      "textSha256": "fc0617b4d0db19561622f4432912b3dd65baa263e0463990e209862f1b52c7eb",
-      "durationSeconds": 3.984,
+      "sha256": "baff290b8a3cdcdfc00152568b2878c5d22dc4a99c7a26cbbcb7768ed78af148",
+      "bytes": 34416,
+      "textSha256": "466ca291b1360852253de803324a0974e87cc8f7224a8ff36189000d5af60a5b",
+      "durationSeconds": 5.736,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -8279,10 +8279,10 @@
     },
     "med_motivation_00": {
       "src": "med_motivation_00.mp3",
-      "sha256": "8fbbdd397e4584552c3d653403f487d4c15fbef99b45ad6d4d1816d3ea9281af",
-      "bytes": 36144,
-      "textSha256": "d4365a70671e3345f7f3805ac7e265f682c40e85fe184c483aa69a8796e06a23",
-      "durationSeconds": 6.024,
+      "sha256": "d5b36e5b9a6a01c5beeb0dfba89232ae6a44f7d8d8f3af82c928e5aa94fae676",
+      "bytes": 35424,
+      "textSha256": "79af5d7fb26ce3205d45260d79fb2ef19ef40c03d226f789a143cbf0a0768fa7",
+      "durationSeconds": 5.904,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -8423,10 +8423,10 @@
     },
     "med_muscles-post-sport_00": {
       "src": "med_muscles-post-sport_00.mp3",
-      "sha256": "f42653ffe172ab8549d7315f44a36c4fc2facd44e560c60fb10bf4d4f1180755",
-      "bytes": 47520,
-      "textSha256": "527a21c7a972e59ca8dd0acfc6370bcfa653677165ccf5a4e597046e3bb1c8c0",
-      "durationSeconds": 7.92,
+      "sha256": "4934ad10756ada744917c1a873fed4d220cdf26586d7d9b2a0bb8fb1b1eee584",
+      "bytes": 47376,
+      "textSha256": "4068f1909884fee356bac59a49bb882cd7b1580d2cc90e1277f53754296fe913",
+      "durationSeconds": 7.896,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -8657,10 +8657,10 @@
     },
     "med_nidra_00": {
       "src": "med_nidra_00.mp3",
-      "sha256": "3478864ffeac7c4462bf1d9575817808b85aa436c466918a082127f09c29e2e8",
-      "bytes": 32400,
-      "textSha256": "2c308c7f6a835fa44ed7f740ebafbb621a3b586df0a83ae840af5d1dc90674d0",
-      "durationSeconds": 5.4,
+      "sha256": "61659c430b33fa7778ab675e0dd458d02840b0df7c8c71b5b590e7f659e11727",
+      "bytes": 33408,
+      "textSha256": "0a771e6e8adafe0cd0c2dc9b8f7e13ab0e73f7910b51377ab93d49e4234f7403",
+      "durationSeconds": 5.568,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -9062,10 +9062,10 @@
     },
     "med_observer-pensees_00": {
       "src": "med_observer-pensees_00.mp3",
-      "sha256": "420122dd6b6109539746c97620ec724004d4019dcb8a123a8d8a2eb61f9dc2b2",
-      "bytes": 35712,
-      "textSha256": "3c0c654c2a13f63b20b2ec15111e79e03e327f030c94b21270708f233523c526",
-      "durationSeconds": 5.952,
+      "sha256": "ff105d980066147c7960d430752d084351d2d0d386ca291338a4df6748f00290",
+      "bytes": 33840,
+      "textSha256": "c105ec194b089e1c87bbb16425779be98089e875d729356707d4a8cfa4ea749a",
+      "durationSeconds": 5.64,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -9278,10 +9278,10 @@
     },
     "med_pause-minute_00": {
       "src": "med_pause-minute_00.mp3",
-      "sha256": "ec5b82a3d1ac97c5317876dfd24cd785bda200be49ee714974e4884fcfbb5dd8",
-      "bytes": 42912,
-      "textSha256": "1aa3bd62b77886ec24da3684dd78ce9cfe9df270c24ff50d5131069dd8e28462",
-      "durationSeconds": 7.152,
+      "sha256": "05bd8e80f70ef58b1f9f9c1acadffc261e6ae32fe666b361f8c57c33270dcf00",
+      "bytes": 52704,
+      "textSha256": "d25bca08522813d82efa2b147009e26eab1339a9f0da243f2e477995c9481e38",
+      "durationSeconds": 8.784,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -9359,10 +9359,10 @@
     },
     "med_pression_00": {
       "src": "med_pression_00.mp3",
-      "sha256": "78ffc78c43a9e4c6fa1bfbbae4035d72c691be7f9729e61857621302f5ee8309",
-      "bytes": 45648,
-      "textSha256": "0811417f58e57894ab54cf30fa8e66614aef413b516907892119c6a1609d12b4",
-      "durationSeconds": 7.608,
+      "sha256": "876f8c89e44e9835192b83c42b610469277f24dffe5541ac997dd1655219cb65",
+      "bytes": 43920,
+      "textSha256": "543a058f79bad206ce1922a559d3de004d8740eea7cbc9e1fbfd16be38caa5e5",
+      "durationSeconds": 7.32,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -9521,10 +9521,10 @@
     },
     "med_recentrage_00": {
       "src": "med_recentrage_00.mp3",
-      "sha256": "1b26d81a10df2abcfcf0d079135d35562574a8a3bdd131ed10ee11d5aabd88f2",
-      "bytes": 40032,
-      "textSha256": "0b9542401ea50950e2eea306a45514fa69e1b271b57914303053c8b9708dc068",
-      "durationSeconds": 6.672,
+      "sha256": "b744793845a9d54002a3bd318e69be183c7f2cc95dcad30b09991e63525fd779",
+      "bytes": 40464,
+      "textSha256": "71da35bc918962b94b3cf075cdf7ac61ef7e0e92905bb9ec32aa4bf1bfed6958",
+      "durationSeconds": 6.744,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -9656,10 +9656,10 @@
     },
     "med_reconcentration_00": {
       "src": "med_reconcentration_00.mp3",
-      "sha256": "33b8bb930701ba07f56c4ba588ad979db64635077720a1afeaefb53a3f038ff8",
-      "bytes": 44928,
-      "textSha256": "224261c19513c479e1096d95f249789548311c9ff0d31a2c89379e7189921ecb",
-      "durationSeconds": 7.488,
+      "sha256": "4ccb1273dcbe3b74b9e93a5d587ff6327ecde1665969da04df9a25eb2c22e09e",
+      "bytes": 61200,
+      "textSha256": "94c9a7fbd7403a829a9c7743f4e3e0c1e78346d6956d9c0f0b97ebb85448188d",
+      "durationSeconds": 10.2,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -9791,10 +9791,10 @@
     },
     "med_recuperation-profonde_00": {
       "src": "med_recuperation-profonde_00.mp3",
-      "sha256": "ee1068e134146a2a534aab7d4d7b2b6ea2f761f857eec56ce62948ca1249f4dc",
-      "bytes": 54000,
-      "textSha256": "02da87e3abff2cc85c30e21a3758909fdf51403156214ec899edb24e7544792f",
-      "durationSeconds": 9.0,
+      "sha256": "a06c8b3c7ea4d0ca7609058bcb3a833f0caca3c357eabce3efe032f05e87807d",
+      "bytes": 66240,
+      "textSha256": "929fb5edb407c43294123d6cc95d6f12090897beaa1fc3532fb4844c13e56b66",
+      "durationSeconds": 11.04,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -9926,10 +9926,10 @@
     },
     "med_recuperation-profonde_15": {
       "src": "med_recuperation-profonde_15.mp3",
-      "sha256": "26cf61240b8f709a937e395a3f19ce7b445380078bf4ee202b7ade416aa7de12",
-      "bytes": 33984,
-      "textSha256": "5f08720aa626055b8f28118204102c6037d1b3f8c9c46f0e2c995a609cc8e240",
-      "durationSeconds": 5.664,
+      "sha256": "b8d9f0cacbae8a681814e4b330686c015f90bdc866a86a4ac63e182c65cddf3c",
+      "bytes": 41616,
+      "textSha256": "c1f7851839246df7955ffe96be26245893abdd26668e01aa5ea046639731e2ea",
+      "durationSeconds": 6.936,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -10025,10 +10025,10 @@
     },
     "med_refuge-interieur_00": {
       "src": "med_refuge-interieur_00.mp3",
-      "sha256": "731ee8114f73e4873bcf108f982f9a8a7afb590ec8bfbb7773399710177073c2",
-      "bytes": 36432,
-      "textSha256": "5bff448c4b133b5849458302111910d867505494dfffd35c98629f77f377577b",
-      "durationSeconds": 6.072,
+      "sha256": "9a7796c3486ddf231991dfd68dcff93a9219f899a1a5e2bd3c5136291f59e7c7",
+      "bytes": 38016,
+      "textSha256": "87758da731178869cab3cf6fbead049a4c2e2985a49a8c2bebd726bc9bccb79f",
+      "durationSeconds": 6.336,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -10241,10 +10241,10 @@
     },
     "med_repos-profond_00": {
       "src": "med_repos-profond_00.mp3",
-      "sha256": "207157b6462d2c6673e80dc991879ac222c264054ecdb973d62104fd082ba594",
-      "bytes": 44496,
-      "textSha256": "ed8735e25946b99c4c3379ca0836b909082b3c440c99a7bcc82e6a99b01fdfa5",
-      "durationSeconds": 7.416,
+      "sha256": "123b6726e61bbf8282ea1b76c1bd83d4e7a4658d8c3efdd3acfd10f93c50da2a",
+      "bytes": 46512,
+      "textSha256": "1c34c57cc09bb189f2090fe11833e5159a36cfe05142947fef6a4b39e200386d",
+      "durationSeconds": 7.752,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -10475,10 +10475,10 @@
     },
     "med_respirer_00": {
       "src": "med_respirer_00.mp3",
-      "sha256": "403c28e5fe5cae036e695d97089cd434828e6a77fbffe628a44d12f8ea2d708c",
-      "bytes": 44640,
-      "textSha256": "c89cf698eaecfe4ac9eb1fa72481d86d57f43ce1d16f369dca617832f5187d48",
-      "durationSeconds": 7.44,
+      "sha256": "cdaa6fb5566caf3256eff69dbf724391273e1cd2e4a259f2c56bbcaf7635b94c",
+      "bytes": 57024,
+      "textSha256": "a5c7f7baa3ba5c8f5902faddd2cb464c9d371167b833e4206399b2897a87c449",
+      "durationSeconds": 9.504,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -10610,10 +10610,10 @@
     },
     "med_reveil-energie_00": {
       "src": "med_reveil-energie_00.mp3",
-      "sha256": "2406bff38cf791be9b40fea55eed46e68164ee6b73f352d256582d96c28f3806",
-      "bytes": 49104,
-      "textSha256": "06dac572c08517d93ea7c80c5867cc3a6d6c1478d4d6652057da0ac6ce3c6047",
-      "durationSeconds": 8.184,
+      "sha256": "b594067efbc6827b992e0c64229125cf74ed2555072560a6dbc8a1dc06cbb5ed",
+      "bytes": 60336,
+      "textSha256": "23974398e6495d90db52f389a646380d329b7eccc33c52be23da103827c7446d",
+      "durationSeconds": 10.056,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -10700,10 +10700,10 @@
     },
     "med_schultz_00": {
       "src": "med_schultz_00.mp3",
-      "sha256": "f620a39ced23a2cf9e68b7c482a9de5341a187fd4dd8543afee2371cc290ec52",
-      "bytes": 59904,
-      "textSha256": "ba28d00bb6da4d12d297b96d4871ca2da29d16324da9ef287a97d0c7d841ea81",
-      "durationSeconds": 9.984,
+      "sha256": "92ec531dddfd332dc1ac1641a844e3298891ddb08c506db76ff5978159153014",
+      "bytes": 59616,
+      "textSha256": "ac6a514bf87608f20a6768c229d96f558b6d78e6843902befede71f1ea46ad27",
+      "durationSeconds": 9.936,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -10934,10 +10934,10 @@
     },
     "med_sommeil-long_00": {
       "src": "med_sommeil-long_00.mp3",
-      "sha256": "8dec209d748a246e922577316efd1807100bb95bf8b35450c169fc2b508b2b57",
-      "bytes": 47232,
-      "textSha256": "990a329d3b1c2aa55e43f5e5cce72a506be6b5d54bbb5abdcf97595327d526f1",
-      "durationSeconds": 7.872,
+      "sha256": "b432244fcc0fcab50ffbf8d53da5a2b5c4ef5240c1cf9830c70f26418306cbe4",
+      "bytes": 48960,
+      "textSha256": "a504af105e54bcfed1dbd98784ee312bba6f0a45dd0ed85db7bd21492ef7bea7",
+      "durationSeconds": 8.16,
       "kind": "meditation",
       "rate": "-32%"
     },
@@ -11195,10 +11195,10 @@
     },
     "med_sommeil_00": {
       "src": "med_sommeil_00.mp3",
-      "sha256": "07e35ad4bd7aa66ee9c43b375fcdb4cf395d60e6c5738222c4945b20401b3512",
-      "bytes": 43920,
-      "textSha256": "fd29e94e09a9070d16290883759ec0f62d0c844cdd091a06f9215554d140ae10",
-      "durationSeconds": 7.32,
+      "sha256": "587ec516d7a0c0850424489d731b509b25a90eadb6dd7b1dbd827524cb6a0ed4",
+      "bytes": 44784,
+      "textSha256": "d90096127680d0d8155ab3e72727320aa749f09827f0e556c9d19ff6930fafc0",
+      "durationSeconds": 7.464,
       "kind": "meditation",
       "rate": "-32%"
     },
