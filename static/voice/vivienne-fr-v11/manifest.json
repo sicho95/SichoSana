@@ -11,7 +11,7 @@
   "status": "candidate-awaiting-damien-audition",
   "catalogSha256": "98ee61cbf988a75caa5f723668815c9f341a659056b16865bd21f9187e3d92f4",
   "yogaCatalogSha256": "ba30b9152e00d509d248c915f2537b3e5b33eb01c48e3acc7b6dc6e767786c60",
-  "guidanceSha256": "88b56ee0df30dce3bc8f867cc398d337bb152a9936150654aef61e65ae7327c8",
+  "guidanceSha256": "f4ad1adec864cecc751e3329d9f9500336b392dce867372b858cf4b9c1d5c95c",
   "salutationsSha256": "0c63738fb5a8071ddde143c07e2238cf4e870981eb297bcfd12154bd9a9d4369",
   "transitionsSha256": "08870336a46dbb02641989f4886ae5303279f72bc91e9df4afd702069dd15dc4",
   "files": {
@@ -195,6 +195,60 @@
       "kind": "yoga",
       "rate": "-22%"
     },
+    "bridge_ballon_tortue_0": {
+      "src": "bridge_ballon_tortue_0.mp3",
+      "sha256": "64703eb39d4751fc15ed5f8f7d7fe7c6896cbffe999983bd03c099485b6d7a0a",
+      "bytes": 60768,
+      "textSha256": "71a4f41f99d5f9b29a41cac564d23a5d97d91c7674afd58e5eb0c3d18fa190e8",
+      "durationSeconds": 10.128,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "bridge_ballon_tortue_1": {
+      "src": "bridge_ballon_tortue_1.mp3",
+      "sha256": "60841c8014e77ea8aa5c6e8a05ddb3340f6218fa41fd56eb0cd5fa0a6a5b1651",
+      "bytes": 65376,
+      "textSha256": "70ce60e3b92ff4c2988c8239e4ac39ad3b6a85f7021ad0db1a7765f02a06295c",
+      "durationSeconds": 10.896,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "bridge_chat_etoile_0": {
+      "src": "bridge_chat_etoile_0.mp3",
+      "sha256": "f222325e8cfda17cf8d438da4eb4644fbb64f8360bff79ddf508991bea204938",
+      "bytes": 67392,
+      "textSha256": "65a408223a79696f0f2e1491e2cd0f7c3915ea8e003aef8745a1a48760ef9cd7",
+      "durationSeconds": 11.232,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "bridge_chat_etoile_1": {
+      "src": "bridge_chat_etoile_1.mp3",
+      "sha256": "92ee4f4c612bee48daeb62ae9da3c1d74874d939162caa3e0cd5a3d1d06938ee",
+      "bytes": 58032,
+      "textSha256": "b77c9dcf52a185c287f882a59d545b5d35e770237ea3a8a7b8b5be4bb93f9fbb",
+      "durationSeconds": 9.672,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "bridge_chat_montagne_0": {
+      "src": "bridge_chat_montagne_0.mp3",
+      "sha256": "fec1d0b19d939eb015d5168a536e03fdbb0822cbc2bdb9ee2a5dc8f1081230de",
+      "bytes": 67392,
+      "textSha256": "65a408223a79696f0f2e1491e2cd0f7c3915ea8e003aef8745a1a48760ef9cd7",
+      "durationSeconds": 11.232,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "bridge_chat_montagne_1": {
+      "src": "bridge_chat_montagne_1.mp3",
+      "sha256": "42fed006038e6a356e9ea0b07fc4e36ecf48d7a5deb0a0ff08ab56202aecbf91",
+      "bytes": 66672,
+      "textSha256": "b464d02329a57f90745b2d5504a92803d2011b4887775f035cd2b400b36fa261",
+      "durationSeconds": 11.112,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
     "bridge_chat_papillon_0": {
       "src": "bridge_chat_papillon_0.mp3",
       "sha256": "52446149dab73a563bec45ae37c8a0c7b3680152517077163b295b229f91edf4",
@@ -210,6 +264,24 @@
       "bytes": 64656,
       "textSha256": "b49679f498df51ce3a46d349ec7aef69172cacc56cdaf51637d4508ac1cbd647",
       "durationSeconds": 10.776,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "bridge_dodo_ballon_0": {
+      "src": "bridge_dodo_ballon_0.mp3",
+      "sha256": "077fa3ccc0f78466eda8a26487738f787c756c7b0cee490e420fccac92beb13a",
+      "bytes": 58320,
+      "textSha256": "e7a9934de0cb4d39f9f66dc1f0eb1a39c3f6c5a06d70119ce0203d251f6724cd",
+      "durationSeconds": 9.72,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "bridge_dodo_ballon_1": {
+      "src": "bridge_dodo_ballon_1.mp3",
+      "sha256": "e7a045cdf9d6707520157d7985d5786f87219c3364f1c6796cc47018e587474e",
+      "bytes": 60336,
+      "textSha256": "739253a8e4f625efa8b351dfc9c31dfbaa3b7d2e60ce37be34441585e7011520",
+      "durationSeconds": 10.056,
       "kind": "yoga",
       "rate": "-22%"
     },
@@ -231,6 +303,24 @@
       "kind": "yoga",
       "rate": "-22%"
     },
+    "bridge_etoile_soleil_0": {
+      "src": "bridge_etoile_soleil_0.mp3",
+      "sha256": "da8d69ffa857b1c36b54dee18f61bdbc05ac9547f9a3278313024a48745c429d",
+      "bytes": 41904,
+      "textSha256": "efaf1c7e7b61663097d870a863ddaf21b0699f59c43c96c6efebfd94267f0c3f",
+      "durationSeconds": 6.984,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "bridge_etoile_soleil_1": {
+      "src": "bridge_etoile_soleil_1.mp3",
+      "sha256": "649bfee38fbc9842ed095cf4a3b243b7e49d7e6c5239ccfd246e1ca3d01a7db3",
+      "bytes": 48960,
+      "textSha256": "8eeef04a90b50d0d13334d0c3ade0069a5234c6feb08d0bd67eb37d1f375b1ab",
+      "durationSeconds": 8.16,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
     "bridge_montagne_chat_0": {
       "src": "bridge_montagne_chat_0.mp3",
       "sha256": "831b2304dd20f9221ff1aaa11f4456312e8f3a2784b08125419fe4f9b77eb6c4",
@@ -246,6 +336,24 @@
       "bytes": 68976,
       "textSha256": "c324f5e664d9a5a0a17fa4611be0ad69c0478bc8e70bed4cca852138522c57c9",
       "durationSeconds": 11.496,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "bridge_papillon_chat_0": {
+      "src": "bridge_papillon_chat_0.mp3",
+      "sha256": "a8d047b66411fb62651d9c06d11c128995dcea3ab9f003b53ad33384525644e8",
+      "bytes": 54144,
+      "textSha256": "0040607cf4ef0154b8e494ea35568a73d0dc6490e458f4cb904c6b501df37be9",
+      "durationSeconds": 9.024,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "bridge_papillon_chat_1": {
+      "src": "bridge_papillon_chat_1.mp3",
+      "sha256": "f8fcdf8cef0f1790cd6e307c38185215bd13f0e7f1352d629532c4a7d624641b",
+      "bytes": 59904,
+      "textSha256": "508ba0b86c6211ded8c64ea7cd1dc57b7a98bb91f0473bdff2ac75b85de727c7",
+      "durationSeconds": 9.984,
       "kind": "yoga",
       "rate": "-22%"
     },
@@ -267,6 +375,42 @@
       "kind": "yoga",
       "rate": "-22%"
     },
+    "bridge_salut_papillon_0": {
+      "src": "bridge_salut_papillon_0.mp3",
+      "sha256": "e0c1fb490f18c793d8ef6cb0bd49f135475d759473c263a7d2ab1f82aad7533e",
+      "bytes": 54864,
+      "textSha256": "18f7c0e2f2ee23e47efa1752bede76d66749451369fb09dda5edadba36032b42",
+      "durationSeconds": 9.144,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "bridge_salut_papillon_1": {
+      "src": "bridge_salut_papillon_1.mp3",
+      "sha256": "9106aac9db55748a5e3a2db54219d79c885d2e4b02f5f5a1559e459c8ccafb0e",
+      "bytes": 53136,
+      "textSha256": "51ba95fa0023f3debaf865f345adcc01910edb9eef713c804a20934eb9143f33",
+      "durationSeconds": 8.856,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "bridge_soleil_montagne_0": {
+      "src": "bridge_soleil_montagne_0.mp3",
+      "sha256": "6421fffa9673e6c5c039879ef51262b3af989f6cf3824e84594700d97bdd6916",
+      "bytes": 41616,
+      "textSha256": "f79663bbf72c3a24a90838446af6aa02fbddc7fa63ffb50920eb895d434dde42",
+      "durationSeconds": 6.936,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "bridge_soleil_montagne_1": {
+      "src": "bridge_soleil_montagne_1.mp3",
+      "sha256": "6acaa2fbfc4067f22040a66d2564fbcf33f0fa1f0f75d786f6c0db58828cb3c3",
+      "bytes": 51264,
+      "textSha256": "546854c13ff9113b51474edb59b069391cefa40a3960d30c7aee8e757f9e0c15",
+      "durationSeconds": 8.544,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
     "bridge_tortue_ballon_0": {
       "src": "bridge_tortue_ballon_0.mp3",
       "sha256": "f2952dfca49aea1f28339def49220409391e70bed156c92ef9b7e72479e0e909",
@@ -282,6 +426,24 @@
       "bytes": 60912,
       "textSha256": "8fefcd2dd05bddad3a512c80d754b36b13dbdb22535a801ccd68b4698752f836",
       "durationSeconds": 10.152,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "bridge_tortue_papillon_0": {
+      "src": "bridge_tortue_papillon_0.mp3",
+      "sha256": "26978dd09ed8370523760baf41bd821d5dca0942fff975fd67914c112674e8b1",
+      "bytes": 54144,
+      "textSha256": "e1ae03701d53d9853f34684def9c773885cd774ab415f04ec7450857a62a3ef3",
+      "durationSeconds": 9.024,
+      "kind": "yoga",
+      "rate": "-22%"
+    },
+    "bridge_tortue_papillon_1": {
+      "src": "bridge_tortue_papillon_1.mp3",
+      "sha256": "0aa203f98cc3c4832c2c958a3b9358a81beb5db9f55ea04e35ee7c08a2284c18",
+      "bytes": 52992,
+      "textSha256": "6cfaba42b201ef56504eb8f10d585623fd6b79689efea9558a9a5bf722922768",
+      "durationSeconds": 8.832,
       "kind": "yoga",
       "rate": "-22%"
     },
